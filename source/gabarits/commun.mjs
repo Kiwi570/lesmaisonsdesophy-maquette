@@ -86,6 +86,7 @@ function entete(c) {
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
   <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
   <p class="menu-email"><a class="bouton" href="mailto:${c.site.contact.email}">${c.t('commun.ecrire')}</a><span>${c.site.contact.email}</span></p>
+  <svg class="menu-cle" viewBox="0 0 200 560" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="30"/><path d="M100 178 V520 M100 430 H150 V460 M100 480 H140 V508 M100 300 h22"/></g></svg>
   ${autreLangue.map((a) => html`<p><a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}">${c.s('commun.langueAutre')}</a></p>`)}
 </div>`;
 }

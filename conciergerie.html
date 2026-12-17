@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,15 +38,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#4A0F1A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,6 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/maisons" class="menu-lien" data-libelle="Les maisons">Les maisons</a></li><li style="--i:2"><a href="/conciergerie" class="menu-lien" data-libelle="La conciergerie" aria-current="page">La conciergerie</a></li><li style="--i:3"><a href="/sophy" class="menu-lien" data-libelle="Sophy">Sophy</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Écrire à Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <svg class="menu-cle" viewBox="0 0 200 560" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="30"/><path d="M100 178 V520 M100 430 H150 V460 M100 480 H140 V508 M100 300 h22"/></g></svg>
   <p><a class="entete-langue" href="/en/conciergerie" hreflang="en" lang="en" data-langue="en">English version</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -139,6 +140,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <li class="c-etape" id="etape-1">
         <span class="c-etape-num" aria-hidden="true">1</span>
         <div class="c-etape-texte">
+          <svg class="c-etape-icone" viewBox="0 0 24 24" aria-hidden="true" data-visuel data-fx="trace"><path data-fx-trait d="M3 4h12v12H3z M9 4v6H3 M15 10H9 M17 13a4 4 0 1 1 0 8 4 4 0 1 1 0-8 M20 20l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h3 data-anime="lignes">La visite</h3>
           <p data-anime>Sophy visite votre résidence pour recueillir tout ce qu’il faut à un dossier complet.</p>
         </div>
@@ -150,6 +152,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </li><li class="c-etape" id="etape-2">
         <span class="c-etape-num" aria-hidden="true">2</span>
         <div class="c-etape-texte">
+          <svg class="c-etape-icone" viewBox="0 0 24 24" aria-hidden="true" data-visuel data-fx="trace"><path data-fx-trait d="M3 8h4l2-3h6l2 3h4v11H3z M12 9a4 4 0 1 1 0 8 4 4 0 1 1 0-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h3 data-anime="lignes">Le descriptif et les photos</h3>
           <p data-anime>Un descriptif personnalisé avec photos, l’inventaire, et la préparation d’un état des lieux type.</p>
         </div>
@@ -161,6 +164,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </li><li class="c-etape" id="etape-3">
         <span class="c-etape-num" aria-hidden="true">3</span>
         <div class="c-etape-texte">
+          <svg class="c-etape-icone" viewBox="0 0 24 24" aria-hidden="true" data-visuel data-fx="trace"><path data-fx-trait d="M7 8a4 4 0 1 1 0 8 4 4 0 1 1 0-8 M11 12h10 M17 12v3 M20 12v2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h3 data-anime="lignes">La personne qui accueille</h3>
           <p data-anime>Un entretien sur place avec la personne chargée d’accueillir les locataires, pour la former à la procédure, au ménage et au suivi.</p>
         </div>
@@ -172,6 +176,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </li><li class="c-etape" id="etape-4">
         <span class="c-etape-num" aria-hidden="true">4</span>
         <div class="c-etape-texte">
+          <svg class="c-etape-icone" viewBox="0 0 24 24" aria-hidden="true" data-visuel data-fx="trace"><path data-fx-trait d="M3 5h18v12H3z M8 21h8 M12 17v4 M3 8h18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h3 data-anime="lignes">La visibilité</h3>
           <p data-anime>Votre maison sur lesmaisonsdesophy.com et sur plusieurs sites de location entre particuliers, avec une annonce détaillée.</p>
         </div>
@@ -183,17 +188,38 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </li><li class="c-etape" id="etape-5">
         <span class="c-etape-num" aria-hidden="true">5</span>
         <div class="c-etape-texte">
+          <svg class="c-etape-icone" viewBox="0 0 24 24" aria-hidden="true" data-visuel data-fx="trace"><path data-fx-trait d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h3 data-anime="lignes">Les documents</h3>
           <p data-anime>Sophy gère les documents échangés avec les locataires : projet de contrat, état des lieux, modèles de réponses aux demandes.</p>
         </div>
-        <div class="c-docs" data-anime="cascade"><div class="f5-doc"><b>Projet de contrat</b><span></span><span></span><span class="court"></span></div><div class="f5-doc"><b>État des lieux</b><span></span><span></span><span class="court"></span></div><div class="f5-doc"><b>Modèles de réponses</b><span></span><span></span><span class="court"></span></div></div>
+        <div class="c-dessin" data-effet="documents-prets"><div class="f5-docs ">
+  <div class="f5-doc f5-contrat" style="--i:0"><b>Projet de contrat</b><span></span><span></span><span class="court"></span><span></span>
+    <p class="f5-signe"><svg class="f5-paraphe" viewBox="0 0 120 34" aria-hidden="true"><path pathLength="1" d="M4 24 C 14 6, 22 6, 20 20 S 30 30, 38 16 S 52 4, 50 22 S 64 28, 74 14 C 80 8, 88 10, 86 20 S 100 26, 116 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><small>Signature</small></p></div>
+  <div class="f5-doc f5-etat" style="--i:1"><b>État des lieux</b>
+    <ul><li style="--j:0"><svg class="coche" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Séjour</small></li><li style="--j:1"><svg class="coche" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Cuisine</small></li><li style="--j:2"><svg class="coche" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Chambres</small></li><li style="--j:3"><svg class="coche" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Terrasse</small></li></ul></div>
+  <div class="f5-doc f5-reponses" style="--i:2"><b>Modèles de réponses</b>
+    <p class="bulle bulle--q"><small>Les draps sont-ils fournis ?</small></p><p class="bulle bulle--r"><small>Oui, les lits sont faits à votre arrivée.</small></p></div>
+</div></div>
       </li><li class="c-etape" id="etape-6">
         <span class="c-etape-num" aria-hidden="true">6</span>
         <div class="c-etape-texte">
+          <svg class="c-etape-icone" viewBox="0 0 24 24" aria-hidden="true" data-visuel data-fx="trace"><path data-fx-trait d="M3 6h18v15H3z M3 10h18 M8 3v5 M16 3v5 M7 14h3 M7 17h3 M14 14h3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h3 data-anime="lignes">Le planning</h3>
           <p data-anime>Un planning de location pour la période que vous choisissez, selon vos demandes.</p>
         </div>
-        <div class="c-planning" data-effet="semaines"><p class="f6-exemple">Exemple de planning</p><ol class="c-jours"><li class="samedi" style="--i:0">S</li><li class="" style="--i:1">D</li><li class="" style="--i:2">L</li><li class="" style="--i:3">M</li><li class="" style="--i:4">M</li><li class="" style="--i:5">J</li><li class="" style="--i:6">V</li><li class="samedi" style="--i:7">S</li><li class="" style="--i:8">D</li><li class="" style="--i:9">L</li><li class="" style="--i:10">M</li><li class="" style="--i:11">M</li><li class="" style="--i:12">J</li><li class="" style="--i:13">V</li><li class="samedi" style="--i:14">S</li><li class="" style="--i:15">D</li><li class="" style="--i:16">L</li><li class="" style="--i:17">M</li><li class="" style="--i:18">M</li><li class="" style="--i:19">J</li><li class="" style="--i:20">V</li><li class="samedi" style="--i:21">S</li></ol><p class="f6-legende"><span><i style="background:var(--bordeaux)"></i>Samedi : départ et arrivée</span></p></div>
+        <div class="c-dessin c-planning" data-effet="semaines"><div class="f6-mois ">
+  <p class="f6-exemple">Exemple de planning · Du samedi au samedi</p>
+  <ol class="f6-entete" aria-hidden="true"><li>S</li><li>D</li><li>L</li><li>M</li><li>M</li><li>J</li><li>V</li></ol>
+  <ol class="f6-semaines"><li class="f6-semaine f6-semaine--loue" style="--i:0">
+    <span class="f6-cases" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="f6-barre"><small>Sem. 1</small> <b>Louée</b></span></li><li class="f6-semaine f6-semaine--loue" style="--i:1">
+    <span class="f6-cases" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="f6-barre"><small>Sem. 2</small> <b>Louée</b></span></li><li class="f6-semaine f6-semaine--proprio" style="--i:2">
+    <span class="f6-cases" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="f6-barre"><small>Sem. 3</small> <b>Propriétaire</b></span></li><li class="f6-semaine f6-semaine--libre" style="--i:3">
+    <span class="f6-cases" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="f6-barre"><small>Sem. 4</small> <b>Libre</b></span></li></ol>
+</div></div>
       </li>
     </ol>
   </div>
@@ -209,8 +235,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur">
     <h2 data-anime="lignes">Ce qu’en disent les propriétaires</h2>
     <p class="temoins-note" data-anime>En quelques mots, les témoignages publiés sur le site actuel.</p>
-    <ul class="temoins-liste c-proprios-liste" data-anime="cascade">
-      <li class="temoin"><p>Sophy gère la location de son chalet depuis plus de trois ans : la commercialisation, la logistique, l’organisation, et des conseils pour le mettre en valeur. Il est serein toute l’année.</p><p class="temoin-qui">Michel, propriétaire d’un chalet</p></li><li class="temoin"><p>Sophy gère depuis plus de deux ans la location de son chalet à Val d’Isère. Elle lui fait entièrement confiance, pour son sérieux et son professionnalisme.</p><p class="temoin-qui">Catherine, propriétaire à Val d’Isère</p></li><li class="temoin"><p>Pour la location de sa propriété au bord de la mer, Sophy s’est occupée de la communication, du planning, du suivi des locataires et des démarches.</p><p class="temoin-qui">Laura, propriétaire</p></li><li class="temoin"><p>Trois ou quatre ans de collaboration, réussie chaque année grâce à son professionnalisme et à sa réactivité. Il la recommande.</p><p class="temoin-qui">Hugo, propriétaire</p></li><li class="temoin"><p>Sophy les a accompagnés du début à la fin pour louer leur villa au sortir de sa rénovation, jusqu’à un équipement harmonieux. Ils recommandent vivement ses services.</p><p class="temoin-qui">Florence et Pierre-Olivier, propriétaires</p></li>
+    <ul class="temoins-liste c-proprios-liste rangee" data-anime="cascade" data-rangee data-rangee-label="Les témoignages des propriétaires, à faire défiler">
+      <li class="temoin"><p>Sophy gère depuis plus de deux ans la location de son chalet à Val d’Isère. Elle lui fait entièrement confiance, pour son sérieux et son professionnalisme.</p><p class="temoin-qui">Catherine, propriétaire à Val d’Isère</p></li><li class="temoin"><p>Pour la location de sa propriété au bord de la mer, Sophy s’est occupée de la communication, du planning, du suivi des locataires et des démarches.</p><p class="temoin-qui">Laura, propriétaire</p></li><li class="temoin"><p>Trois ou quatre ans de collaboration, réussie chaque année grâce à son professionnalisme et à sa réactivité. Il la recommande.</p><p class="temoin-qui">Hugo, propriétaire</p></li><li class="temoin"><p>Sophy les a accompagnés du début à la fin pour louer leur villa au sortir de sa rénovation, jusqu’à un équipement harmonieux. Ils recommandent vivement ses services.</p><p class="temoin-qui">Florence et Pierre-Olivier, propriétaires</p></li>
     </ul>
   </div>
 </section>

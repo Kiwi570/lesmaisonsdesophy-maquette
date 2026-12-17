@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-curseur>
+<html lang="fr" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,15 +38,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#4A0F1A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,6 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/maisons" class="menu-lien" data-libelle="Les maisons">Les maisons</a></li><li style="--i:2"><a href="/conciergerie" class="menu-lien" data-libelle="La conciergerie">La conciergerie</a></li><li style="--i:3"><a href="/sophy" class="menu-lien" data-libelle="Sophy" aria-current="page">Sophy</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Écrire à Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <svg class="menu-cle" viewBox="0 0 200 560" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="30"/><path d="M100 178 V520 M100 430 H150 V460 M100 480 H140 V508 M100 300 h22"/></g></svg>
   <p><a class="entete-langue" href="/en/sophy" hreflang="en" lang="en" data-langue="en">English version</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -163,25 +164,25 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur">
     <h2 data-anime="lignes">Ce qu’elle cherche dans une maison</h2>
     <p data-anime class="s-cherche-intro">Les maisons de Sophy sont choisies pour trois choses, souvent avec une vue sur la montagne ou sur la mer.</p>
-    <ul class="s-trois" data-anime="cascade">
+    <ul class="s-trois rangee" data-anime="cascade" data-rangee data-rangee-label="Ce qu’elle cherche, à faire défiler">
       <li>
-        <figure class="media s-trois-media" style="--cadrage:50% 50%">
+        <figure class="media s-trois-media" data-survol="incline" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/le-centre-du-village-1-960.webp" srcset="/assets/images/maisons/le-centre-du-village-1-480.webp 480w, /assets/images/maisons/le-centre-du-village-1-640.webp 640w, /assets/images/maisons/le-centre-du-village-1-960.webp 960w" sizes="(max-width: 760px) 100vw, 33vw" alt="Salon avec cheminée et fauteuils rouges, Le Centre du Village" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/le-centre-du-village-1-960.webp" srcset="/assets/images/maisons/le-centre-du-village-1-480.webp 480w, /assets/images/maisons/le-centre-du-village-1-640.webp 640w, /assets/images/maisons/le-centre-du-village-1-960.webp 960w" sizes="(max-width: 760px) 82vw, 33vw" alt="Salon avec cheminée et fauteuils rouges, Le Centre du Village" width="960" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
         <h3>Le cachet</h3><p>Du bois, de la pierre, une cheminée, une maison qui a une histoire.</p>
       </li><li>
-        <figure class="media s-trois-media" style="--cadrage:50% 50%">
+        <figure class="media s-trois-media" data-survol="incline" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/villa-u-dolce-3-960.webp" srcset="/assets/images/maisons/villa-u-dolce-3-480.webp 480w, /assets/images/maisons/villa-u-dolce-3-640.webp 640w, /assets/images/maisons/villa-u-dolce-3-960.webp 960w" sizes="(max-width: 760px) 100vw, 33vw" alt="Salon et cheminée de la Villa U Dolce" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/villa-u-dolce-3-960.webp" srcset="/assets/images/maisons/villa-u-dolce-3-480.webp 480w, /assets/images/maisons/villa-u-dolce-3-640.webp 640w, /assets/images/maisons/villa-u-dolce-3-960.webp 960w" sizes="(max-width: 760px) 82vw, 33vw" alt="Salon et cheminée de la Villa U Dolce" width="960" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
         <h3>Le confort</h3><p>Des maisons bien équipées, et les lits faits à l’arrivée.</p>
       </li><li>
-        <figure class="media s-trois-media" style="--cadrage:50% 50%">
+        <figure class="media s-trois-media" data-survol="incline" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/la-residence-de-l-isere-1-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-1-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-1-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-1-960.webp 960w" sizes="(max-width: 760px) 100vw, 33vw" alt="Val d’Isère sous la neige depuis le balcon de La Résidence de l’Isère" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/la-residence-de-l-isere-1-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-1-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-1-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-1-960.webp 960w" sizes="(max-width: 760px) 82vw, 33vw" alt="Val d’Isère sous la neige depuis le balcon de La Résidence de l’Isère" width="960" height="640" loading="lazy" decoding="async">
   </picture>
 </figure>
         <h3>L’emplacement</h3><p>Au pied des pistes, en pleine nature, au cœur d’un village.</p>

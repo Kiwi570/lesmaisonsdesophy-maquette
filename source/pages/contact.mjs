@@ -9,6 +9,11 @@ export default (c) => {
   return html`
 <section class="k-ouv" id="debut">
   <div class="conteneur k-ouv-bloc">
+    <figure class="k-portrait" aria-hidden="true">
+      ${c.media({ nom: 'sophy', alt: '', classe: 'k-portrait-media', sizes: '240px', cadrage: '50% 30%' })}
+      <figcaption>Sophy Pomeranc · ${T('cachet.ville')}</figcaption>
+    </figure>
+    <div class="k-ouv-col">
     <p class="surtitre" data-anime>${T('ouv.surtitre')}</p>
     <h1 class="k-ouv-titre" data-anime="lignes">${T('ouv.titre')}</h1>
     <p data-anime class="k-ouv-texte masque-ecran-bas">${T('ouv.texte')}</p>
@@ -16,7 +21,8 @@ export default (c) => {
       <p class="k-mail" data-info-cle><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></p>
       <span class="k-cachet" aria-hidden="true" data-effet="cachet"><span>${T('cachet.haut')}</span><b>${T('cachet.ville')}</b><span>${T('cachet.bas')}</span></span>
     </div>
-    <p data-anime><a class="bouton" href="#formulaire" data-action-principale data-sans-transition>${T('ouv.action')}</a></p>
+    <p data-anime><a class="bouton" href="#formulaire" data-action-principale data-sans-transition data-survol="magnetique">${T('ouv.action')}</a></p>
+    </div>
   </div>
   ${c.media({ nom: 'contact-terrasse', alt: c.s('contact.ouv.alt'), priorite: true, classe: 'k-bande', sizes: '100vw', cadrage: '50% 40%', attrs: 'data-fx="parallaxe"' })}
 </section>

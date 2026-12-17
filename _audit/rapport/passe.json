@@ -1,17 +1,14 @@
 {
- "id": "20261217-164410-complet-cible-partiel",
- "date": "2026-12-17T15:49:36.559Z",
- "date_locale": "2026-12-17T16:49:36+01:00",
+ "id": "20261217-184149-complet",
+ "date": "2026-12-17T18:20:40.500Z",
+ "date_locale": "2026-12-17T19:20:40+01:00",
  "niveau": "complet",
- "pages": "/sophy,/en/sophy,/contact,/en/contact,/conciergerie,/404",
- "etapes": [
-  "mesures",
-  "ecran"
- ],
- "version": "1",
+ "pages": "toutes",
+ "etapes": "toutes",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 16,
- "nonLances": 0,
+ "aRegarder": 28,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }

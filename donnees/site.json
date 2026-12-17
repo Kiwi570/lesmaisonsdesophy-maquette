@@ -2,7 +2,7 @@
   "nom": "Les Maisons de Sophy",
   "adresse": "https://lesmaisonsdesophy-maquette.vercel.app",
   "siteActuel": "www.lesmaisonsdesophy.com",
-  "version": 1,
+  "version": 2,
   "langues": ["fr", "en"],
   "navigation": ["accueil", "maisons", "conciergerie", "sophy", "contact"],
   "actionEntete": { "page": "maisons" },

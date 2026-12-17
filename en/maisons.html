@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1" data-curseur>
+<html lang="en" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,15 +38,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#4A0F1A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,6 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
   <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home">Home</a></li><li style="--i:1"><a href="/en/maisons" class="menu-lien" data-libelle="The houses" aria-current="page">The houses</a></li><li style="--i:2"><a href="/en/conciergerie" class="menu-lien" data-libelle="Concierge">Concierge</a></li><li style="--i:3"><a href="/en/sophy" class="menu-lien" data-libelle="Sophy">Sophy</a></li><li style="--i:4"><a href="/en/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Write to Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <svg class="menu-cle" viewBox="0 0 200 560" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="30"/><path d="M100 178 V520 M100 430 H150 V460 M100 480 H140 V508 M100 300 h22"/></g></svg>
   <p><a class="entete-langue" href="/maisons" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -154,213 +155,252 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="filtres-compte" aria-live="polite" data-effet="compteur-maisons"><b data-compte>17</b> <span data-compte-mot>houses</span></p>
   </form>
   <p class="conteneur filtres-vide" data-vide hidden>No house matches all these criteria. <button type="button" class="lien-fleche" data-effacer>Clear all</button></p>
-  <ul class="conteneur cartes" data-cartes>
-    <li class="carte-maison" data-dest="mer" data-personnes="16" data-piscine="1" data-cheminee="1">
-      <a href="#villa-cliffbird" class="carte-lien" data-ouvre-fiche="villa-cliffbird" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <div class="m-groupes" data-cartes>
+    <div class="m-groupe" data-groupe="mer">
+      <div class="conteneur m-groupe-tete">
+        <h2 class="m-groupe-titre">By the sea</h2>
+        <p class="m-groupe-lieu">From Biarritz to Porto-Vecchio</p>
+        <p class="m-groupe-nombre"><b data-groupe-compte>6</b></p>
+      </div>
+      <ul class="conteneur cartes rangee" data-rangee data-rangee-label="Houses by the sea, scroll sideways">
+      <li class="carte-maison" data-dest="mer" data-personnes="16" data-piscine="1" data-cheminee="1">
+        <a href="#villa-cliffbird" class="carte-lien" data-ouvre-fiche="villa-cliffbird" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/villa-cliffbird-1-960.webp" srcset="/assets/images/maisons/villa-cliffbird-1-480.webp 480w, /assets/images/maisons/villa-cliffbird-1-640.webp 640w, /assets/images/maisons/villa-cliffbird-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/villa-cliffbird-1-960.webp" srcset="/assets/images/maisons/villa-cliffbird-1-480.webp 480w, /assets/images/maisons/villa-cliffbird-1-640.webp 640w, /assets/images/maisons/villa-cliffbird-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">By the sea · Marseille</span>
-        <span class="carte-nom">Villa Cliffbird</span>
-        <span class="carte-chiffres">Up to 16 guests · 8 double bedrooms</span>
-        <span class="carte-prix" data-prix>from €700 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="mer" data-personnes="" data-piscine="1" data-cheminee="0">
-      <a href="#villa-malmousque" class="carte-lien" data-ouvre-fiche="villa-malmousque" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Marseille</span>
+          <span class="carte-nom">Villa Cliffbird</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Up to 16 guests · 8 double bedrooms</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M2 19c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M7 12V5a2 2 0 0 1 4 0 M15 12V5a2 2 0 0 1 4 0 M7 8h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pool</span><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €700 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="mer" data-personnes="" data-piscine="1" data-cheminee="0">
+        <a href="#villa-malmousque" class="carte-lien" data-ouvre-fiche="villa-malmousque" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/villa-malmousque-1-960.webp" srcset="/assets/images/maisons/villa-malmousque-1-480.webp 480w, /assets/images/maisons/villa-malmousque-1-640.webp 640w, /assets/images/maisons/villa-malmousque-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/villa-malmousque-1-960.webp" srcset="/assets/images/maisons/villa-malmousque-1-480.webp 480w, /assets/images/maisons/villa-malmousque-1-640.webp 640w, /assets/images/maisons/villa-malmousque-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">By the sea · Marseille</span>
-        <span class="carte-nom">Villa Malmousque</span>
-        <span class="carte-chiffres">Capacity on request · 3 double bedrooms, 2 with a sea-view terrace</span>
-        <span class="carte-prix" data-prix>from €350 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="mer" data-personnes="14" data-piscine="1" data-cheminee="1">
-      <a href="#villa-le-mazet" class="carte-lien" data-ouvre-fiche="villa-le-mazet" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Marseille</span>
+          <span class="carte-nom">Villa Malmousque</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Capacity on request · 3 double bedrooms, 2 with a sea-view terrace</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M2 19c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M7 12V5a2 2 0 0 1 4 0 M15 12V5a2 2 0 0 1 4 0 M7 8h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pool</span></span>
+          <span class="carte-prix" data-prix>from €350 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="mer" data-personnes="14" data-piscine="1" data-cheminee="1">
+        <a href="#villa-le-mazet" class="carte-lien" data-ouvre-fiche="villa-le-mazet" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/villa-le-mazet-1-960.webp" srcset="/assets/images/maisons/villa-le-mazet-1-480.webp 480w, /assets/images/maisons/villa-le-mazet-1-640.webp 640w, /assets/images/maisons/villa-le-mazet-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/villa-le-mazet-1-960.webp" srcset="/assets/images/maisons/villa-le-mazet-1-480.webp 480w, /assets/images/maisons/villa-le-mazet-1-640.webp 640w, /assets/images/maisons/villa-le-mazet-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">By the sea · Six-Fours-les-Plages</span>
-        <span class="carte-nom">Villa Le Mazet</span>
-        <span class="carte-chiffres">8 adults and 6 children, or 10 adults · 6 bedrooms, including a children’s dorm</span>
-        <span class="carte-prix" data-prix>from €400 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="mer" data-personnes="12" data-piscine="0" data-cheminee="1">
-      <a href="#villa-bakea" class="carte-lien" data-ouvre-fiche="villa-bakea" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Six-Fours-les-Plages</span>
+          <span class="carte-nom">Villa Le Mazet</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>8 adults and 6 children, or 10 adults · 6 bedrooms, including a children’s dorm</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M2 19c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M7 12V5a2 2 0 0 1 4 0 M15 12V5a2 2 0 0 1 4 0 M7 8h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pool</span><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €400 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="mer" data-personnes="12" data-piscine="0" data-cheminee="1">
+        <a href="#villa-bakea" class="carte-lien" data-ouvre-fiche="villa-bakea" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/villa-bakea-1-960.webp" srcset="/assets/images/maisons/villa-bakea-1-480.webp 480w, /assets/images/maisons/villa-bakea-1-640.webp 640w, /assets/images/maisons/villa-bakea-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/villa-bakea-1-960.webp" srcset="/assets/images/maisons/villa-bakea-1-480.webp 480w, /assets/images/maisons/villa-bakea-1-640.webp 640w, /assets/images/maisons/villa-bakea-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">By the sea · Biarritz</span>
-        <span class="carte-nom">Villa Bakea</span>
-        <span class="carte-chiffres">12 guests · 6 bedrooms, including a 70 m² master suite</span>
-        <span class="carte-prix" data-prix>from €450 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="mer" data-personnes="6" data-piscine="0" data-cheminee="0">
-      <a href="#la-garonne" class="carte-lien" data-ouvre-fiche="la-garonne" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Biarritz</span>
+          <span class="carte-nom">Villa Bakea</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>12 guests · 6 bedrooms, including a 70 m² master suite</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €450 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="mer" data-personnes="6" data-piscine="0" data-cheminee="0">
+        <a href="#la-garonne" class="carte-lien" data-ouvre-fiche="la-garonne" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/la-garonne-1-960.webp" srcset="/assets/images/maisons/la-garonne-1-480.webp 480w, /assets/images/maisons/la-garonne-1-640.webp 640w, /assets/images/maisons/la-garonne-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/la-garonne-1-960.webp" srcset="/assets/images/maisons/la-garonne-1-480.webp 480w, /assets/images/maisons/la-garonne-1-640.webp 640w, /assets/images/maisons/la-garonne-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">By the sea · Saint-Tropez</span>
-        <span class="carte-nom">La Garonne</span>
-        <span class="carte-chiffres">4 adults and 2 children · 2 bedrooms</span>
-        <span class="carte-prix" data-prix>from €390 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="mer" data-personnes="8" data-piscine="1" data-cheminee="1">
-      <a href="#villa-u-dolce" class="carte-lien" data-ouvre-fiche="villa-u-dolce" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Saint-Tropez</span>
+          <span class="carte-nom">La Garonne</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>4 adults and 2 children · 2 bedrooms</span></span>
+          <span class="carte-prix" data-prix>from €390 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="mer" data-personnes="8" data-piscine="1" data-cheminee="1">
+        <a href="#villa-u-dolce" class="carte-lien" data-ouvre-fiche="villa-u-dolce" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/villa-u-dolce-1-960.webp" srcset="/assets/images/maisons/villa-u-dolce-1-480.webp 480w, /assets/images/maisons/villa-u-dolce-1-640.webp 640w, /assets/images/maisons/villa-u-dolce-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/villa-u-dolce-1-960.webp" srcset="/assets/images/maisons/villa-u-dolce-1-480.webp 480w, /assets/images/maisons/villa-u-dolce-1-640.webp 640w, /assets/images/maisons/villa-u-dolce-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">By the sea · Porto-Vecchio</span>
-        <span class="carte-nom">Villa U Dolce</span>
-        <span class="carte-chiffres">8 guests · 4 double bedrooms and 2 bunk beds</span>
-        <span class="carte-prix" data-prix>from €3,300 a week</span>
-      </a>
-    </li><li class="carte-maison" data-dest="montagne" data-personnes="" data-piscine="0" data-cheminee="1">
-      <a href="#la-grange-du-genepy" class="carte-lien" data-ouvre-fiche="la-grange-du-genepy" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Porto-Vecchio</span>
+          <span class="carte-nom">Villa U Dolce</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>8 guests · 4 double bedrooms and 2 bunk beds</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M2 19c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M7 12V5a2 2 0 0 1 4 0 M15 12V5a2 2 0 0 1 4 0 M7 8h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pool</span><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €3,300 a week</span>
+        </a>
+      </li>
+      </ul>
+    </div><div class="m-groupe" data-groupe="montagne">
+      <div class="conteneur m-groupe-tete">
+        <h2 class="m-groupe-titre">In the mountains</h2>
+        <p class="m-groupe-lieu">Val d’Isère</p>
+        <p class="m-groupe-nombre"><b data-groupe-compte>9</b></p>
+      </div>
+      <ul class="conteneur cartes rangee" data-rangee data-rangee-label="Houses in the mountains, scroll sideways">
+      <li class="carte-maison" data-dest="montagne" data-personnes="" data-piscine="0" data-cheminee="1">
+        <a href="#la-grange-du-genepy" class="carte-lien" data-ouvre-fiche="la-grange-du-genepy" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/la-grange-du-genepy-1-960.webp" srcset="/assets/images/maisons/la-grange-du-genepy-1-480.webp 480w, /assets/images/maisons/la-grange-du-genepy-1-640.webp 640w, /assets/images/maisons/la-grange-du-genepy-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/la-grange-du-genepy-1-960.webp" srcset="/assets/images/maisons/la-grange-du-genepy-1-480.webp 480w, /assets/images/maisons/la-grange-du-genepy-1-640.webp 640w, /assets/images/maisons/la-grange-du-genepy-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">In the mountains · Val d’Isère</span>
-        <span class="carte-nom">La Grange du Génépy</span>
-        <span class="carte-chiffres">Capacity on request · 3 bedrooms with a view, 3 bathrooms</span>
-        <span class="carte-prix" data-prix>from €600 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="montagne" data-personnes="" data-piscine="0" data-cheminee="1">
-      <a href="#la-residence-de-l-isere" class="carte-lien" data-ouvre-fiche="la-residence-de-l-isere" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Val d’Isère</span>
+          <span class="carte-nom">La Grange du Génépy</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Capacity on request · 3 bedrooms with a view, 3 bathrooms</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €600 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="montagne" data-personnes="" data-piscine="0" data-cheminee="1">
+        <a href="#la-residence-de-l-isere" class="carte-lien" data-ouvre-fiche="la-residence-de-l-isere" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/la-residence-de-l-isere-1-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-1-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-1-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/la-residence-de-l-isere-1-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-1-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-1-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">In the mountains · Val d’Isère</span>
-        <span class="carte-nom">La Résidence de l’Isère</span>
-        <span class="carte-chiffres">Capacity on request · 3 bedrooms over two floors</span>
-        <span class="carte-prix" data-prix>from €600 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="1">
-      <a href="#le-centre-du-village" class="carte-lien" data-ouvre-fiche="le-centre-du-village" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Val d’Isère</span>
+          <span class="carte-nom">La Résidence de l’Isère</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Capacity on request · 3 bedrooms over two floors</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €600 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="1">
+        <a href="#le-centre-du-village" class="carte-lien" data-ouvre-fiche="le-centre-du-village" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/le-centre-du-village-1-960.webp" srcset="/assets/images/maisons/le-centre-du-village-1-480.webp 480w, /assets/images/maisons/le-centre-du-village-1-640.webp 640w, /assets/images/maisons/le-centre-du-village-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/le-centre-du-village-1-960.webp" srcset="/assets/images/maisons/le-centre-du-village-1-480.webp 480w, /assets/images/maisons/le-centre-du-village-1-640.webp 640w, /assets/images/maisons/le-centre-du-village-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">In the mountains · Val d’Isère</span>
-        <span class="carte-nom">Le Centre du Village</span>
-        <span class="carte-chiffres">6 guests · 3 double bedrooms with a view</span>
-        <span class="carte-prix" data-prix>from €350 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="1">
-      <a href="#le-vallon-de-la-face" class="carte-lien" data-ouvre-fiche="le-vallon-de-la-face" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Val d’Isère</span>
+          <span class="carte-nom">Le Centre du Village</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>6 guests · 3 double bedrooms with a view</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €350 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="1">
+        <a href="#le-vallon-de-la-face" class="carte-lien" data-ouvre-fiche="le-vallon-de-la-face" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/le-vallon-de-la-face-1-960.webp" srcset="/assets/images/maisons/le-vallon-de-la-face-1-480.webp 480w, /assets/images/maisons/le-vallon-de-la-face-1-640.webp 640w, /assets/images/maisons/le-vallon-de-la-face-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="641" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/le-vallon-de-la-face-1-960.webp" srcset="/assets/images/maisons/le-vallon-de-la-face-1-480.webp 480w, /assets/images/maisons/le-vallon-de-la-face-1-640.webp 640w, /assets/images/maisons/le-vallon-de-la-face-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="641" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">In the mountains · Val d’Isère</span>
-        <span class="carte-nom">Le Vallon de la Face</span>
-        <span class="carte-chiffres">6 guests · Master bedroom with dressing room and bathroom</span>
-        <span class="carte-prix" data-prix>from €2,400 a week</span>
-      </a>
-    </li><li class="carte-maison" data-dest="montagne" data-personnes="4" data-piscine="0" data-cheminee="0">
-      <a href="#les-hameaux-de-val" class="carte-lien" data-ouvre-fiche="les-hameaux-de-val" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Val d’Isère</span>
+          <span class="carte-nom">Le Vallon de la Face</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>6 guests · Master bedroom with dressing room and bathroom</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €2,400 a week</span>
+        </a>
+      </li><li class="carte-maison" data-dest="montagne" data-personnes="4" data-piscine="0" data-cheminee="0">
+        <a href="#les-hameaux-de-val" class="carte-lien" data-ouvre-fiche="les-hameaux-de-val" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/les-hameaux-de-val-1-960.webp" srcset="/assets/images/maisons/les-hameaux-de-val-1-480.webp 480w, /assets/images/maisons/les-hameaux-de-val-1-640.webp 640w, /assets/images/maisons/les-hameaux-de-val-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/les-hameaux-de-val-1-960.webp" srcset="/assets/images/maisons/les-hameaux-de-val-1-480.webp 480w, /assets/images/maisons/les-hameaux-de-val-1-640.webp 640w, /assets/images/maisons/les-hameaux-de-val-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">In the mountains · Val d’Isère</span>
-        <span class="carte-nom">Les Hameaux de Val</span>
-        <span class="carte-chiffres">4 guests · 1 bedroom and 1 bunk-bed cabin</span>
-        <span class="carte-prix" data-prix>from €290 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="montagne" data-personnes="5" data-piscine="0" data-cheminee="0">
-      <a href="#vue-panoramique" class="carte-lien" data-ouvre-fiche="vue-panoramique" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Val d’Isère</span>
+          <span class="carte-nom">Les Hameaux de Val</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>4 guests · 1 bedroom and 1 bunk-bed cabin</span></span>
+          <span class="carte-prix" data-prix>from €290 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="montagne" data-personnes="5" data-piscine="0" data-cheminee="0">
+        <a href="#vue-panoramique" class="carte-lien" data-ouvre-fiche="vue-panoramique" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/vue-panoramique-1-960.webp" srcset="/assets/images/maisons/vue-panoramique-1-480.webp 480w, /assets/images/maisons/vue-panoramique-1-640.webp 640w, /assets/images/maisons/vue-panoramique-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/vue-panoramique-1-960.webp" srcset="/assets/images/maisons/vue-panoramique-1-480.webp 480w, /assets/images/maisons/vue-panoramique-1-640.webp 640w, /assets/images/maisons/vue-panoramique-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">In the mountains · Val d’Isère</span>
-        <span class="carte-nom">Vue Panoramique</span>
-        <span class="carte-chiffres">Up to 5 guests · 1 master cabin and 1 room with 3 bunk beds</span>
-        <span class="carte-prix" data-prix>from €300 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="0">
-      <a href="#les-hauts-de-val" class="carte-lien" data-ouvre-fiche="les-hauts-de-val" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Val d’Isère</span>
+          <span class="carte-nom">Vue Panoramique</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Up to 5 guests · 1 master cabin and 1 room with 3 bunk beds</span></span>
+          <span class="carte-prix" data-prix>from €300 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="0">
+        <a href="#les-hauts-de-val" class="carte-lien" data-ouvre-fiche="les-hauts-de-val" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/les-hauts-de-val-1-960.webp" srcset="/assets/images/maisons/les-hauts-de-val-1-480.webp 480w, /assets/images/maisons/les-hauts-de-val-1-640.webp 640w, /assets/images/maisons/les-hauts-de-val-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/les-hauts-de-val-1-960.webp" srcset="/assets/images/maisons/les-hauts-de-val-1-480.webp 480w, /assets/images/maisons/les-hauts-de-val-1-640.webp 640w, /assets/images/maisons/les-hauts-de-val-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">In the mountains · Val d’Isère</span>
-        <span class="carte-nom">Les Hauts de Val</span>
-        <span class="carte-chiffres">6 guests · 2 bedrooms, mountain view</span>
-        <span class="carte-prix" data-prix>from €300 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="montagne" data-personnes="3" data-piscine="0" data-cheminee="0">
-      <a href="#les-jardins-de-val" class="carte-lien" data-ouvre-fiche="les-jardins-de-val" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Val d’Isère</span>
+          <span class="carte-nom">Les Hauts de Val</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>6 guests · 2 bedrooms, mountain view</span></span>
+          <span class="carte-prix" data-prix>from €300 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="montagne" data-personnes="3" data-piscine="0" data-cheminee="0">
+        <a href="#les-jardins-de-val" class="carte-lien" data-ouvre-fiche="les-jardins-de-val" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/les-jardins-de-val-1-960.webp" srcset="/assets/images/maisons/les-jardins-de-val-1-480.webp 480w, /assets/images/maisons/les-jardins-de-val-1-640.webp 640w, /assets/images/maisons/les-jardins-de-val-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/les-jardins-de-val-1-960.webp" srcset="/assets/images/maisons/les-jardins-de-val-1-480.webp 480w, /assets/images/maisons/les-jardins-de-val-1-640.webp 640w, /assets/images/maisons/les-jardins-de-val-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">In the mountains · Val d’Isère</span>
-        <span class="carte-nom">Les Jardins de Val</span>
-        <span class="carte-chiffres">2 guests, or 3 with a child · 1 bedroom</span>
-        <span class="carte-prix" data-prix>from €100 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="1">
-      <a href="#les-glaciers" class="carte-lien" data-ouvre-fiche="les-glaciers" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Val d’Isère</span>
+          <span class="carte-nom">Les Jardins de Val</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 guests, or 3 with a child · 1 bedroom</span></span>
+          <span class="carte-prix" data-prix>from €100 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="1">
+        <a href="#les-glaciers" class="carte-lien" data-ouvre-fiche="les-glaciers" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/les-glaciers-1-960.webp" srcset="/assets/images/maisons/les-glaciers-1-480.webp 480w, /assets/images/maisons/les-glaciers-1-640.webp 640w, /assets/images/maisons/les-glaciers-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/les-glaciers-1-960.webp" srcset="/assets/images/maisons/les-glaciers-1-480.webp 480w, /assets/images/maisons/les-glaciers-1-640.webp 640w, /assets/images/maisons/les-glaciers-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">In the mountains · Val d’Isère</span>
-        <span class="carte-nom">Les Glaciers</span>
-        <span class="carte-chiffres">6 guests · 3 bedrooms, including a master suite</span>
-        <span class="carte-prix" data-prix>from €800 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="ailleurs" data-personnes="8" data-piscine="1" data-cheminee="0">
-      <a href="#villa-dar-saada" class="carte-lien" data-ouvre-fiche="villa-dar-saada" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Val d’Isère</span>
+          <span class="carte-nom">Les Glaciers</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>6 guests · 3 bedrooms, including a master suite</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €800 a night</span>
+        </a>
+      </li>
+      </ul>
+    </div><div class="m-groupe" data-groupe="ailleurs">
+      <div class="conteneur m-groupe-tete">
+        <h2 class="m-groupe-titre">Elsewhere</h2>
+        <p class="m-groupe-lieu">Marrakech and Saint-Rémy-de-Provence</p>
+        <p class="m-groupe-nombre"><b data-groupe-compte>2</b></p>
+      </div>
+      <ul class="conteneur cartes rangee" data-rangee data-rangee-label="Houses elsewhere, scroll sideways">
+      <li class="carte-maison" data-dest="ailleurs" data-personnes="8" data-piscine="1" data-cheminee="0">
+        <a href="#villa-dar-saada" class="carte-lien" data-ouvre-fiche="villa-dar-saada" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/villa-dar-saada-1-960.webp" srcset="/assets/images/maisons/villa-dar-saada-1-480.webp 480w, /assets/images/maisons/villa-dar-saada-1-640.webp 640w, /assets/images/maisons/villa-dar-saada-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/villa-dar-saada-1-960.webp" srcset="/assets/images/maisons/villa-dar-saada-1-480.webp 480w, /assets/images/maisons/villa-dar-saada-1-640.webp 640w, /assets/images/maisons/villa-dar-saada-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">Elsewhere · Marrakech</span>
-        <span class="carte-nom">Villa Dar Saada</span>
-        <span class="carte-chiffres">8 guests · 4 bedrooms, 4 bathrooms</span>
-        <span class="carte-prix" data-prix>€460 a night</span>
-      </a>
-    </li><li class="carte-maison" data-dest="ailleurs" data-personnes="14" data-piscine="1" data-cheminee="1">
-      <a href="#le-mas-de-la-fontaine" class="carte-lien" data-ouvre-fiche="le-mas-de-la-fontaine" data-sans-transition>
-        <figure class="media carte-media" style="--cadrage:50% 50%">
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Marrakech</span>
+          <span class="carte-nom">Villa Dar Saada</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>8 guests · 4 bedrooms, 4 bathrooms</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M2 19c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M7 12V5a2 2 0 0 1 4 0 M15 12V5a2 2 0 0 1 4 0 M7 8h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pool</span></span>
+          <span class="carte-prix" data-prix>€460 a night</span>
+        </a>
+      </li><li class="carte-maison" data-dest="ailleurs" data-personnes="14" data-piscine="1" data-cheminee="1">
+        <a href="#le-mas-de-la-fontaine" class="carte-lien" data-ouvre-fiche="le-mas-de-la-fontaine" data-sans-transition>
+          <span class="carte-cadre"><figure class="media carte-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/maisons/le-mas-de-la-fontaine-1-960.webp" srcset="/assets/images/maisons/le-mas-de-la-fontaine-1-480.webp 480w, /assets/images/maisons/le-mas-de-la-fontaine-1-640.webp 640w, /assets/images/maisons/le-mas-de-la-fontaine-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+    <img src="/assets/images/maisons/le-mas-de-la-fontaine-1-960.webp" srcset="/assets/images/maisons/le-mas-de-la-fontaine-1-480.webp 480w, /assets/images/maisons/le-mas-de-la-fontaine-1-640.webp 640w, /assets/images/maisons/le-mas-de-la-fontaine-1-960.webp 960w" sizes="(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
   </picture>
-</figure>
-        <span class="carte-dest">Elsewhere · Saint-Rémy-de-Provence</span>
-        <span class="carte-nom">Le Mas de la Fontaine</span>
-        <span class="carte-chiffres">12 to 14 guests · 6 bedrooms, each with its own bathroom</span>
-        <span class="carte-prix" data-prix>from €1,100 a night</span>
-      </a>
-    </li>
-  </ul>
+</figure><span class="carte-voir" aria-hidden="true">See the details</span></span>
+          <span class="carte-dest">Saint-Rémy-de-Provence</span>
+          <span class="carte-nom">Le Mas de la Fontaine</span>
+          <span class="carte-chiffres"><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>12 to 14 guests · 6 bedrooms, each with its own bathroom</span></span>
+          <span class="carte-atouts"><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M2 19c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M7 12V5a2 2 0 0 1 4 0 M15 12V5a2 2 0 0 1 4 0 M7 8h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pool</span><span><svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Fireplace</span></span>
+          <span class="carte-prix" data-prix>from €1,100 a night</span>
+        </a>
+      </li>
+      </ul>
+    </div>
+  </div>
 </section>
 <section class="fiches fond-ivoire" id="fiches" aria-label="House details" data-recouvrement data-sans-effet>
   <div class="fiches-barre">

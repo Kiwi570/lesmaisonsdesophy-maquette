@@ -74,7 +74,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-17T16:49:58+01:00",
-          "fin": "",
+          "fin": "2026-12-17T16:50:11+01:00",
           "horloge": true
         },
         {
@@ -89,6 +89,20 @@
           "budget": 0,
           "debut": "2026-12-17T14:27:39+01:00",
           "fin": "2026-12-17T14:35:35+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit complet à la validation",
+          "budget": 0,
+          "debut": "2026-12-17T16:51:24+01:00",
+          "fin": "2026-12-17T17:30:01+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "ajout à la bibliothèque",
+          "budget": 0,
+          "debut": "2026-12-17T17:30:01+01:00",
+          "fin": "2026-12-17T17:49:14+01:00",
           "horloge": true
         }
       ],
@@ -116,6 +130,18 @@
           "debut": "2026-12-17T15:23:31+01:00",
           "fin": "2026-12-17T15:24:24+01:00",
           "horloge": true
+        },
+        {
+          "pour": "note wouhaou et suite de la v1",
+          "debut": "2026-12-17T16:50:36+01:00",
+          "fin": "2026-12-17T16:51:24+01:00",
+          "horloge": true
+        },
+        {
+          "pour": "choix pour l'index de la bibliothèque et leçons",
+          "debut": "2026-12-17T17:41:54+01:00",
+          "fin": "2026-12-17T17:47:50+01:00",
+          "horloge": true
         }
       ],
       "allersRetours": 0,
@@ -131,8 +157,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 7,
-        "passes": 11,
-        "minutesDePasses": 96,
+        "passes": 13,
+        "minutesDePasses": 134,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -301,6 +327,32 @@
             "aRegarder": 16,
             "statut": "complet",
             "parControle": {}
+          },
+          {
+            "id": "20261217-165127-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-17T16:51:27+01:00",
+            "fin": "2026-12-17T17:29:19+01:00",
+            "minutes": 37.9,
+            "echecs": 0,
+            "aRegarder": 35,
+            "statut": "INCOMPLET",
+            "parControle": {}
+          },
+          {
+            "id": "20261217-172931-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/conciergerie",
+            "etapes": "fichiers,bords",
+            "debut": "2026-12-17T17:29:31+01:00",
+            "fin": "2026-12-17T17:29:52+01:00",
+            "minutes": 0.4,
+            "echecs": 0,
+            "aRegarder": 2,
+            "statut": "complet",
+            "parControle": {}
           }
         ],
         "echecsPremierRapide": 14,
@@ -312,6 +364,125 @@
             "premier écran : bouton principal hors de l’écran": 1,
             "textes qui se chevauchent": 3
           }
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "revue de l'expérience",
+          "budget": 30,
+          "debut": "2026-12-17T17:58:57+01:00",
+          "fin": "2026-12-17T18:15:01+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "construction des ajustements",
+          "budget": 60,
+          "debut": "2026-12-17T18:15:01+01:00",
+          "fin": "2026-12-17T18:20:05+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit standard",
+          "budget": 30,
+          "debut": "2026-12-17T18:20:05+01:00",
+          "fin": "2026-12-17T18:41:49+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit complet",
+          "budget": 45,
+          "debut": "2026-12-17T18:41:49+01:00",
+          "fin": "2026-12-17T19:20:53+01:00",
+          "horloge": true
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 0,
+        "passes": 4,
+        "minutesDePasses": 64,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261217-181506-rapide",
+            "niveau": "rapide",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-17T18:15:06+01:00",
+            "fin": "2026-12-17T18:19:37+01:00",
+            "minutes": 4.5,
+            "echecs": 7,
+            "aRegarder": 3,
+            "statut": "échecs",
+            "parControle": {
+              "zone tactile sous 44 px": 6,
+              "accessibilité (axe) : listitem": 1
+            }
+          },
+          {
+            "id": "20261217-181946-rapide-cible-partiel",
+            "niveau": "rapide",
+            "pages": "/",
+            "etapes": "fichiers,mesures",
+            "debut": "2026-12-17T18:19:46+01:00",
+            "fin": "2026-12-17T18:19:58+01:00",
+            "minutes": 0.2,
+            "echecs": 0,
+            "aRegarder": 3,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261217-182006-standard",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-17T18:20:06+01:00",
+            "fin": "2026-12-17T18:40:45+01:00",
+            "minutes": 20.7,
+            "echecs": 0,
+            "aRegarder": 26,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261217-184149-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-17T18:41:49+01:00",
+            "fin": "2026-12-17T19:20:40+01:00",
+            "minutes": 38.9,
+            "echecs": 0,
+            "aRegarder": 28,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "echecsPremierRapide": 7,
+        "premierPassage": {
+          "id": "20261217-182006-standard",
+          "echecs": 0,
+          "parControle": {}
         }
       },
       "effetsRetires": [],

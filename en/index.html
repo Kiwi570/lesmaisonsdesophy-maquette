@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1" data-curseur>
+<html lang="en" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,15 +38,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#4A0F1A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,6 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
   <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home" aria-current="page">Home</a></li><li style="--i:1"><a href="/en/maisons" class="menu-lien" data-libelle="The houses">The houses</a></li><li style="--i:2"><a href="/en/conciergerie" class="menu-lien" data-libelle="Concierge">Concierge</a></li><li style="--i:3"><a href="/en/sophy" class="menu-lien" data-libelle="Sophy">Sophy</a></li><li style="--i:4"><a href="/en/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
   <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Write to Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <svg class="menu-cle" viewBox="0 0 200 560" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="30"/><path d="M100 178 V520 M100 430 H150 V460 M100 480 H140 V508 M100 300 h22"/></g></svg>
   <p><a class="entete-langue" href="/" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -137,7 +138,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </svg>
     <p data-anime>Apartments, chalets and villas chosen for their character, comfort and location: at the foot of the slopes, in the middle of nature, in the heart of a village.</p>
   </div>
-  <ul class="conteneur cats-liste" data-anime="cascade">
+  <ul class="conteneur cats-liste rangee" data-anime="cascade" data-rangee data-rangee-label="The three destinations, scroll sideways">
     <li class="cat">
       <a class="cat-lien" href="/en/maisons?destination=mer" data-libelle="The houses">
         <figure class="media cat-media" data-survol="incline" style="--cadrage:50% 50%">
@@ -177,17 +178,22 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="derriere" id="derriere" data-moment data-scene data-entete-cache data-etat="0">
   <div class="derriere-cadre" data-collant>
+    <svg class="derriere-cle" viewBox="0 0 200 560" aria-hidden="true" data-visuel><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="30"/><path d="M100 178 V520 M100 430 H150 V460 M100 480 H140 V508 M100 300 h22"/></g></svg>
     <div class="derriere-texte">
       <h2 class="derriere-titre">Behind the listing</h2>
       <div class="derriere-etats">
-        <p class="derriere-etat derriere-etat--intro">A listing is a photo and a price. Scroll down: here is everything Sophy does before the first rental.</p>
+        <div class="derriere-etat derriere-etat--intro">
+          <p class="derriere-intro">A listing is a photo and a price. Scroll down: here is everything Sophy does before the first rental.</p>
+          <p class="derriere-invite" aria-hidden="true"><span>Scroll down</span><i></i></p>
+        </div>
         <div class="derriere-etat derriere-etat--etapes" aria-hidden="true">
           <p class="derriere-compteur" data-indicateur><span>step</span> <b data-compteur-etape>1</b> <span>of 6</span></p>
           <ol class="derriere-barre"><li style="--i:1"></li><li style="--i:2"></li><li style="--i:3"></li><li style="--i:4"></li><li style="--i:5"></li><li style="--i:6"></li></ol>
+          <ol class="derriere-sommaire"><li><span class="ds-num">1</span><span class="ds-nom">The visit</span><svg class="ds-coche" viewBox="0 0 16 16"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></li><li><span class="ds-num">2</span><span class="ds-nom">Description and photos</span><svg class="ds-coche" viewBox="0 0 16 16"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></li><li><span class="ds-num">3</span><span class="ds-nom">The person who welcomes</span><svg class="ds-coche" viewBox="0 0 16 16"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></li><li><span class="ds-num">4</span><span class="ds-nom">The listing</span><svg class="ds-coche" viewBox="0 0 16 16"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></li><li><span class="ds-num">5</span><span class="ds-nom">The documents</span><svg class="ds-coche" viewBox="0 0 16 16"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></li><li><span class="ds-num">6</span><span class="ds-nom">The schedule</span><svg class="ds-coche" viewBox="0 0 16 16"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></li></ol>
         </div>
         <div class="derriere-etat derriere-etat--fin">
           <p>Six steps, and the house is ready to welcome guests.</p>
-          <p class="derriere-actions"><a href="/en/contact?sujet=proprietaire" class="bouton" data-libelle="Contact">Entrust my house to Sophy</a><a href="/en/conciergerie" class="lien-fleche" data-libelle="Concierge">See the concierge service</a></p>
+          <p class="derriere-actions"><a href="/en/contact?sujet=proprietaire" class="bouton" data-libelle="Contact" data-survol="magnetique">Entrust my house to Sophy</a><a href="/en/conciergerie" class="lien-fleche" data-libelle="Concierge">See the concierge service</a></p>
         </div>
       </div>
     </div>
@@ -198,6 +204,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/annonce-u-dolce-1280.webp" srcset="/assets/images/annonce-u-dolce-480.webp 480w, /assets/images/annonce-u-dolce-640.webp 640w, /assets/images/annonce-u-dolce-960.webp 960w, /assets/images/annonce-u-dolce-1280.webp 1280w" sizes="(max-width: 760px) 90vw, 520px" alt="Teak terrace and pool at Villa U Dolce" width="1280" height="960" loading="lazy" decoding="async">
   </picture>
 </figure>
+        <p class="annonce-tampon" aria-hidden="true"><b>Ready to rent</b></p>
         <div class="annonce-corps">
           <p class="annonce-site">lesmaisonsdesophy.com</p>
           <h3>Villa U Dolce</h3>
@@ -206,15 +213,22 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <p class="annonce-prix" data-prix>from €3,300 a week</p>
         </div>
       </article>
-      <article class="feuillet f1"><header><span class="f-num">1</span><h3>The visit</h3></header><p>Sophy visits the house and notes everything needed for a complete file.</p><div class="f-illus"><svg class="f-plan" viewBox="0 0 320 200" aria-hidden="true" data-visuel>
+      <article class="feuillet f1"><header><span class="f-num">1</span><h3>The visit</h3></header><span class="f-tampon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Done</b></span><p>Sophy visits the house and notes everything needed for a complete file.</p><div class="f-illus"><svg class="f-plan" viewBox="0 0 320 200" aria-hidden="true" data-visuel>
   <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-    <path pathLength="1" d="M10 10 H310 V190 H10 Z"/>
-    <path pathLength="1" d="M130 10 V120 M10 120 H200 M200 120 V190 M240 10 V80 H310"/>
-    <path pathLength="1" d="M130 70 a22 22 0 0 1 22 22 M60 120 a20 20 0 0 0 -20 20 M200 150 a18 18 0 0 1 18 -18"/>
-    <path pathLength="1" d="M30 30 h70 v40 h-70 z M220 140 h70 v34 h-70 z" stroke-dasharray="4 6"/>
+    <path pathLength="1" d="M10 10 H310 V150 H10 Z"/>
+    <path pathLength="1" d="M150 10 V150 M230 10 V150 M10 95 H150 M150 80 H310"/>
+    <path pathLength="1" d="M150 40 a18 18 0 0 1 -18 18 M230 30 a16 16 0 0 1 16 16 M150 112 a16 16 0 0 0 16 16 M230 100 a16 16 0 0 0 16 16 M60 95 a18 18 0 0 1 18 -18 M100 150 a20 20 0 0 1 20 -20"/>
+    <path pathLength="1" d="M60 164 H260 V192 H60 Z" stroke-dasharray="5 6"/>
+  </g>
+  <g class="f-plan-noms">
+    <text x="80" y="58">Living</text><text x="80" y="128">Kitchen</text>
+    <text x="190" y="50">Bed. 1</text><text x="270" y="50">Bed. 2</text>
+    <text x="190" y="120">Bed. 3</text><text x="270" y="120">Bed. 4</text>
+    <text x="160" y="183" class="f-plan-piscine">Pool 12 × 4 m</text>
+    <text x="288" y="183" class="f-plan-surface">200 m²</text>
   </g>
 </svg></div></article>
-      <article class="feuillet f2"><header><span class="f-num">2</span><h3>Description and photos</h3></header><p class="masque-ecran-bas">A description written for the house, its photos, its inventory and a standard check-in report.</p>
+      <article class="feuillet f2"><header><span class="f-num">2</span><h3>Description and photos</h3></header><span class="f-tampon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Done</b></span><p class="masque-ecran-bas">A description written for the house, its photos, its inventory and a standard check-in report.</p>
         <div class="f-illus f2-illus">
           <div class="f2-photos"><figure class="media f2-photo" style="--cadrage:50% 50%">
   <picture>
@@ -231,26 +245,45 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure></div>
           <ul class="f2-inventaire"><li style="--i:1">Living room with fireplace</li><li style="--i:2">4 double bedrooms</li><li style="--i:3">2 bunk beds</li><li style="--i:4">3 bathrooms</li><li style="--i:5">Heated pool 12 × 4 m</li><li style="--i:6">Cot, high chair</li></ul>
         </div></article>
-      <article class="feuillet f3"><header><span class="f-num">3</span><h3>The person who welcomes</h3></header><p>Sophy meets the person in charge of welcoming guests on site and trains them: procedure, cleaning, guest follow-up.</p>
+      <article class="feuillet f3"><header><span class="f-num">3</span><h3>The person who welcomes</h3></header><span class="f-tampon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Done</b></span><p>Sophy meets the person in charge of welcoming guests on site and trains them: procedure, cleaning, guest follow-up.</p>
         <ul class="f-illus f3-liste">
-          <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 10 V20 L27 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Arrival from 4 pm</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 30 V12 M5 22 H35 V30 M5 26 H35 M10 22 v-5 h9 v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Beds made on arrival</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 35 V6 H30 V35 M6 35 H34 M24 21 h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Departure at 10 am</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 14 H34 V20 H6 Z M8 20 H32 V26 H8 Z M6 26 H34 V32 H6 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Cleaning, sheets and linen: €440</span></li>
+          <li style="--i:0"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 10 V20 L27 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Arrival from 4 pm</span></li><li style="--i:1"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 30 V12 M5 22 H35 V30 M5 26 H35 M10 22 v-5 h9 v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Beds made on arrival</span></li><li style="--i:2"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 35 V6 H30 V35 M6 35 H34 M24 21 h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Departure at 10 am</span></li><li style="--i:3"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 14 H34 V20 H6 Z M8 20 H32 V26 H8 Z M6 26 H34 V32 H6 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Cleaning, sheets and linen: €440</span></li>
         </ul></article>
-      <article class="feuillet f4"><header><span class="f-num">4</span><h3>The listing</h3></header><p>A detailed listing on lesmaisonsdesophy.com and on several holiday-rental websites.</p>
-        <div class="f-illus f4-navigateur" aria-hidden="true">
-          <div class="f4-barre"><i></i><i></i><i></i><span>lesmaisonsdesophy.com</span></div>
-          <div class="f4-page"><figure class="media f4-photo" style="--cadrage:50% 50%">
+      <article class="feuillet f4"><header><span class="f-num">4</span><h3>The listing</h3></header><span class="f-tampon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Done</b></span><p>A detailed listing on lesmaisonsdesophy.com and on several holiday-rental websites.</p>
+        <div class="f-illus f4-scene" aria-hidden="true">
+          <div class="f4-navigateur">
+            <div class="f4-barre"><i></i><i></i><i></i><span>lesmaisonsdesophy.com</span></div>
+            <div class="f4-page"><figure class="media f4-photo" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/annonce-u-dolce-1280.webp" srcset="/assets/images/annonce-u-dolce-480.webp 480w, /assets/images/annonce-u-dolce-640.webp 640w, /assets/images/annonce-u-dolce-960.webp 960w, /assets/images/annonce-u-dolce-1280.webp 1280w" sizes="200px" alt="" width="1280" height="960" loading="lazy" decoding="async">
+    <img src="/assets/images/annonce-u-dolce-1280.webp" srcset="/assets/images/annonce-u-dolce-480.webp 480w, /assets/images/annonce-u-dolce-640.webp 640w, /assets/images/annonce-u-dolce-960.webp 960w, /assets/images/annonce-u-dolce-1280.webp 1280w" sizes="220px" alt="" width="1280" height="960" loading="lazy" decoding="async">
   </picture>
-</figure><div><b>Villa U Dolce</b><span></span><span></span><span class="court"></span></div></div>
+</figure><div class="f4-infos"><b>Villa U Dolce</b><small>Porto-Vecchio, South Corsica</small><small>8 guests · 4 bedrooms</small><strong>from €3,300 a week</strong><span class="f4-bouton">Ask for my dates</span></div></div>
+          </div>
+          <svg class="f4-curseur" viewBox="0 0 24 24"><path d="M5 3 L19 12.5 L12.2 13.8 L9 20.5 Z" fill="#fff" stroke="#22171a" stroke-width="1.6" stroke-linejoin="round"/></svg>
         </div></article>
-      <article class="feuillet f5"><header><span class="f-num">5</span><h3>The documents</h3></header><p>Everything exchanged with guests is ready.</p>
-        <div class="f-illus f5-docs"><div class="f5-doc" style="--i:0"><b>Draft contract</b><span></span><span></span><span class="court"></span></div><div class="f5-doc" style="--i:1"><b>Check-in report</b><span></span><span></span><span class="court"></span></div><div class="f5-doc" style="--i:2"><b>Reply templates</b><span></span><span></span><span class="court"></span></div></div></article>
-      <article class="feuillet f6"><header><span class="f-num">6</span><h3>The schedule</h3></header><p>A rental schedule for the period the owner chooses, as they wish.</p>
-        <div class="f-illus f6-planning"><p class="f6-exemple">Sample schedule</p>
-          <ol class="f6-jours"><li class="samedi loue">S</li><li class=" loue">S</li><li class=" loue">M</li><li class=" loue">T</li><li class=" loue">W</li><li class=" loue">T</li><li class=" loue">F</li><li class="samedi loue2">S</li><li class=" loue2">S</li><li class=" loue2">M</li><li class=" loue2">T</li><li class=" loue2">W</li><li class=" loue2">T</li><li class=" loue2">F</li><li class="samedi">S</li></ol>
-          <p class="f6-legende"><span><i style="background:#ead9c0"></i>Week 1</span><span><i style="background:#e7c9cd"></i>Week 2</span><span><i style="background:var(--bordeaux)"></i>Saturday: check-out and check-in</span></p>
-        </div></article>
+      <article class="feuillet f5"><header><span class="f-num">5</span><h3>The documents</h3></header><span class="f-tampon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Done</b></span><p>Everything exchanged with guests is ready.</p>
+        <div class="f-illus"><div class="f5-docs ">
+  <div class="f5-doc f5-contrat" style="--i:0"><b>Draft contract</b><span></span><span></span><span class="court"></span><span></span>
+    <p class="f5-signe"><svg class="f5-paraphe" viewBox="0 0 120 34" aria-hidden="true"><path pathLength="1" d="M4 24 C 14 6, 22 6, 20 20 S 30 30, 38 16 S 52 4, 50 22 S 64 28, 74 14 C 80 8, 88 10, 86 20 S 100 26, 116 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><small>Signature</small></p></div>
+  <div class="f5-doc f5-etat" style="--i:1"><b>Check-in report</b>
+    <ul><li style="--j:0"><svg class="coche" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Living room</small></li><li style="--j:1"><svg class="coche" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Kitchen</small></li><li style="--j:2"><svg class="coche" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Bedrooms</small></li><li style="--j:3"><svg class="coche" viewBox="0 0 16 16" aria-hidden="true"><path pathLength="1" d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><small>Terrace</small></li></ul></div>
+  <div class="f5-doc f5-reponses" style="--i:2"><b>Reply templates</b>
+    <p class="bulle bulle--q"><small>Are sheets provided?</small></p><p class="bulle bulle--r"><small>Yes, beds are made when you arrive.</small></p></div>
+</div></div></article>
+      <article class="feuillet f6"><header><span class="f-num">6</span><h3>The schedule</h3></header><span class="f-tampon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Done</b></span><p>A rental schedule for the period the owner chooses, as they wish.</p>
+        <div class="f-illus f6-planning"><div class="f6-mois ">
+  <p class="f6-exemple">Sample schedule · Saturday to Saturday</p>
+  <ol class="f6-entete" aria-hidden="true"><li>S</li><li>S</li><li>M</li><li>T</li><li>W</li><li>T</li><li>F</li></ol>
+  <ol class="f6-semaines"><li class="f6-semaine f6-semaine--loue" style="--i:0">
+    <span class="f6-cases" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="f6-barre"><small>Wk 1</small> <b>Rented</b></span></li><li class="f6-semaine f6-semaine--loue" style="--i:1">
+    <span class="f6-cases" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="f6-barre"><small>Wk 2</small> <b>Rented</b></span></li><li class="f6-semaine f6-semaine--proprio" style="--i:2">
+    <span class="f6-cases" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="f6-barre"><small>Wk 3</small> <b>Owner</b></span></li><li class="f6-semaine f6-semaine--libre" style="--i:3">
+    <span class="f6-cases" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="f6-barre"><small>Wk 4</small> <b>Free</b></span></li></ol>
+</div></div></article>
     </div>
   </div>
 </section>
@@ -324,8 +357,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur">
     <h2 data-anime="lignes">They trust Les Maisons de Sophy</h2>
     <p class="temoins-note" data-anime>In a few words, the testimonials published on the current website.</p>
-    <ul class="temoins-liste" data-anime="cascade" data-effet="traits-temoins">
-      <li class="temoin"><p>Sophy has managed the rental of his chalet for more than three years: marketing, logistics, organisation, and advice to show it at its best. He is at ease all year round.</p><p class="temoin-qui">Michel, chalet owner</p></li><li class="temoin"><p>Sophy has managed the rental of her chalet in Val d’Isère for over two years. She trusts her completely, for her seriousness and professionalism.</p><p class="temoin-qui">Catherine, owner in Val d’Isère</p></li><li class="temoin"><p>For the rental of her seaside property, Sophy took care of communication, scheduling, guest follow-up and paperwork.</p><p class="temoin-qui">Laura, owner</p></li><li class="temoin"><p>A holiday booked at Villa Cliffbird in Marseille: a lovely discovery, an efficient and professional stay. They recommend it without hesitation.</p><p class="temoin-qui">Damien and Adeline, guests</p></li><li class="temoin"><p>Three or four years of working together, a success every year thanks to her professionalism and responsiveness. He recommends her.</p><p class="temoin-qui">Hugo, owner</p></li><li class="temoin"><p>Sophy guided them from start to finish in letting their villa as its renovation ended, down to harmonious furnishings. They highly recommend her services.</p><p class="temoin-qui">Florence and Pierre-Olivier, owners</p></li><li class="temoin"><p>A wonderful holiday by the sea, thanks to the selection of Sophy’s houses.</p><p class="temoin-qui">Alexandra, guest</p></li>
+    <ul class="temoins-liste rangee" data-anime="cascade" data-effet="traits-temoins" data-rangee data-rangee-label="Testimonials, scroll sideways">
+      <li class="temoin"><p>A holiday booked at Villa Cliffbird in Marseille: a lovely discovery, an efficient and professional stay. They recommend it without hesitation.</p><p class="temoin-qui">Damien and Adeline, guests</p></li><li class="temoin"><p>Sophy has managed the rental of his chalet for more than three years: marketing, logistics, organisation, and advice to show it at its best. He is at ease all year round.</p><p class="temoin-qui">Michel, chalet owner</p></li><li class="temoin"><p>A wonderful holiday by the sea, thanks to the selection of Sophy’s houses.</p><p class="temoin-qui">Alexandra, guest</p></li>
     </ul>
   </div>
 </section>

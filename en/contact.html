@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1" data-curseur>
+<html lang="en" data-v="2" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,15 +38,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#4A0F1A">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -108,11 +108,21 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
   <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home">Home</a></li><li style="--i:1"><a href="/en/maisons" class="menu-lien" data-libelle="The houses">The houses</a></li><li style="--i:2"><a href="/en/conciergerie" class="menu-lien" data-libelle="Concierge">Concierge</a></li><li style="--i:3"><a href="/en/sophy" class="menu-lien" data-libelle="Sophy">Sophy</a></li><li style="--i:4"><a href="/en/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
   <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Write to Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <svg class="menu-cle" viewBox="0 0 200 560" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="30"/><path d="M100 178 V520 M100 430 H150 V460 M100 480 H140 V508 M100 300 h22"/></g></svg>
   <p><a class="entete-langue" href="/contact" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="k-ouv" id="debut">
   <div class="conteneur k-ouv-bloc">
+    <figure class="k-portrait" aria-hidden="true">
+      <figure class="media k-portrait-media" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/sophy-800.webp" srcset="/assets/images/sophy-480.webp 480w, /assets/images/sophy-640.webp 640w, /assets/images/sophy-800.webp 800w" sizes="240px" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figcaption>Sophy Pomeranc · Geneva</figcaption>
+    </figure>
+    <div class="k-ouv-col">
     <p class="surtitre" data-anime>Contact</p>
     <h1 class="k-ouv-titre" data-anime="lignes">Write to Sophy</h1>
     <p data-anime class="k-ouv-texte masque-ecran-bas">A house to rent, dates to ask for, or your home to entrust: one address, and Sophy reads it.</p>
@@ -120,7 +130,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="k-mail" data-info-cle><a href="mailto:sophy@lesmaisonsdesophy.com">sophy@lesmaisonsdesophy.com</a></p>
       <span class="k-cachet" aria-hidden="true" data-effet="cachet"><span>Les Maisons</span><b>Geneva</b><span>de Sophy</span></span>
     </div>
-    <p data-anime><a class="bouton" href="#formulaire" data-action-principale data-sans-transition>Fill in the form</a></p>
+    <p data-anime><a class="bouton" href="#formulaire" data-action-principale data-sans-transition data-survol="magnetique">Fill in the form</a></p>
+    </div>
   </div>
   <figure class="media k-bande" data-prioritaire data-fx="parallaxe" style="--cadrage:50% 40%">
   <picture>

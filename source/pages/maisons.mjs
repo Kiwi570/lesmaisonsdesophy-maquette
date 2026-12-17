@@ -1,6 +1,15 @@
 /* Les maisons : 17 cartes filtrables, et la fiche complète de chaque maison (volet avec JavaScript, liste sans). */
 import { html, brut } from '../../outils/gabarit.mjs';
 
+/* Pictogrammes des cartes : personnes, chambres, piscine, cheminée. */
+const PICTOS = {
+  personnes: 'M8 7a3 3 0 1 1 0 .1 M3 20c0-3.3 2.2-5.5 5-5.5s5 2.2 5 5.5 M16.5 9a2.4 2.4 0 1 1 0 .1 M15 14.6c3 .1 5 2 5 5.4',
+  chambres: 'M3 19V7 M3 15h18v4 M3 12h18 M7 12V9.5h5V12',
+  piscine: 'M2 15c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M2 19c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5 M7 12V5a2 2 0 0 1 4 0 M15 12V5a2 2 0 0 1 4 0 M7 8h8',
+  cheminee: 'M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4 2.5-5 0 2 1 3 2.5 3.5-.5-3 .5-6 0-8.5z',
+};
+const picto = (k) => brut(`<svg class="picto" viewBox="0 0 24 24" aria-hidden="true"><path d="${PICTOS[k]}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`);
+
 export const page = { cle: 'maisons', fichier: 'maisons', imagePartage: 'cat-mer-800.webp' };
 
 export const prixTexte = (c, m) => {
@@ -46,17 +55,27 @@ export default (c) => {
     <p class="filtres-compte" aria-live="polite" data-effet="compteur-maisons"><b data-compte>17</b> <span data-compte-mot>${c.t('maisons.filtres.maisons')}</span></p>
   </form>
   <p class="conteneur filtres-vide" data-vide hidden>${c.t('maisons.filtres.vide')} <button type="button" class="lien-fleche" data-effacer>${c.t('maisons.filtres.effacer')}</button></p>
-  <ul class="conteneur cartes" data-cartes>
-    ${M.map((m) => html`<li class="carte-maison" data-dest="${m.destination}" data-personnes="${m.personnes ?? ''}" data-piscine="${m.piscine ? 1 : 0}" data-cheminee="${m.cheminee ? 1 : 0}">
-      <a href="#${m.id}" class="carte-lien" data-ouvre-fiche="${m.id}" data-sans-transition>
-        ${c.media({ nom: `maisons/${m.id}-1`, alt: '', classe: 'carte-media', sizes: '(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw' })}
-        <span class="carte-dest">${D(m.destination)} · ${m.ville}</span>
-        <span class="carte-nom">${m.nom}</span>
-        <span class="carte-chiffres">${chiffres(m).slice(0, 2).join(' · ')}</span>
-        <span class="carte-prix" data-prix>${prixTexte(c, m)}</span>
-      </a>
-    </li>`)}
-  </ul>
+  <div class="m-groupes" data-cartes>
+    ${['mer', 'montagne', 'ailleurs'].map((d) => { const liste = M.filter((m) => m.destination === d); return html`<div class="m-groupe" data-groupe="${d}">
+      <div class="conteneur m-groupe-tete">
+        <h2 class="m-groupe-titre">${D(d)}</h2>
+        <p class="m-groupe-lieu">${c.t(`maisons.groupe.${d}`)}</p>
+        <p class="m-groupe-nombre"><b data-groupe-compte>${liste.length}</b></p>
+      </div>
+      <ul class="conteneur cartes rangee" data-rangee data-rangee-label="${c.s('maisons.groupe.glisser', { dest: D(d).toLowerCase() })}">
+      ${liste.map((m) => html`<li class="carte-maison" data-dest="${m.destination}" data-personnes="${m.personnes ?? ''}" data-piscine="${m.piscine ? 1 : 0}" data-cheminee="${m.cheminee ? 1 : 0}">
+        <a href="#${m.id}" class="carte-lien" data-ouvre-fiche="${m.id}" data-sans-transition>
+          <span class="carte-cadre">${c.media({ nom: `maisons/${m.id}-1`, alt: '', classe: 'carte-media', sizes: '(max-width: 760px) 82vw, (max-width: 1100px) 50vw, 33vw' })}<span class="carte-voir" aria-hidden="true">${c.t('maisons.voirFiche')}</span></span>
+          <span class="carte-dest">${m.ville}</span>
+          <span class="carte-nom">${m.nom}</span>
+          <span class="carte-chiffres">${picto('personnes')}<span>${chiffres(m).slice(0, 2).join(' · ')}</span></span>
+          ${m.piscine || m.cheminee ? html`<span class="carte-atouts">${m.piscine ? html`<span>${picto('piscine')}${c.t('maisons.filtres.piscine')}</span>` : ''}${m.cheminee ? html`<span>${picto('cheminee')}${c.t('maisons.filtres.cheminee')}</span>` : ''}</span>` : ''}
+          <span class="carte-prix" data-prix>${prixTexte(c, m)}</span>
+        </a>
+      </li>`)}
+      </ul>
+    </div>`; })}
+  </div>
 </section>
 
 <section class="fiches fond-ivoire" id="fiches" aria-label="${c.s('maisons.fiches')}" data-recouvrement data-sans-effet>

@@ -1,6 +1,6 @@
 /* Effets propres aux Maisons de Sophy. Le socle gère l'ouverture, le voile, l'en-tête, les boucles et la bibliothèque d'effets.
    Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=1';
+import { demarrer, boucle, etat, versObjet, suivre, lacher } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -38,18 +38,56 @@ function derriere() {
   tl.fromTo(annonce, { xPercent: -118, yPercent: -22, rotation: -20 }, { xPercent: 0, yPercent: 0, rotation: -2.4, duration: MOUV, ease: 'power3.out', immediateRender: false }, t7);
   etats.push(t7 + MOUV / 2);
   tl.to({}, { duration: 1 - MOUV }, t7 + MOUV);
+  /* Le tampon « Fait » se pose sur chaque feuillet juste avant qu'il parte ; « Prête à louer » sur l'annonce revenue. */
+  feuilles.slice(1).forEach((f, j) => {
+    const tp = $('.f-tampon', f);
+    if (!tp) return;
+    const quand = j < 5 ? MORT + (j + 1) * PAS - 0.26 : t7 - 0.26;
+    tl.fromTo(tp, { opacity: 0, scale: 1.6, rotation: -14 }, { opacity: 1, scale: 1, rotation: -8, duration: 0.12, ease: 'back.out(2)', immediateRender: false }, quand);
+  });
+  const pret = $('.annonce-tampon', s);
+  if (pret) tl.fromTo(pret, { opacity: 0, scale: 1.5, rotation: 12 }, { opacity: 1, scale: 1, rotation: 6, duration: 0.14, ease: 'back.out(2)', immediateRender: false }, t7 + MOUV + 0.05);
+  /* Profondeur : la clé du fond avance moins vite que les feuillets. */
+  const cle = $('.derriere-cle', s);
+  if (cle) { gsap.set(cle, { yPercent: -50 }); tl.fromTo(cle, { y: 50, rotation: -26 }, { y: -50, rotation: -14, duration: tl.duration(), ease: 'none' }, 0); }
+  /* Le curseur de l'annonce en ligne vise le bouton « Demander mes dates », où qu'il soit. */
+  const viser = () => {
+    const sc = $('.f4-scene', s), bt = $('.f4-bouton', s);
+    if (!sc || !bt) return;
+    const a = sc.getBoundingClientRect(), b = bt.getBoundingClientRect();
+    if (!a.width || !b.width) return;
+    sc.style.setProperty('--cx', `${((b.left + b.width * 0.55 - a.left) / a.width) * 100}%`);
+    sc.style.setProperty('--cy', `${((b.top + b.height * 0.45 - a.top) / a.height) * 100}%`);
+  };
   let courant = -1;
   const poser = (temps) => {
     let e = 0;
     etats.forEach((m, i) => { if (temps >= m) e = i + 1; });
     if (e === courant) return;
     courant = e;
+    if (e === 4) viser();
     s.dataset.etat = String(e);
     if (compteur && e >= 1 && e <= 6) compteur.textContent = String(e);
   };
   tl.eventCallback('onUpdate', () => poser(tl.time()));
   ST().create({ trigger: s, start: 'top top', end: 'bottom bottom', scrub: 0.5, animation: tl, onRefresh: () => poser(tl.time()) });
   poser(0);
+  /* Vie à la souris : la pile s'incline doucement vers le pointeur, et se redresse quand il quitte la scène. */
+  const pile = $('.feuillets', s);
+  if (pile && matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    pile.setAttribute('data-souris', '');
+    gsap.set(pile, { transformPerspective: 1400 });
+    const rx = gsap.quickTo(pile, 'rotationX', { duration: 0.8, ease: 'power3.out' });
+    const ry = gsap.quickTo(pile, 'rotationY', { duration: 0.8, ease: 'power3.out' });
+    s.addEventListener('pointermove', (ev) => {
+      if (ev.pointerType !== 'mouse') return;
+      const r = pile.getBoundingClientRect();
+      const nx = Math.max(-1, Math.min(1, (ev.clientX - (r.left + r.width / 2)) / (innerWidth / 2)));
+      const ny = Math.max(-1, Math.min(1, (ev.clientY - (r.top + r.height / 2)) / (innerHeight / 2)));
+      rx(-ny * 4); ry(nx * 5);
+    });
+    s.addEventListener('pointerleave', () => { rx(0); ry(0); });
+  }
 }
 
 /* ---------- Petites animations propres au métier ---------- */
@@ -81,9 +119,52 @@ function guillemets() {
 function respire() {
   const img = $('.ouv-media img');
   if (!img) return;
-  boucle(img, (dt, t) => { img.style.transform = `scale(${1.08 + Math.sin(t * 0.55) * 0.05}) translate3d(${Math.sin(t * 0.37) * 1.4}%, ${Math.cos(t * 0.29) * 1}%, 0)`; });
+  /* Vie à la souris : la photo glisse un peu à l'opposé du pointeur, comme une fenêtre ; elle se pose quand il s'arrête. */
+  const cible = { x: 0, y: 0 }, pos = { x: 0, y: 0 };
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    img.setAttribute('data-souris', '');
+    const ouv = img.closest('section');
+    ouv?.addEventListener('pointermove', (e) => { if (e.pointerType !== 'mouse') return; cible.x = (e.clientX / innerWidth - 0.5) * 2; cible.y = (e.clientY / innerHeight - 0.5) * 2; });
+    ouv?.addEventListener('pointerleave', () => { cible.x = 0; cible.y = 0; });
+  }
+  boucle(img, (dt, t) => {
+    const k = 1 - Math.exp(-dt * 3);
+    pos.x += (cible.x - pos.x) * k; pos.y += (cible.y - pos.y) * k;
+    img.style.transform = `scale(${1.08 + Math.sin(t * 0.55) * 0.05}) translate3d(${Math.sin(t * 0.37) * 1.4 - pos.x * 1.6}%, ${Math.cos(t * 0.29) * 1 - pos.y * 1.2}%, 0)`;
+  });
 }
 
+
+/* ---------- Rangées à faire glisser (téléphone) ----------
+   Au-delà de trois cartes de même forme, la liste défile de côté sur téléphone (CSS). Quand elle défile vraiment, elle devient
+   atteignable au clavier (tabindex, rôle et nom), et des points disent où l'on en est. Sinon, rien de tout cela. */
+function rangees() {
+  $$('[data-rangee]').forEach((r) => {
+    const defile = r.scrollWidth > r.clientWidth + 4 && getComputedStyle(r).overflowX !== 'visible';
+    let pts = r.nextElementSibling?.classList.contains('rangee-points') ? r.nextElementSibling : null;
+    if (!defile) {
+      r.removeAttribute('tabindex'); r.removeAttribute('aria-label');
+      if (pts) pts.hidden = true;
+      return;
+    }
+    r.tabIndex = 0; r.setAttribute('aria-label', r.dataset.rangeeLabel || '');
+    const items = [...r.children].filter((li) => !li.hidden);
+    if (!pts) { pts = document.createElement('div'); pts.className = 'rangee-points'; pts.setAttribute('aria-hidden', 'true'); r.after(pts); }
+    pts.hidden = false;
+    if (pts.childElementCount !== items.length) pts.innerHTML = items.map(() => '<i></i>').join('');
+    const marquer = () => {
+      const pas = items[1] ? items[1].offsetLeft - items[0].offsetLeft : r.clientWidth;
+      const k = Math.min(items.length - 1, Math.round(r.scrollLeft / Math.max(1, pas)));
+      [...pts.children].forEach((p, i) => p.classList.toggle('actif', i === k));
+    };
+    if (!r.dataset.rangeePret) {
+      r.dataset.rangeePret = '1';
+      let raf = 0;
+      r.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; marquer(); }); }, { passive: true });
+    }
+    marquer();
+  });
+}
 
 /* ---------- Les maisons : filtres gardés dans l'adresse, compteur, fiches en volet ---------- */
 function filtres() {
@@ -109,6 +190,15 @@ function filtres() {
   const appliquer = (premier) => {
     let n = 0;
     cartes.forEach((li) => { const ok = passe(li); li.hidden = !ok; if (ok) n++; });
+    $$('[data-groupe]').forEach((g) => {
+      const k = $$('.carte-maison', g).filter((li) => !li.hidden).length;
+      g.hidden = k === 0;
+      const b = $('[data-groupe-compte]', g);
+      if (b) b.textContent = String(k);
+      const r = $('[data-rangee]', g);
+      if (r && !premier) r.scrollLeft = 0;
+    });
+    rangees();
     $$('button[data-destination]', f).forEach((b) => {
       b.setAttribute('aria-pressed', String(b.dataset.destination === st.destination));
       const k = b.dataset.destination === 'tout' ? cartes.filter((li) => passe(li, 'destination')).length : cartes.filter((li) => li.dataset.dest === b.dataset.destination && passe(li, 'destination')).length;
@@ -223,13 +313,14 @@ function filEtapes() {
   gsap.fromTo($('.c-fil-trait'), { '--fil': 0 }, { '--fil': 1, ease: 'none', scrollTrigger: { trigger: f, start: 'top 70%', end: 'bottom 60%', scrub: 0.4 } });
 }
 /* Le planning se remplit, une case après l'autre, du samedi au samedi. */
+/* Les dessins des étapes 5 et 6 (documents prêts, planning) se jouent quand ils arrivent à l'écran : paraphe, coches, réponse,
+   puis les semaines qui se remplissent du samedi au samedi. */
 function semaines() {
-  const p = $('.c-planning');
-  if (!p || !ST()) return;
-  const cases = $$('.c-jours li', p);
-  let fait = false;
-  const remplir = (direct) => cases.forEach((li, i) => { if (direct) li.classList.add('rempli'); else setTimeout(() => li.classList.add('rempli'), i * 70); });
-  ST().create({ trigger: p.closest('li') || p, start: 'top 75%', onEnter: () => { if (!fait) { fait = true; remplir(false); } }, onRefresh: (self) => { if (self.progress > 0 && !fait) { fait = true; remplir(true); } } });
+  if (!ST()) return;
+  $$('.c-dessin').forEach((d) => {
+    let fait = false;
+    ST().create({ trigger: d, start: 'top 78%', onEnter: () => { if (!fait) { fait = true; d.classList.add('vu'); } }, onRefresh: (self) => { if (self.progress > 0 && !fait) { fait = true; d.classList.add('vu', 'direct'); } } });
+  });
 }
 /* Trente ans : le chiffre compte depuis zéro quand il arrive à l'écran. */
 function trenteAns() {
@@ -285,6 +376,9 @@ demarrer({
     trenteAns();
     cleTourne();
     voiesContact();
+    rangees();
+    let attente = 0;
+    addEventListener('resize', () => { clearTimeout(attente); attente = setTimeout(rangees, 200); });
   },
   /* Intro (moins de 3 s) : silhouette, nom en capitales lettre à lettre, trait de laiton ; la silhouette glisse jusqu'à la photo
      d'ouverture, qui s'ouvre ; le titre se dévoile de gauche à droite. */

@@ -1,0 +1,17 @@
+{
+ "id": "20261217-172931-complet-cible-partiel",
+ "date": "2026-12-17T16:29:52.714Z",
+ "date_locale": "2026-12-17T17:29:52+01:00",
+ "niveau": "complet",
+ "pages": "/conciergerie",
+ "etapes": [
+  "fichiers",
+  "bords"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 2,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

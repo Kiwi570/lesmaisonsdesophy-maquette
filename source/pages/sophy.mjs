@@ -54,9 +54,9 @@ export default (c) => {
   <div class="conteneur">
     <h2 data-anime="lignes">${T('cherche.titre')}</h2>
     <p data-anime class="s-cherche-intro">${T('cherche.texte')}</p>
-    <ul class="s-trois" data-anime="cascade">
+    <ul class="s-trois rangee" data-anime="cascade" data-rangee data-rangee-label="${c.s('sophy.cherche.glisser')}">
       ${[['cachet', 'maisons/le-centre-du-village-1'], ['confort', 'maisons/villa-u-dolce-3'], ['emplacement', 'maisons/la-residence-de-l-isere-1']].map(([k, n]) => html`<li>
-        ${c.media({ nom: n, alt: c.s(`sophy.cherche.${k}Alt`), classe: 's-trois-media', sizes: '(max-width: 760px) 100vw, 33vw' })}
+        ${c.media({ nom: n, alt: c.s(`sophy.cherche.${k}Alt`), classe: 's-trois-media', sizes: '(max-width: 760px) 82vw, 33vw', attrs: 'data-survol="incline"' })}
         <h3>${T(`cherche.${k}`)}</h3><p>${T(`cherche.${k}Texte`)}</p>
       </li>`)}
     </ul>
