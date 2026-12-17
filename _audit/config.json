@@ -1,0 +1,53 @@
+{
+ "siteActuel": "www.lesmaisonsdesophy.com",
+ "pagesTypes": [
+  "/",
+  "/maisons",
+  "/conciergerie",
+  "/sophy",
+  "/contact"
+ ],
+ "effets": [
+  "photo-respire",
+  "horizon",
+  "derriere-l-annonce",
+  "fils-de-geneve",
+  "horloge-arrivee",
+  "traits-temoins",
+  "porte-entrouverte",
+  "cartes-distribuees",
+  "compteur-maisons",
+  "trousseau",
+  "fil-des-etapes",
+  "semaines",
+  "frise-famille",
+  "trente-ans",
+  "cachet",
+  "cle-du-404"
+ ],
+ "lieuxReels": [
+  "Val d'Isère",
+  "Val d’Isère",
+  "Solaise",
+  "Bellevarde",
+  "Marseille",
+  "Endoume",
+  "Malmousque",
+  "Vallon des Auffes",
+  "Notre-Dame de la Garde",
+  "Six-Fours-les-Plages",
+  "Biarritz",
+  "Anglet",
+  "Saint-Tropez",
+  "Porto-Vecchio",
+  "Cala Rossa",
+  "Palombaggia",
+  "Marrakech",
+  "Al Maaden",
+  "Saint-Rémy-de-Provence",
+  "Genève",
+  "Corse",
+  "Provence"
+ ],
+ "momentGestes": []
+}

@@ -1,0 +1,17 @@
+{
+ "id": "20261217-164300-standard-cible-partiel",
+ "date": "2026-12-17T15:44:07.304Z",
+ "date_locale": "2026-12-17T16:44:07+01:00",
+ "niveau": "standard",
+ "pages": "/,/contact,/en/contact",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 8,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

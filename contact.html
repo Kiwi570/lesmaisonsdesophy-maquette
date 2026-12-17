@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact : écrire à Sophy</title>
+<meta name="description" content="Une maison à louer, ou la vôtre à confier : écrivez à Sophy.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lesmaisonsdesophy-maquette.vercel.app/contact">
+<link rel="alternate" hreflang="fr" href="https://lesmaisonsdesophy-maquette.vercel.app/contact">
+<link rel="alternate" hreflang="en" href="https://lesmaisonsdesophy-maquette.vercel.app/en/contact">
+<link rel="alternate" hreflang="x-default" href="https://lesmaisonsdesophy-maquette.vercel.app/contact">
+<style>:root{--fond:#4A0F1A;--texte:#F3ECE2;--voile-fond:#3B0B15;--ouverture-fond:#3B0B15;--menu-fond:#3B0B15}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#4A0F1A">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Les Maisons de Sophy">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact : écrire à Sophy">
+<meta property="og:description" content="Une maison à louer, ou la vôtre à confier : écrivez à Sophy.">
+<meta property="og:url" content="https://lesmaisonsdesophy-maquette.vercel.app/contact">
+<meta property="og:image" content="https://lesmaisonsdesophy-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Écrire à Sophy">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Les Maisons de Sophy","url":"https://lesmaisonsdesophy-maquette.vercel.app/","email":"sophy@lesmaisonsdesophy.com","founder":{"@type":"Person","name":"Sophy Pomeranc"},"sameAs":["https://www.facebook.com/lesmaisonsdesophy/","https://www.instagram.com/lesmaisonsdesophy/"],"description":"Location saisonnière d’appartements, chalets et villas à la mer, à la montagne et ailleurs, et conciergerie pour les propriétaires de résidences secondaires."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="34" height="120" data-ouverture-objet>
+  <p class="ouverture-nom">Les Maisons de Sophy</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Belles, rares, exclusives</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Les Maisons de Sophy" data-libelle="Accueil">
+      <img src="/assets/images/logo-clair.svg" alt="" width="13" height="44"><span>Les Maisons de Sophy</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/maisons" data-libelle="Les maisons">Les maisons</a></li><li><a href="/conciergerie" data-libelle="La conciergerie">La conciergerie</a></li><li><a href="/sophy" data-libelle="Sophy">Sophy</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en/contact" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/maisons" data-libelle="Les maisons">Trouver ma maison</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/maisons" class="menu-lien" data-libelle="Les maisons">Les maisons</a></li><li style="--i:2"><a href="/conciergerie" class="menu-lien" data-libelle="La conciergerie">La conciergerie</a></li><li style="--i:3"><a href="/sophy" class="menu-lien" data-libelle="Sophy">Sophy</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Écrire à Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <p><a class="entete-langue" href="/en/contact" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="k-ouv" id="debut">
+  <div class="conteneur k-ouv-bloc">
+    <p class="surtitre" data-anime>Contact</p>
+    <h1 class="k-ouv-titre" data-anime="lignes">Écrivez à Sophy</h1>
+    <p data-anime class="k-ouv-texte masque-ecran-bas">Une maison à louer, des dates à demander, ou votre résidence à confier : une adresse, et c’est Sophy qui lit.</p>
+    <div class="k-adresse" data-iris-centre>
+      <p class="k-mail" data-info-cle><a href="mailto:sophy@lesmaisonsdesophy.com">sophy@lesmaisonsdesophy.com</a></p>
+      <span class="k-cachet" aria-hidden="true" data-effet="cachet"><span>Les Maisons</span><b>Genève</b><span>de Sophy</span></span>
+    </div>
+    <p data-anime><a class="bouton" href="#formulaire" data-action-principale data-sans-transition>Remplir le formulaire</a></p>
+  </div>
+  <figure class="media k-bande" data-prioritaire data-fx="parallaxe" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/contact-terrasse-800.webp" srcset="/assets/images/contact-terrasse-480.webp 480w, /assets/images/contact-terrasse-640.webp 640w, /assets/images/contact-terrasse-800.webp 800w" sizes="100vw" alt="Terrasse sous la treille, Villa Le Mazet" width="800" height="1000" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+</section>
+<section class="k-form fond-ivoire" id="formulaire">
+  <div class="conteneur k-form-grille">
+    <div class="k-form-tete">
+      <h2 data-anime="lignes">Votre message</h2>
+      <p data-anime>Choisissez votre demande : les champs s’adaptent.</p>
+      <ul class="k-rappels" data-anime="cascade">
+        <li><b>Pour louer</b><span>la maison, vos dates et le nombre de personnes</span></li>
+        <li><b>Pour confier votre maison</b><span>où elle est, son type, et ce que vous souhaitez</span></li>
+      </ul>
+    </div>
+    <form data-formulaire class="formulaire k-formulaire" action="#" novalidate>
+      <fieldset class="k-voies" data-anime>
+        <legend>Votre demande</legend>
+        <label class="k-voie"><input type="radio" name="sujet" value="location" id="f-sujet-location" checked><span>Je cherche une maison</span></label>
+        <label class="k-voie"><input type="radio" name="sujet" value="proprietaire" id="f-sujet-proprietaire"><span>Je confie ma maison</span></label>
+      </fieldset>
+      <div class="k-duo">
+        <div class="champ"><label for="f-prenom">Prénom</label><input id="f-prenom" name="prenom" autocomplete="given-name" required></div>
+        <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="family-name" required></div>
+      </div>
+      <div class="k-duo">
+        <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="f-tel">Téléphone (facultatif)</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="k-bloc" data-voie="location">
+        <div class="champ"><label for="f-maison">La maison</label>
+          <select id="f-maison" name="maison"><option value="">Je ne sais pas encore</option><optgroup label="À la mer"><option value="villa-cliffbird">Villa Cliffbird</option><option value="villa-malmousque">Villa Malmousque</option><option value="villa-le-mazet">Villa Le Mazet</option><option value="villa-bakea">Villa Bakea</option><option value="la-garonne">La Garonne</option><option value="villa-u-dolce">Villa U Dolce</option></optgroup><optgroup label="À la montagne"><option value="la-grange-du-genepy">La Grange du Génépy</option><option value="la-residence-de-l-isere">La Résidence de l’Isère</option><option value="le-centre-du-village">Le Centre du Village</option><option value="le-vallon-de-la-face">Le Vallon de la Face</option><option value="les-hameaux-de-val">Les Hameaux de Val</option><option value="vue-panoramique">Vue Panoramique</option><option value="les-hauts-de-val">Les Hauts de Val</option><option value="les-jardins-de-val">Les Jardins de Val</option><option value="les-glaciers">Les Glaciers</option></optgroup><optgroup label="Ailleurs"><option value="villa-dar-saada">Villa Dar Saada</option><option value="le-mas-de-la-fontaine">Le Mas de la Fontaine</option></optgroup></select></div>
+        <div class="k-trio">
+          <div class="champ"><label for="f-arrivee">Arrivée</label><input id="f-arrivee" name="arrivee" type="date"></div>
+          <div class="champ"><label for="f-depart">Départ</label><input id="f-depart" name="depart" type="date"></div>
+          <div class="champ"><label for="f-personnes">Personnes</label><input id="f-personnes" name="personnes" type="number" min="1" max="16" inputmode="numeric"></div>
+        </div>
+      </div>
+      <div class="k-bloc" data-voie="proprietaire" hidden>
+        <div class="k-duo">
+          <div class="champ"><label for="f-lieu">Où est votre maison ?</label><input id="f-lieu" name="lieu" autocomplete="address-level2"></div>
+          <div class="champ"><label for="f-type">Type de bien</label><select id="f-type" name="type"><option value="">—</option><option value="appartement">Appartement</option><option value="chalet">Chalet</option><option value="villa">Villa</option></select></div>
+        </div>
+      </div>
+      <div class="champ"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
+      <label class="k-case"><input type="checkbox" name="lettre" id="f-lettre"><span>Je m’abonne à la lettre d’information</span></label>
+      <p class="mention-donnees">Vos données servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+      <button type="submit" class="bouton">Envoyer</button>
+      <p data-message-envoi role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="k-reseaux" id="reseaux">
+  <div class="conteneur k-reseaux-bande">
+    <p data-anime class="k-reseaux-titre">Les maisons de Sophy sont aussi sur Instagram et Facebook.</p>
+    <ul data-anime="cascade"><li><a class="bouton bouton--contour" href="https://www.instagram.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Instagram</a></li><li><a class="bouton bouton--contour" href="https://www.facebook.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Facebook</a></li></ul>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70">
+      <p class="pied-nom">Les Maisons de Sophy</p>
+      <p>Location saisonnière et conciergerie de résidences secondaires, à la mer, à la montagne et ailleurs.</p>
+    </div>
+    <div>
+      <p><strong>Écrire à Sophy</strong></p>
+      <p><a href="mailto:sophy@lesmaisonsdesophy.com">sophy@lesmaisonsdesophy.com</a><br>Depuis Genève, dans toute l’Europe</p>
+      <ul class="pied-reseaux"><li><a href="https://www.instagram.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Facebook</a></li></ul>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/maisons" data-libelle="Les maisons">Les maisons</a></li><li><a href="/conciergerie" data-libelle="La conciergerie">La conciergerie</a></li><li><a href="/sophy" data-libelle="Sophy">Sophy</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette : formulaires et demandes simulés, rien n’est envoyé.</p><p>© Les Maisons de Sophy</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:sophy@lesmaisonsdesophy.com">Écrire</a>
+  <a class="bouton" href="/maisons" data-libelle="Les maisons">Trouver ma maison</a>
+</div>
+</body>
+</html>

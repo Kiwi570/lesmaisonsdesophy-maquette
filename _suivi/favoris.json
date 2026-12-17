@@ -1,0 +1,491 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "hébergement"
+ ],
+ "metier": "location saisonnière conciergerie chalets villas",
+ "besoin": [],
+ "ton": [
+  "luxueux"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "lesmaisonsdesophy-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "lemoy-premium-maquette",
+   "client": "pâtisserie, chocolaterie, boulangerie et traiteur rue François de Curel à Metz, commande en ligne et retrait en boutique",
+   "metier": "pâtissier chocolatier",
+   "pourquoi": "Pâtisserie à Metz : cacao, crème et or, superbes photos de produits, vitrine claire et utile, commande en ligne.",
+   "proche": [
+    "activité proche",
+    "ambiance luxueux"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 84,
+   "en_ligne": "https://lemoy-premium-maquette.vercel.app",
+   "moment": {
+    "nom": "Les cloches de la vitrine",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur soulève la cloche de verre posée sur chaque entremets de la vitrine du matin.",
+    "comprend": "Il comprend ce qu'il y a dedans : la composition « de la base au dessus » et les allergènes de chaque création.",
+    "ensuite": "Il peut ensuite l'ajouter à sa commande et choisir son heure de retrait.",
+    "mecanique": "rail de produits détourés sur fond cacao, cloche qui se lève au clic ou au doigt, sans bibliothèque",
+    "images": [
+     "moments/lemoy-premium-maquette/vitrine-1.jpg"
+    ],
+    "fiche": "sections/lemoy-premium-maquette/vitrine.json",
+    "video": null
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "lemoy-premium-maquette/heros",
+     "note_section": 3,
+     "titre": "Les grands classiques, revisités.",
+     "capture": "medias/lemoy-premium-maquette/heros-p1440.jpg",
+     "video": null,
+     "fiche": "sections/lemoy-premium-maquette/heros.json",
+     "en_ligne": "https://lemoy-premium-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "produits",
+     "id": "lemoy-premium-maquette/vitrine",
+     "note_section": 4,
+     "titre": "Sous les cloches, ce matin",
+     "capture": "medias/lemoy-premium-maquette/vitrine-p1440.jpg",
+     "video": null,
+     "fiche": "sections/lemoy-premium-maquette/vitrine.json",
+     "en_ligne": "https://lemoy-premium-maquette.vercel.app"
+    },
+    {
+     "page": "boulangerie",
+     "role": "ouverture",
+     "id": "lemoy-premium-maquette/boulangerie-tete",
+     "note_section": 3,
+     "titre": "Pains au levain, viennoiseries pur beurre",
+     "capture": "medias/lemoy-premium-maquette/boulangerie-tete-p1440.jpg",
+     "video": null,
+     "fiche": "sections/lemoy-premium-maquette/boulangerie-tete.json",
+     "en_ligne": "https://lemoy-premium-maquette.vercel.app/boulangerie"
+    },
+    {
+     "page": "carte-cadeau",
+     "role": "outil-interactif",
+     "id": "lemoy-premium-maquette/carte-cadeau-cc-titre",
+     "note_section": 4,
+     "titre": "Votre carte",
+     "capture": "medias/lemoy-premium-maquette/carte-cadeau-cc-titre-p1440.jpg",
+     "video": null,
+     "fiche": "sections/lemoy-premium-maquette/carte-cadeau-cc-titre.json",
+     "en_ligne": "https://lemoy-premium-maquette.vercel.app/carte-cadeau"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "lemoy-premium-maquette/heros",
+     "note_section": 3,
+     "titre": "Les grands classiques, revisités.",
+     "capture": "medias/lemoy-premium-maquette/heros-p1440.jpg",
+     "video": null,
+     "fiche": "sections/lemoy-premium-maquette/heros.json",
+     "en_ligne": "https://lemoy-premium-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/lemoy-premium-maquette/vitrine-1.jpg",
+     "legende": "le moment · 1/1"
+    },
+    {
+     "page": "boulangerie",
+     "role": "ouverture",
+     "id": "lemoy-premium-maquette/boulangerie-tete",
+     "note_section": 3,
+     "titre": "Pains au levain, viennoiseries pur beurre",
+     "capture": "medias/lemoy-premium-maquette/boulangerie-tete-p1440.jpg",
+     "video": null,
+     "fiche": "sections/lemoy-premium-maquette/boulangerie-tete.json",
+     "en_ligne": "https://lemoy-premium-maquette.vercel.app/boulangerie"
+    },
+    {
+     "page": "carte-cadeau",
+     "role": "outil-interactif",
+     "id": "lemoy-premium-maquette/carte-cadeau-cc-titre",
+     "note_section": 4,
+     "titre": "Votre carte",
+     "capture": "medias/lemoy-premium-maquette/carte-cadeau-cc-titre-p1440.jpg",
+     "video": null,
+     "fiche": "sections/lemoy-premium-maquette/carte-cadeau-cc-titre.json",
+     "en_ligne": "https://lemoy-premium-maquette.vercel.app/carte-cadeau"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "coolcanyoning-maquette",
+   "client": "guide de canyoning, via ferrata et escalade diplômé d'État (Yann) dans le Verdon, l'arrière-pays de Nice et le Haut-Var",
+   "metier": "guide de canyoning",
+   "pourquoi": "Canyoning : illustration plate, titres géants en capitales, altimètre discret dans la marge, outils pour choisir son canyon.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 92,
+   "en_ligne": "https://coolcanyoning-maquette.vercel.app",
+   "moment": {
+    "nom": "La descente en cinq obstacles",
+    "famille": "trajet",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur fait descendre le personnage le long de la coupe du canyon, une étape par écran.",
+    "comprend": "Il comprend les cinq obstacles d'une descente et leur hauteur réelle (saut de 6 m, toboggan, rappel de 45 m, vasque).",
+    "ensuite": "Il peut ensuite choisir son canyon.",
+    "mecanique": "coupe SVG dans une section collante, position du personnage calculée sur le tracé de l'eau (une quarantaine de lignes, sans bibliothèque), altimètre dans la marge",
+    "images": [
+     "moments/coolcanyoning-maquette/coupe-1.jpg",
+     "moments/coolcanyoning-maquette/coupe-2.jpg"
+    ],
+    "fiche": "sections/coolcanyoning-maquette/coupe.json",
+    "video": "medias/coolcanyoning-maquette/coupe-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/heros",
+     "note_section": 4,
+     "titre": "Sauter.Glisser.Descendre.",
+     "capture": "medias/coolcanyoning-maquette/heros-p1440.jpg",
+     "video": "medias/coolcanyoning-maquette/heros-p720.mp4",
+     "fiche": "sections/coolcanyoning-maquette/heros.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "coolcanyoning-maquette/le-principe",
+     "note_section": 4,
+     "titre": "La descente · −12 m",
+     "capture": "medias/coolcanyoning-maquette/le-principe-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/le-principe.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app"
+    },
+    {
+     "page": "blog-canyon-cramassouri-tempete-alex",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph",
+     "note_section": 3,
+     "titre": "Ouverture d'article",
+     "capture": "medias/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog-canyon-cramassouri-tempete-alex"
+    },
+    {
+     "page": "blog",
+     "role": "articles",
+     "id": "coolcanyoning-maquette/blog-les-articles",
+     "note_section": 4,
+     "titre": "Les articles",
+     "capture": "medias/coolcanyoning-maquette/blog-les-articles-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-les-articles.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/heros",
+     "note_section": 4,
+     "titre": "Sauter.Glisser.Descendre.",
+     "capture": "medias/coolcanyoning-maquette/heros-p1440.jpg",
+     "video": "medias/coolcanyoning-maquette/heros-p720.mp4",
+     "fiche": "sections/coolcanyoning-maquette/heros.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/coolcanyoning-maquette/coupe-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/coolcanyoning-maquette/coupe-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "blog-canyon-cramassouri-tempete-alex",
+     "role": "ouverture",
+     "id": "coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph",
+     "note_section": 3,
+     "titre": "Ouverture d'article",
+     "capture": "medias/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-canyon-cramassouri-tempete-alex-ph.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog-canyon-cramassouri-tempete-alex"
+    },
+    {
+     "page": "blog",
+     "role": "articles",
+     "id": "coolcanyoning-maquette/blog-les-articles",
+     "note_section": 4,
+     "titre": "Les articles",
+     "capture": "medias/coolcanyoning-maquette/blog-les-articles-p1440.jpg",
+     "video": null,
+     "fiche": "sections/coolcanyoning-maquette/blog-les-articles.json",
+     "en_ligne": "https://coolcanyoning-maquette.vercel.app/blog"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "meteofr-maquette",
+   "client": "service de météo indépendant par commune avec application Android (prévisions, radar, vigilance)",
+   "metier": "service météo",
+   "pourquoi": "Météo : bleu ciel, données en grand, cartes et courbes.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 83,
+   "en_ligne": "https://meteofr-maquette.vercel.app",
+   "moment": {
+    "nom": "Les 24 prochaines heures",
+    "famille": "temps-qui-passe",
+    "famille_2": null,
+    "forme": "defilement-et-main",
+    "voit": "Le visiteur fait passer vingt-quatre heures en défilant : le ciel va du jour à la nuit, et la courbe des températures se parcourt au doigt.",
+    "comprend": "Il comprend le temps qu'il fera heure par heure, sans lire un tableau.",
+    "ensuite": "Il peut ensuite chercher sa commune ou voir les seize jours.",
+    "mecanique": "section épinglée, ciel dont l'ambiance change, courbe SVG à explorer",
+    "images": [
+     "moments/meteofr-maquette/heures-1.jpg",
+     "moments/meteofr-maquette/heures-2.jpg"
+    ],
+    "fiche": "sections/meteofr-maquette/heures.json",
+    "video": "medias/meteofr-maquette/heures-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "meteofr-maquette/ciel",
+     "note_section": 5,
+     "titre": "Le ciel de votre commune, en direct.",
+     "capture": "medias/meteofr-maquette/ciel-p1440.jpg",
+     "video": "medias/meteofr-maquette/ciel-p720.mp4",
+     "fiche": "sections/meteofr-maquette/ciel.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "outil-interactif",
+     "id": "meteofr-maquette/heures",
+     "note_section": 5,
+     "titre": "Les 24 prochaines heures, en accéléré",
+     "capture": "medias/meteofr-maquette/heures-p1440.jpg",
+     "video": "medias/meteofr-maquette/heures-p720.mp4",
+     "fiche": "sections/meteofr-maquette/heures.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "page": "commune",
+     "role": "ouverture",
+     "id": "meteofr-maquette/commune-debut",
+     "note_section": 5,
+     "titre": "Paris",
+     "capture": "medias/meteofr-maquette/commune-debut-p1440.jpg",
+     "video": "medias/meteofr-maquette/commune-debut-p720.mp4",
+     "fiche": "sections/meteofr-maquette/commune-debut.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/commune"
+    },
+    {
+     "page": "application",
+     "role": "offre",
+     "id": "meteofr-maquette/application-fonctions",
+     "note_section": 4,
+     "titre": "Tout ce que fait l'appli",
+     "capture": "medias/meteofr-maquette/application-fonctions-p1440.jpg",
+     "video": "medias/meteofr-maquette/application-fonctions-p720.mp4",
+     "fiche": "sections/meteofr-maquette/application-fonctions.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/application"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "meteofr-maquette/ciel",
+     "note_section": 5,
+     "titre": "Le ciel de votre commune, en direct.",
+     "capture": "medias/meteofr-maquette/ciel-p1440.jpg",
+     "video": "medias/meteofr-maquette/ciel-p720.mp4",
+     "fiche": "sections/meteofr-maquette/ciel.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/meteofr-maquette/heures-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/meteofr-maquette/heures-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "commune",
+     "role": "ouverture",
+     "id": "meteofr-maquette/commune-debut",
+     "note_section": 5,
+     "titre": "Paris",
+     "capture": "medias/meteofr-maquette/commune-debut-p1440.jpg",
+     "video": "medias/meteofr-maquette/commune-debut-p720.mp4",
+     "fiche": "sections/meteofr-maquette/commune-debut.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/commune"
+    },
+    {
+     "page": "application",
+     "role": "offre",
+     "id": "meteofr-maquette/application-fonctions",
+     "note_section": 4,
+     "titre": "Tout ce que fait l'appli",
+     "capture": "medias/meteofr-maquette/application-fonctions-p1440.jpg",
+     "video": "medias/meteofr-maquette/application-fonctions-p720.mp4",
+     "fiche": "sections/meteofr-maquette/application-fonctions.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/application"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "pierre-becq-lanterne-maquette",
+   "client": "antiquaire à Metz (mobilier et objets d'art du XVIe au XXe siècle, expertise, achat de successions)",
+   "metier": "antiquaire",
+   "pourquoi": "Antiquaire : bois sombre et or, Bodoni italique, objets mis en scène.",
+   "proche": [
+    "ambiance luxueux"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 89,
+   "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app",
+   "moment": {
+    "nom": "La bougie sur la boiserie",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur promène une lumière de bougie sur une boiserie laquée : la pendule Empire sort de l'ombre avec son étiquette.",
+    "comprend": "Il comprend qu'il entre chez un antiquaire, où chaque pièce se découvre à la lueur, comme en boutique.",
+    "ensuite": "Il peut ensuite passer à la salle des coups de cœur.",
+    "mecanique": "lumière WebGL (OGL) qui vacille et suit le pointeur, objets détourés, repli en image fixe ; module lumiere-au-pointeur",
+    "images": [
+     "moments/pierre-becq-lanterne-maquette/haut-1.jpg",
+     "moments/pierre-becq-lanterne-maquette/haut-2.jpg"
+    ],
+    "fiche": "sections/pierre-becq-lanterne-maquette/haut.json",
+    "video": "medias/pierre-becq-lanterne-maquette/haut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "pierre-becq-lanterne-maquette/haut",
+     "note_section": 5,
+     "titre": "Flamme sur la boiserie",
+     "capture": "medias/pierre-becq-lanterne-maquette/haut-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/haut-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/haut.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/coups-de-coeur",
+     "note_section": 5,
+     "titre": "Salle des coups de cœur",
+     "capture": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/coups-de-coeur.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app"
+    },
+    {
+     "page": "expertise",
+     "role": "ouverture",
+     "id": "pierre-becq-lanterne-maquette/expertise-entree",
+     "note_section": 4,
+     "titre": "Loupe d'expert sur le bureau",
+     "capture": "medias/pierre-becq-lanterne-maquette/expertise-entree-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/expertise-entree-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/expertise-entree.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/expertise"
+    },
+    {
+     "page": "galerie",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/galerie-galerie-bloc",
+     "note_section": 4,
+     "titre": "Vitrine filtrable",
+     "capture": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/galerie-galerie-bloc.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/galerie"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/coups-de-coeur",
+     "note_section": 5,
+     "titre": "Salle des coups de cœur",
+     "capture": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/coups-de-coeur.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/pierre-becq-lanterne-maquette/haut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/pierre-becq-lanterne-maquette/haut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "expertise",
+     "role": "ouverture",
+     "id": "pierre-becq-lanterne-maquette/expertise-entree",
+     "note_section": 4,
+     "titre": "Loupe d'expert sur le bureau",
+     "capture": "medias/pierre-becq-lanterne-maquette/expertise-entree-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/expertise-entree-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/expertise-entree.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/expertise"
+    },
+    {
+     "page": "galerie",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/galerie-galerie-bloc",
+     "note_section": 4,
+     "titre": "Vitrine filtrable",
+     "capture": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/galerie-galerie-bloc.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/galerie"
+    }
+   ]
+  }
+ ]
+}

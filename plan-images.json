@@ -1,0 +1,1313 @@
+[
+ {
+  "source": "recu/villa-location-six-fours.jpg",
+  "nom": "ouverture",
+  "role": "ouverture",
+  "alt": "Piscine turquoise bordée de transats, Villa Le Mazet",
+  "beaute": 5,
+  "photo_du_lieu": true,
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "accueil"
+ },
+ {
+  "source": "recu/villa-u-dolce-porto-2.jpg",
+  "nom": "annonce-u-dolce",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   640,
+   960,
+   1280
+  ],
+  "alt": "Terrasse en teck et piscine de la Villa U Dolce",
+  "beaute": 5,
+  "photo_du_lieu": true,
+  "mobile": false
+ },
+ {
+  "source": "recu/location-val-isere-residence.jpg",
+  "nom": "cat-montagne",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   640
+  ],
+  "alt": "Val d’Isère sous la neige depuis le balcon de La Résidence de l’Isère",
+  "beaute": 5,
+  "mobile": false
+ },
+ {
+  "source": "recu/villa-location-six-fours-2.jpg",
+  "nom": "cat-mer",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   640,
+   800
+  ],
+  "alt": "Piscine et maison ocre de la Villa Le Mazet",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/saint-remy-provence-2.jpg",
+  "nom": "cat-ailleurs",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   640,
+   800
+  ],
+  "alt": "Le mas et sa fontaine sous les arbres, Saint-Rémy-de-Provence",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/propos-maisons-sophy.jpg",
+  "nom": "sophy",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   640,
+   800
+  ],
+  "alt": "Portrait de Sophy Pomeranc en noir et blanc",
+  "beaute": 3,
+  "mobile": false,
+  "cadrage": [
+   50,
+   30
+  ]
+ },
+ {
+  "source": "recu/val-isere-genepi-8.jpg",
+  "nom": "lits-faits",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   640
+  ],
+  "alt": "Lit fait, serviettes pliées sur le couvre-lit rouge, La Grange du Génépy",
+  "beaute": 3,
+  "mobile": false
+ },
+ {
+  "source": "recu/val-isere-genepi-2.jpg",
+  "nom": "appel-feu",
+  "role": "section-fond",
+  "alt": "Feu de cheminée et canapé rouge, La Grange du Génépy",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": "4:5",
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/016-hauts-val.jpg",
+  "nom": "val-isere-village",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960,
+   1200
+  ],
+  "alt": "Le village de Val d’Isère en été, vu des Hauts de Val",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/villa-location-six-fours-3.jpg",
+  "nom": "contact-terrasse",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   640,
+   800
+  ],
+  "alt": "Terrasse sous la treille, Villa Le Mazet",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/villa-u-dolce-porto-6.jpg",
+  "nom": "u-dolce-paysage",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960,
+   1280
+  ],
+  "alt": "La Villa U Dolce dans son paysage de maquis",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/garonne-st-tropez-9.jpg",
+  "nom": "conciergerie-chambre",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Chambre claire, plaid sur le lit, La Garonne",
+  "beaute": 3,
+  "mobile": false
+ },
+ {
+  "source": "recu/garonne-st-tropez-6.jpg",
+  "nom": "conciergerie-cuisine",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Cuisine équipée et bouquet de fleurs, La Garonne",
+  "beaute": 3,
+  "mobile": false
+ },
+ {
+  "source": "recu/villa-cliffbird-marseille-2.jpg",
+  "nom": "maisons/villa-cliffbird-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Piscine face à la mer, Villa Cliffbird",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-cliffbird-marseille.jpg",
+  "nom": "maisons/villa-cliffbird-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon blanc et rouge de la Villa Cliffbird",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-cliffbird-marseille-8.png",
+  "nom": "maisons/villa-cliffbird-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon ouvert sur la baie de Marseille",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-cliffbird-marseille-5.jpg",
+  "nom": "maisons/villa-cliffbird-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Cuisine ouverte de la Villa Cliffbird",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-malmousque-marseille-7.jpg",
+  "nom": "maisons/villa-malmousque-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Piscine du patio de la Villa Malmousque",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-malmousque-marseille-3.jpg",
+  "nom": "maisons/villa-malmousque-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Séjour blanc de la Villa Malmousque",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-malmousque-marseille.jpg",
+  "nom": "maisons/villa-malmousque-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Terrasse sous l’arbre, Villa Malmousque",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-malmousque-marseille-10.jpg",
+  "nom": "maisons/villa-malmousque-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Chambre de la Villa Malmousque",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-location-six-fours-2.jpg",
+  "nom": "maisons/villa-le-mazet-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Piscine et maison ocre de la Villa Le Mazet",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-location-six-fours-3.jpg",
+  "nom": "maisons/villa-le-mazet-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Terrasse sous la treille",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-location-six-fours-6.jpg",
+  "nom": "maisons/villa-le-mazet-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon avec cheminée",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-location-six-fours-7.jpg",
+  "nom": "maisons/villa-le-mazet-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Coin repas aux murs orange",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-bakea-biarritz.jpg",
+  "nom": "maisons/villa-bakea-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Façade basque rouge et blanche de la Villa Bakea",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-bakea-biarritz-2.jpg",
+  "nom": "maisons/villa-bakea-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Jardin sous le palmier",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-bakea-biarritz-4.jpg",
+  "nom": "maisons/villa-bakea-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon aux fenêtres en arc",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-bakea-biarritz-7.jpg",
+  "nom": "maisons/villa-bakea-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Cuisine et salle à manger",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/garonne-st-tropez-8.jpg",
+  "nom": "maisons/la-garonne-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Séjour clair de La Garonne",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/garonne-st-tropez.jpg",
+  "nom": "maisons/la-garonne-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon de La Garonne",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/garonne-st-tropez-9.jpg",
+  "nom": "maisons/la-garonne-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Chambre de La Garonne",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/garonne-st-tropez-6.jpg",
+  "nom": "maisons/la-garonne-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Cuisine équipée de La Garonne",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-u-dolce-porto-6.jpg",
+  "nom": "maisons/villa-u-dolce-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "La Villa U Dolce dans son paysage",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-u-dolce-porto-2.jpg",
+  "nom": "maisons/villa-u-dolce-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Piscine et terrasse en teck",
+  "beaute": 5,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-u-dolce-porto.jpg",
+  "nom": "maisons/villa-u-dolce-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon et cheminée",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/villa-u-dolce-porto-4.jpg",
+  "nom": "maisons/villa-u-dolce-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Grand séjour",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/val-isere-genepi-4.jpg",
+  "nom": "maisons/la-grange-du-genepy-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon avec feu de cheminée, La Grange du Génépy",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/val-isere-genepi-3.jpg",
+  "nom": "maisons/la-grange-du-genepy-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon et canapés",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/val-isere-genepi-7.jpg",
+  "nom": "maisons/la-grange-du-genepy-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Table dressée près de la cuisine",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/val-isere-genepi-8.jpg",
+  "nom": "maisons/la-grange-du-genepy-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Chambre, lit fait à l’arrivée",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/location-val-isere-residence.jpg",
+  "nom": "maisons/la-residence-de-l-isere-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Val d’Isère sous la neige depuis le balcon",
+  "beaute": 5,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/location-val-isere-residence-4.jpg",
+  "nom": "maisons/la-residence-de-l-isere-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon ouvert sur la montagne enneigée",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/location-val-isere-residence-5.jpg",
+  "nom": "maisons/la-residence-de-l-isere-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Cheminée et bois clair",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/location-val-isere-residence-10.jpg",
+  "nom": "maisons/la-residence-de-l-isere-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Table et papier peint aux cerfs",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/vieux-village-val-isere-4.jpg",
+  "nom": "maisons/le-centre-du-village-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon avec cheminée et fauteuils rouges",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/vieux-village-val-isere-5.jpg",
+  "nom": "maisons/le-centre-du-village-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Canapé blanc et coussins rouges",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/vieux-village-val-isere-3.jpg",
+  "nom": "maisons/le-centre-du-village-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Grand séjour sous les poutres",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/vieux-village-val-isere-8.jpg",
+  "nom": "maisons/le-centre-du-village-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Table dressée",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/vallon-face-val-isere-2.jpg",
+  "nom": "maisons/le-vallon-de-la-face-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Séjour du Vallon de la Face",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/vallon-face-val-isere.jpg",
+  "nom": "maisons/le-vallon-de-la-face-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon et cheminée",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/vallon-face-val-isere-4.jpg",
+  "nom": "maisons/le-vallon-de-la-face-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Cuisine et salle à manger",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/vallon-face-val-isere-3.jpg",
+  "nom": "maisons/le-vallon-de-la-face-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Séjour et coin repas",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/hameaux-val-isere.jpg",
+  "nom": "maisons/les-hameaux-de-val-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Séjour bois et tissus des Hameaux de Val",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/hameaux-val-isere-4.jpg",
+  "nom": "maisons/les-hameaux-de-val-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Coin salon",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/hameaux-val-isere-6.jpg",
+  "nom": "maisons/les-hameaux-de-val-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Chambre",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/hameaux-val-isere-7.jpg",
+  "nom": "maisons/les-hameaux-de-val-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Cabine à lits superposés",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/residence-isere-7.jpg",
+  "nom": "maisons/vue-panoramique-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "La vue sur Val d’Isère depuis l’appartement",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/residence-isere-6.jpg",
+  "nom": "maisons/vue-panoramique-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Balcon face à la montagne",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/residence-isere-2.jpg",
+  "nom": "maisons/vue-panoramique-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Coin salon",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/residence-isere-3.jpg",
+  "nom": "maisons/vue-panoramique-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Banquette et bois",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/007-hauts-val.jpg",
+  "nom": "maisons/les-hauts-de-val-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Séjour ouvert sur la montagne",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/017-hauts-val.jpg",
+  "nom": "maisons/les-hauts-de-val-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Balcon et vue sur la vallée",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/011-hauts-val.jpg",
+  "nom": "maisons/les-hauts-de-val-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon et salle à manger",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/004-hauts-val.jpg",
+  "nom": "maisons/les-hauts-de-val-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Table et coin repas",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/jardins-val-val-isere-7.png",
+  "nom": "maisons/les-jardins-de-val-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Pièce à vivre des Jardins de Val",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/jardins-val-val-isere.jpg",
+  "nom": "maisons/les-jardins-de-val-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Coin salon et balcon",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/val-isere-france-2.jpg",
+  "nom": "maisons/les-jardins-de-val-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Canapé et tableau de montagne",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/jardins-val-val-isere-8.jpg",
+  "nom": "maisons/les-jardins-de-val-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Chambre",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/glaciers-val-isere-2.jpg",
+  "nom": "maisons/les-glaciers-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Grand salon avec cheminée, Les Glaciers",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/glaciers-val-isere.jpg",
+  "nom": "maisons/les-glaciers-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Séjour lumineux",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/glaciers-val-isere-3.png",
+  "nom": "maisons/les-glaciers-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Chambre parentale",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/glaciers-val-isere-6.jpg",
+  "nom": "maisons/les-glaciers-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salle à manger et cheminée",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/al-maaden-marrakech-6.jpg",
+  "nom": "maisons/villa-dar-saada-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon extérieur face à la piscine, Villa Dar Saada",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/al-maaden-marrakech-4.jpg",
+  "nom": "maisons/villa-dar-saada-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "La villa, son jardin et sa piscine",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/al-maaden-marrakech-3.jpg",
+  "nom": "maisons/villa-dar-saada-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Terrasse sur le toit",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/al-maaden-marrakech-2.jpg",
+  "nom": "maisons/villa-dar-saada-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Chambre",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/saint-remy-provence-2.jpg",
+  "nom": "maisons/le-mas-de-la-fontaine-1",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Le mas et sa fontaine",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/saint-remy-provence-5.jpg",
+  "nom": "maisons/le-mas-de-la-fontaine-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Piscine chauffée du Mas de la Fontaine",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/saint-remy-provence-7.jpg",
+  "nom": "maisons/le-mas-de-la-fontaine-3",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Grande table sous la tonnelle",
+  "beaute": 4,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/saint-remy-provence.jpg",
+  "nom": "maisons/le-mas-de-la-fontaine-4",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960
+  ],
+  "alt": "Salon sous les poutres",
+  "beaute": 3,
+  "mobile": false,
+  "photo_du_lieu": true
+ },
+ {
+  "source": "recu/jardins-val-val-isere-8.jpg",
+  "nom": "concierge-lit",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   640,
+   960,
+   1200
+  ],
+  "alt": "Lit fait sous les lumières chaudes, Les Jardins de Val",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": false
+ },
+ {
+  "source": "recu/villa-lo.jpg",
+  "nom": "visite-aerienne",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960,
+   1280
+  ],
+  "alt": "La Villa Le Mazet vue du ciel, sa piscine et son jardin",
+  "beaute": 4,
+  "photo_du_lieu": true,
+  "mobile": false
+ },
+ {
+  "source": "recu/residence-isere-4.jpg",
+  "nom": "porte-404",
+  "role": "404",
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "alt": "Une porte ouverte sur la montagne, Vue Panoramique",
+  "beaute": 3,
+  "photo_du_lieu": true,
+  "mobile": false
+ },
+ {
+  "source": "recu/grok/cles-laiton.jpg",
+  "nom": "grok/cles-laiton",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   640,
+   800
+  ],
+  "alt": "Trousseau de clés en laiton posé sur du linge blanc plié",
+  "beaute": 5,
+  "mobile": false
+ },
+ {
+  "source": "recu/grok/carnet-plan.jpg",
+  "nom": "grok/carnet-plan",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "largeurs": [
+   480,
+   640,
+   960,
+   1280
+  ],
+  "alt": "Carnet ouvert avec un croquis de plan au crayon et un mètre ruban",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/grok/linge-plie.jpg",
+  "nom": "grok/linge-plie",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   640,
+   800
+  ],
+  "alt": "Pile de draps et de serviettes blancs pliés, nouée d’un ruban de lin",
+  "beaute": 5,
+  "mobile": false
+ },
+ {
+  "source": "recu/grok/cle-seule.jpg",
+  "nom": "grok/cle-seule",
+  "role": "404",
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "alt": "Une clé en laiton seule sur un velours bordeaux",
+  "beaute": 5,
+  "mobile": false
+ },
+ {
+  "source": "recu/logo-clair.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Les Maisons de Sophy"
+ }
+]

@@ -1,0 +1,17 @@
+… mesures
+  29/234
+  52/234
+  80/234
+  105/234
+  131/234
+  162/234
+  187/234
+  209/234
+  fait en 267 s
+… mesures:balayage
+  fait en 46 s
+… ecran
+  fait en 13 s
+
+Échecs : 0 · À regarder : 16 · Non lancé : 0
+Rapport : /home/claude/lesmaisonsdesophy-maquette/_audit/rapport/rapport.md (passe 20261217-164410-complet-cible-partiel)

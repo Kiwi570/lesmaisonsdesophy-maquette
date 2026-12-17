@@ -1,0 +1,16 @@
+{
+  "client": "lesmaisonsdesophy",
+  "nom": "Derrière chaque porte",
+  "ambiance": "a quiet grand-hotel concierge mood, warm and discreet, luxurious without glitter",
+  "palette": "deep burgundy, warm ivory and soft brass",
+  "lumiere": "soft warm side light in the late afternoon",
+  "matieres": "walnut wood, thick white linen, brass, wool",
+  "saison": "winter evening",
+  "lieu": "an indoor still life on a table, no room visible",
+  "sujet": "brass keys with blank leather tags",
+  "lieux_reels": ["Val d'Isère", "Solaise", "Bellevarde", "Marseille", "Endoume", "Malmousque", "Vallon des Auffes", "Notre-Dame de la Garde", "Six-Fours-les-Plages", "Biarritz", "Anglet", "Saint-Tropez", "Porto-Vecchio", "Cala Rossa", "Palombaggia", "Corse", "Marrakech", "Al Maaden", "Saint-Rémy-de-Provence", "Provence", "Genève"],
+  "lieu_du_client": ["villa", "chalet", "apartment", "appartement", "house", "maison", "pool", "piscine", "terrace", "terrasse", "bedroom", "chambre", "bed", "lit", "living room", "salon", "fireplace", "cheminée", "kitchen", "cuisine", "garden", "jardin", "balcony", "balcon", "view", "vue", "bathroom", "salle de bain"],
+  "titres": "capitales",
+  "polices": { "titres": "Marcellus", "texte": "Mulish" },
+  "couleurs": { "fond": "#4A0F1A", "second": "#F3ECE2", "accent": "#CFA968", "encre": "#22171A" }
+}

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sophy Pomeranc : la personne derrière les maisons</title>
+<meta name="description" content="De la location des maisons de sa famille à une conciergerie dans toute l’Europe : le parcours de Sophy Pomeranc, spécialiste de Val d’Isère depuis plus de 30 ans.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lesmaisonsdesophy-maquette.vercel.app/sophy">
+<link rel="alternate" hreflang="fr" href="https://lesmaisonsdesophy-maquette.vercel.app/sophy">
+<link rel="alternate" hreflang="en" href="https://lesmaisonsdesophy-maquette.vercel.app/en/sophy">
+<link rel="alternate" hreflang="x-default" href="https://lesmaisonsdesophy-maquette.vercel.app/sophy">
+<style>:root{--fond:#4A0F1A;--texte:#F3ECE2;--voile-fond:#3B0B15;--ouverture-fond:#3B0B15;--menu-fond:#3B0B15}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#4A0F1A">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Les Maisons de Sophy">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Sophy Pomeranc : la personne derrière les maisons">
+<meta property="og:description" content="De la location des maisons de sa famille à une conciergerie dans toute l’Europe : le parcours de Sophy Pomeranc, spécialiste de Val d’Isère depuis plus de 30 ans.">
+<meta property="og:url" content="https://lesmaisonsdesophy-maquette.vercel.app/sophy">
+<meta property="og:image" content="https://lesmaisonsdesophy-maquette.vercel.app/assets/partage/sophy-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait de Sophy Pomeranc">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Les Maisons de Sophy","url":"https://lesmaisonsdesophy-maquette.vercel.app/","email":"sophy@lesmaisonsdesophy.com","founder":{"@type":"Person","name":"Sophy Pomeranc"},"sameAs":["https://www.facebook.com/lesmaisonsdesophy/","https://www.instagram.com/lesmaisonsdesophy/"],"description":"Location saisonnière d’appartements, chalets et villas à la mer, à la montagne et ailleurs, et conciergerie pour les propriétaires de résidences secondaires."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70"><span data-voile-libelle>Sophy</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="34" height="120" data-ouverture-objet>
+  <p class="ouverture-nom">Les Maisons de Sophy</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Belles, rares, exclusives</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Les Maisons de Sophy" data-libelle="Accueil">
+      <img src="/assets/images/logo-clair.svg" alt="" width="13" height="44"><span>Les Maisons de Sophy</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/maisons" data-libelle="Les maisons">Les maisons</a></li><li><a href="/conciergerie" data-libelle="La conciergerie">La conciergerie</a></li><li><a href="/sophy" data-libelle="Sophy" aria-current="page">Sophy</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en/sophy" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/maisons" data-libelle="Les maisons">Trouver ma maison</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/maisons" class="menu-lien" data-libelle="Les maisons">Les maisons</a></li><li style="--i:2"><a href="/conciergerie" class="menu-lien" data-libelle="La conciergerie">La conciergerie</a></li><li style="--i:3"><a href="/sophy" class="menu-lien" data-libelle="Sophy" aria-current="page">Sophy</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Écrire à Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <p><a class="entete-langue" href="/en/sophy" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="s-ouv" id="debut">
+  <div class="s-ouv-photo"><figure class="media s-portrait" data-prioritaire data-iris-centre data-anime="rideau" style="--cadrage:50% 30%">
+  <picture>
+    <img src="/assets/images/sophy-800.webp" srcset="/assets/images/sophy-480.webp 480w, /assets/images/sophy-640.webp 640w, /assets/images/sophy-800.webp 800w" sizes="(max-width: 760px) 60vw, 420px" alt="Portrait de Sophy Pomeranc" width="800" height="1000" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure></div>
+  <div class="s-ouv-texte">
+    <p class="surtitre" data-anime>La personne derrière les maisons</p>
+    <h1 class="s-ouv-titre" data-anime="lignes">Sophy Pomeranc</h1>
+    <p data-anime class="masque-ecran-bas">Elle a commencé par louer les maisons de sa famille. Aujourd’hui, des propriétaires de toute l’Europe lui confient les leurs.</p>
+    <p data-anime><a href="/contact" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Écrire à Sophy</a></p>
+    <p class="s-ouv-info" data-info-cle data-anime>Depuis Genève · spécialiste de Val d’Isère depuis plus de 30 ans</p>
+  </div>
+</section>
+<section class="s-temps fond-ivoire" id="parcours">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Trois temps</h2>
+    <div class="s-frise">
+      <svg class="s-frise-trait" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true" data-visuel data-fx="trace" data-effet="frise-famille">
+        <path data-fx-trait d="M10 20 C 200 2, 300 38, 500 20 S 800 2, 990 20" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <ol class="s-frise-liste" data-anime="cascade">
+        <li><span class="s-frise-n">1</span><h3>Les maisons de sa famille</h3><p>Sophy commence par la location saisonnière des propriétés privées de sa famille.</p></li><li><span class="s-frise-n">2</span><h3>Celles de ses proches</h3><p>Des amis et des proches lui demandent ensuite de les aider à gérer leurs résidences secondaires.</p></li><li><span class="s-frise-n">3</span><h3>Dans toute l’Europe</h3><p>Elle accompagne aujourd’hui des propriétaires dans toute l’Europe pour la mise en location de leurs biens.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section class="s-val" id="val-d-isere">
+  <div class="conteneur s-val-grille">
+    <div>
+      <p class="s-trente" data-effet="trente-ans"><b data-trente>30</b><span>ans et plus à Val d’Isère</span></p>
+      <h2 data-anime="lignes">Val d’Isère, d’abord</h2>
+      <p data-anime>Neuf adresses au cœur du village ou à quelques minutes des pistes, du studio de 26 m² aux 110 m² des Glaciers. Sophy connaît chacune de ces maisons, et la station autour.</p>
+      <p data-anime><a href="/maisons?destination=montagne" class="lien-fleche" data-libelle="Les maisons">Voir les maisons de Val d’Isère</a></p>
+    </div>
+    <figure class="media s-val-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/val-isere-village-1200.webp" srcset="/assets/images/val-isere-village-480.webp 480w, /assets/images/val-isere-village-640.webp 640w, /assets/images/val-isere-village-960.webp 960w, /assets/images/val-isere-village-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="Le village de Val d’Isère en été, vu des Hauts de Val" width="1200" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="s-phrase fond-ivoire" id="phrase">
+  <blockquote class="conteneur s-phrase-bloc">
+    <p data-anime="mots">Mon service est un gage de qualité, de sécurité, de tranquillité et de confiance.</p>
+    <footer data-anime>Sophy Pomeranc</footer>
+  </blockquote>
+</section>
+<section class="s-cherche" id="ce-qu-elle-cherche">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ce qu’elle cherche dans une maison</h2>
+    <p data-anime class="s-cherche-intro">Les maisons de Sophy sont choisies pour trois choses, souvent avec une vue sur la montagne ou sur la mer.</p>
+    <ul class="s-trois" data-anime="cascade">
+      <li>
+        <figure class="media s-trois-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-centre-du-village-1-960.webp" srcset="/assets/images/maisons/le-centre-du-village-1-480.webp 480w, /assets/images/maisons/le-centre-du-village-1-640.webp 640w, /assets/images/maisons/le-centre-du-village-1-960.webp 960w" sizes="(max-width: 760px) 100vw, 33vw" alt="Salon avec cheminée et fauteuils rouges, Le Centre du Village" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Le cachet</h3><p>Du bois, de la pierre, une cheminée, une maison qui a une histoire.</p>
+      </li><li>
+        <figure class="media s-trois-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-u-dolce-3-960.webp" srcset="/assets/images/maisons/villa-u-dolce-3-480.webp 480w, /assets/images/maisons/villa-u-dolce-3-640.webp 640w, /assets/images/maisons/villa-u-dolce-3-960.webp 960w" sizes="(max-width: 760px) 100vw, 33vw" alt="Salon et cheminée de la Villa U Dolce" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Le confort</h3><p>Des maisons bien équipées, et les lits faits à l’arrivée.</p>
+      </li><li>
+        <figure class="media s-trois-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-residence-de-l-isere-1-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-1-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-1-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-1-960.webp 960w" sizes="(max-width: 760px) 100vw, 33vw" alt="Val d’Isère sous la neige depuis le balcon de La Résidence de l’Isère" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>L’emplacement</h3><p>Au pied des pistes, en pleine nature, au cœur d’un village.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="s-fin" id="ecrire">
+  <div class="conteneur s-fin-bande">
+    <p class="s-fin-titre" data-anime="mots">Une maison à louer, ou la vôtre à confier ?</p>
+    <p data-anime><a class="s-fin-mail" href="mailto:sophy@lesmaisonsdesophy.com">sophy@lesmaisonsdesophy.com</a></p>
+    <p data-anime><a href="/contact" class="bouton" data-libelle="Contact">Lui écrire</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70">
+      <p class="pied-nom">Les Maisons de Sophy</p>
+      <p>Location saisonnière et conciergerie de résidences secondaires, à la mer, à la montagne et ailleurs.</p>
+    </div>
+    <div>
+      <p><strong>Écrire à Sophy</strong></p>
+      <p><a href="mailto:sophy@lesmaisonsdesophy.com">sophy@lesmaisonsdesophy.com</a><br>Depuis Genève, dans toute l’Europe</p>
+      <ul class="pied-reseaux"><li><a href="https://www.instagram.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Facebook</a></li></ul>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/maisons" data-libelle="Les maisons">Les maisons</a></li><li><a href="/conciergerie" data-libelle="La conciergerie">La conciergerie</a></li><li><a href="/sophy" data-libelle="Sophy" aria-current="page">Sophy</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette : formulaires et demandes simulés, rien n’est envoyé.</p><p>© Les Maisons de Sophy</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:sophy@lesmaisonsdesophy.com">Écrire</a>
+  <a class="bouton" href="/maisons" data-libelle="Les maisons">Trouver ma maison</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+ "id": "20261217-164410-complet-cible-partiel",
+ "date": "2026-12-17T15:49:36.559Z",
+ "date_locale": "2026-12-17T16:49:36+01:00",
+ "niveau": "complet",
+ "pages": "/sophy,/en/sophy,/contact,/en/contact,/conciergerie,/404",
+ "etapes": [
+  "mesures",
+  "ecran"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 16,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

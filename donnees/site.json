@@ -1,0 +1,16 @@
+{
+  "nom": "Les Maisons de Sophy",
+  "adresse": "https://lesmaisonsdesophy-maquette.vercel.app",
+  "siteActuel": "www.lesmaisonsdesophy.com",
+  "version": 1,
+  "langues": ["fr", "en"],
+  "navigation": ["accueil", "maisons", "conciergerie", "sophy", "contact"],
+  "actionEntete": { "page": "maisons" },
+  "couleurs": { "fond": "#4A0F1A", "texte": "#F3ECE2", "voile": "#3B0B15", "theme": "#4A0F1A", "ouverture": "#3B0B15", "menu": "#3B0B15" },
+  "formeVoile": "rideau",
+  "contact": { "email": "sophy@lesmaisonsdesophy.com", "ville": "Genève" },
+  "reseaux": { "facebook": "https://www.facebook.com/lesmaisonsdesophy/", "instagram": "https://www.instagram.com/lesmaisonsdesophy/" },
+  "polices": ["/assets/polices/marcellus-latin-400-normal.woff2", "/assets/polices/mulish-latin-400-normal.woff2"],
+  "imagePartage": "ouverture-1280.webp",
+  "curseur": true
+}

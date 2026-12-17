@@ -1,0 +1,17 @@
+{
+ "id": "20261217-160735-standard-cible-partiel",
+ "date": "2026-12-17T15:08:51.789Z",
+ "date_locale": "2026-12-17T16:08:51+01:00",
+ "niveau": "standard",
+ "pages": "/,/en/maisons,/maisons",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 7,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

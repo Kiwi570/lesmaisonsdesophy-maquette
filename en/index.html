@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les Maisons de Sophy: holiday rentals and concierge</title>
+<meta name="description" content="Seventeen apartments, chalets and villas chosen by Sophy, from Val d’Isère to Porto-Vecchio, and a concierge service for second-home owners.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lesmaisonsdesophy-maquette.vercel.app/en">
+<link rel="alternate" hreflang="fr" href="https://lesmaisonsdesophy-maquette.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://lesmaisonsdesophy-maquette.vercel.app/en">
+<link rel="alternate" hreflang="x-default" href="https://lesmaisonsdesophy-maquette.vercel.app/">
+<style>:root{--fond:#4A0F1A;--texte:#F3ECE2;--voile-fond:#3B0B15;--ouverture-fond:#3B0B15;--menu-fond:#3B0B15}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#4A0F1A">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Les Maisons de Sophy">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Les Maisons de Sophy: holiday rentals and concierge">
+<meta property="og:description" content="Seventeen apartments, chalets and villas chosen by Sophy, from Val d’Isère to Porto-Vecchio, and a concierge service for second-home owners.">
+<meta property="og:url" content="https://lesmaisonsdesophy-maquette.vercel.app/en">
+<meta property="og:image" content="https://lesmaisonsdesophy-maquette.vercel.app/assets/partage/accueil-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les Maisons de Sophy, the pool of Villa Le Mazet">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Les Maisons de Sophy","url":"https://lesmaisonsdesophy-maquette.vercel.app/","email":"sophy@lesmaisonsdesophy.com","founder":{"@type":"Person","name":"Sophy Pomeranc"},"sameAs":["https://www.facebook.com/lesmaisonsdesophy/","https://www.instagram.com/lesmaisonsdesophy/"],"description":"Holiday rentals of apartments, chalets and villas by the sea, in the mountains and elsewhere, and concierge services for second-home owners."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70"><span data-voile-libelle>Home</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="34" height="120" data-ouverture-objet>
+  <p class="ouverture-nom">Les Maisons de Sophy</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Beautiful, rare, exclusive</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/en" aria-label="Les Maisons de Sophy" data-libelle="Home" aria-current="page">
+      <img src="/assets/images/logo-clair.svg" alt="" width="13" height="44"><span>Les Maisons de Sophy</span>
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul><li><a href="/en/maisons" data-libelle="The houses">The houses</a></li><li><a href="/en/conciergerie" data-libelle="Concierge">Concierge</a></li><li><a href="/en/sophy" data-libelle="Sophy">Sophy</a></li><li><a href="/en/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/" hreflang="fr" lang="fr" data-langue="fr" aria-label="Version française">fr</a>
+      <a class="bouton" href="/en/maisons" data-libelle="The houses">Find my house</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home" aria-current="page">Home</a></li><li style="--i:1"><a href="/en/maisons" class="menu-lien" data-libelle="The houses">The houses</a></li><li style="--i:2"><a href="/en/conciergerie" class="menu-lien" data-libelle="Concierge">Concierge</a></li><li style="--i:3"><a href="/en/sophy" class="menu-lien" data-libelle="Sophy">Sophy</a></li><li style="--i:4"><a href="/en/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Write to Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <p><a class="entete-langue" href="/" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ecran" id="debut">
+  <figure class="media ouv-media" data-prioritaire data-iris-centre data-effet="photo-respire" style="--cadrage:50% 60%;--cadrage-mobile:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-mobile-640.webp 640w, /assets/images/ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ouverture-1280.webp" srcset="/assets/images/ouverture-640.webp 640w, /assets/images/ouverture-1280.webp 1280w, /assets/images/ouverture-1920.webp 1920w" sizes="100vw" alt="Villa Le Mazet, Six-Fours-les-Plages" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  <div class="ouv-texte conteneur">
+    <p class="surtitre ouv-anim masque-ecran-bas">Holiday rentals and concierge</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-ligne">Beautiful, rare, exclusive</span></h1>
+    <p class="ouv-intro ouv-anim masque-ecran-tres-bas">Seventeen houses chosen by Sophy, from Val d’Isère to Porto-Vecchio. And for owners, a concierge service that takes care of everything.</p>
+    <p class="ouv-actions ouv-anim">
+      <a href="/en/maisons" class="bouton" data-libelle="The houses" data-action-principale data-survol="magnetique">Find my house</a>
+      <a href="/en/conciergerie" class="bouton bouton--contour masque-ecran-tres-bas" data-libelle="Concierge">Entrust mine</a>
+    </p>
+    <p class="ouv-info ouv-anim" data-info-cle>17 houses, by the sea, in the mountains, elsewhere</p>
+  </div>
+  <p class="ouv-legende ouv-anim masque-ecran-bas">Villa Le Mazet, Six-Fours-les-Plages</p>
+</section>
+<section class="cats fond-ivoire" id="maisons">
+  <div class="conteneur cats-tete">
+    <h2 data-anime="lignes">Sea, mountain, elsewhere</h2>
+    <svg class="horizon" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true" data-visuel data-fx="trace" data-effet="horizon">
+      <path data-fx-trait d="M0 52 L60 30 L95 44 L150 8 L205 40 L240 26 L300 50 C330 50 340 40 370 40 S410 52 440 46 S480 36 510 42 S560 52 600 44" fill="none" stroke="currentColor" stroke-width="2"/>
+    </svg>
+    <p data-anime>Apartments, chalets and villas chosen for their character, comfort and location: at the foot of the slopes, in the middle of nature, in the heart of a village.</p>
+  </div>
+  <ul class="conteneur cats-liste" data-anime="cascade">
+    <li class="cat">
+      <a class="cat-lien" href="/en/maisons?destination=mer" data-libelle="The houses">
+        <figure class="media cat-media" data-survol="incline" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cat-mer-800.webp" srcset="/assets/images/cat-mer-480.webp 480w, /assets/images/cat-mer-640.webp 640w, /assets/images/cat-mer-800.webp 800w" sizes="(max-width: 760px) 100vw, 33vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="cat-nom">By the sea</span>
+        <span class="cat-detail">6 houses, from Biarritz to Porto-Vecchio</span>
+        <span class="cat-prix" data-prix>from €350 a night</span>
+      </a>
+    </li><li class="cat">
+      <a class="cat-lien" href="/en/maisons?destination=montagne" data-libelle="The houses">
+        <figure class="media cat-media" data-survol="incline" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cat-montagne-640.webp" srcset="/assets/images/cat-montagne-480.webp 480w, /assets/images/cat-montagne-640.webp 640w" sizes="(max-width: 760px) 100vw, 33vw" alt="" width="640" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="cat-nom">In the mountains</span>
+        <span class="cat-detail">9 addresses in Val d’Isère</span>
+        <span class="cat-prix" data-prix>from €100 a night</span>
+      </a>
+    </li><li class="cat">
+      <a class="cat-lien" href="/en/maisons?destination=ailleurs" data-libelle="The houses">
+        <figure class="media cat-media" data-survol="incline" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cat-ailleurs-800.webp" srcset="/assets/images/cat-ailleurs-480.webp 480w, /assets/images/cat-ailleurs-640.webp 640w, /assets/images/cat-ailleurs-800.webp 800w" sizes="(max-width: 760px) 100vw, 33vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="cat-nom">Elsewhere</span>
+        <span class="cat-detail">Marrakech and Saint-Rémy-de-Provence</span>
+        <span class="cat-prix" data-prix>from €460 a night</span>
+      </a>
+    </li>
+  </ul>
+  <p class="conteneur cats-pied" data-anime><a href="/en/maisons" class="lien-fleche" data-libelle="The houses">See the 17 houses</a></p>
+</section>
+<section class="derriere" id="derriere" data-moment data-scene data-entete-cache data-etat="0">
+  <div class="derriere-cadre" data-collant>
+    <div class="derriere-texte">
+      <h2 class="derriere-titre">Behind the listing</h2>
+      <div class="derriere-etats">
+        <p class="derriere-etat derriere-etat--intro">A listing is a photo and a price. Scroll down: here is everything Sophy does before the first rental.</p>
+        <div class="derriere-etat derriere-etat--etapes" aria-hidden="true">
+          <p class="derriere-compteur" data-indicateur><span>step</span> <b data-compteur-etape>1</b> <span>of 6</span></p>
+          <ol class="derriere-barre"><li style="--i:1"></li><li style="--i:2"></li><li style="--i:3"></li><li style="--i:4"></li><li style="--i:5"></li><li style="--i:6"></li></ol>
+        </div>
+        <div class="derriere-etat derriere-etat--fin">
+          <p>Six steps, and the house is ready to welcome guests.</p>
+          <p class="derriere-actions"><a href="/en/contact?sujet=proprietaire" class="bouton" data-libelle="Contact">Entrust my house to Sophy</a><a href="/en/conciergerie" class="lien-fleche" data-libelle="Concierge">See the concierge service</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="feuillets">
+      <article class="feuillet feuillet--annonce" data-effet="derriere-l-annonce">
+        <figure class="media annonce-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/annonce-u-dolce-1280.webp" srcset="/assets/images/annonce-u-dolce-480.webp 480w, /assets/images/annonce-u-dolce-640.webp 640w, /assets/images/annonce-u-dolce-960.webp 960w, /assets/images/annonce-u-dolce-1280.webp 1280w" sizes="(max-width: 760px) 90vw, 520px" alt="Teak terrace and pool at Villa U Dolce" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="annonce-corps">
+          <p class="annonce-site">lesmaisonsdesophy.com</p>
+          <h3>Villa U Dolce</h3>
+          <p class="annonce-lieu">Porto-Vecchio, South Corsica</p>
+          <p class="annonce-chiffres">200 m² · 8 guests · 4 bedrooms · heated pool</p>
+          <p class="annonce-prix" data-prix>from €3,300 a week</p>
+        </div>
+      </article>
+      <article class="feuillet f1"><header><span class="f-num">1</span><h3>The visit</h3></header><p>Sophy visits the house and notes everything needed for a complete file.</p><div class="f-illus"><svg class="f-plan" viewBox="0 0 320 200" aria-hidden="true" data-visuel>
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path pathLength="1" d="M10 10 H310 V190 H10 Z"/>
+    <path pathLength="1" d="M130 10 V120 M10 120 H200 M200 120 V190 M240 10 V80 H310"/>
+    <path pathLength="1" d="M130 70 a22 22 0 0 1 22 22 M60 120 a20 20 0 0 0 -20 20 M200 150 a18 18 0 0 1 18 -18"/>
+    <path pathLength="1" d="M30 30 h70 v40 h-70 z M220 140 h70 v34 h-70 z" stroke-dasharray="4 6"/>
+  </g>
+</svg></div></article>
+      <article class="feuillet f2"><header><span class="f-num">2</span><h3>Description and photos</h3></header><p class="masque-ecran-bas">A description written for the house, its photos, its inventory and a standard check-in report.</p>
+        <div class="f-illus f2-illus">
+          <div class="f2-photos"><figure class="media f2-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/u-dolce-paysage-1280.webp" srcset="/assets/images/u-dolce-paysage-480.webp 480w, /assets/images/u-dolce-paysage-640.webp 640w, /assets/images/u-dolce-paysage-960.webp 960w, /assets/images/u-dolce-paysage-1280.webp 1280w" sizes="160px" alt="" width="1280" height="854" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media f2-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-u-dolce-3-960.webp" srcset="/assets/images/maisons/villa-u-dolce-3-480.webp 480w, /assets/images/maisons/villa-u-dolce-3-640.webp 640w, /assets/images/maisons/villa-u-dolce-3-960.webp 960w" sizes="160px" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media f2-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-u-dolce-4-960.webp" srcset="/assets/images/maisons/villa-u-dolce-4-480.webp 480w, /assets/images/maisons/villa-u-dolce-4-640.webp 640w, /assets/images/maisons/villa-u-dolce-4-960.webp 960w" sizes="160px" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+          <ul class="f2-inventaire"><li style="--i:1">Living room with fireplace</li><li style="--i:2">4 double bedrooms</li><li style="--i:3">2 bunk beds</li><li style="--i:4">3 bathrooms</li><li style="--i:5">Heated pool 12 × 4 m</li><li style="--i:6">Cot, high chair</li></ul>
+        </div></article>
+      <article class="feuillet f3"><header><span class="f-num">3</span><h3>The person who welcomes</h3></header><p>Sophy meets the person in charge of welcoming guests on site and trains them: procedure, cleaning, guest follow-up.</p>
+        <ul class="f-illus f3-liste">
+          <li><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 10 V20 L27 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Arrival from 4 pm</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 30 V12 M5 22 H35 V30 M5 26 H35 M10 22 v-5 h9 v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Beds made on arrival</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 35 V6 H30 V35 M6 35 H34 M24 21 h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Departure at 10 am</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 14 H34 V20 H6 Z M8 20 H32 V26 H8 Z M6 26 H34 V32 H6 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Cleaning, sheets and linen: €440</span></li>
+        </ul></article>
+      <article class="feuillet f4"><header><span class="f-num">4</span><h3>The listing</h3></header><p>A detailed listing on lesmaisonsdesophy.com and on several holiday-rental websites.</p>
+        <div class="f-illus f4-navigateur" aria-hidden="true">
+          <div class="f4-barre"><i></i><i></i><i></i><span>lesmaisonsdesophy.com</span></div>
+          <div class="f4-page"><figure class="media f4-photo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/annonce-u-dolce-1280.webp" srcset="/assets/images/annonce-u-dolce-480.webp 480w, /assets/images/annonce-u-dolce-640.webp 640w, /assets/images/annonce-u-dolce-960.webp 960w, /assets/images/annonce-u-dolce-1280.webp 1280w" sizes="200px" alt="" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure><div><b>Villa U Dolce</b><span></span><span></span><span class="court"></span></div></div>
+        </div></article>
+      <article class="feuillet f5"><header><span class="f-num">5</span><h3>The documents</h3></header><p>Everything exchanged with guests is ready.</p>
+        <div class="f-illus f5-docs"><div class="f5-doc" style="--i:0"><b>Draft contract</b><span></span><span></span><span class="court"></span></div><div class="f5-doc" style="--i:1"><b>Check-in report</b><span></span><span></span><span class="court"></span></div><div class="f5-doc" style="--i:2"><b>Reply templates</b><span></span><span></span><span class="court"></span></div></div></article>
+      <article class="feuillet f6"><header><span class="f-num">6</span><h3>The schedule</h3></header><p>A rental schedule for the period the owner chooses, as they wish.</p>
+        <div class="f-illus f6-planning"><p class="f6-exemple">Sample schedule</p>
+          <ol class="f6-jours"><li class="samedi loue">S</li><li class=" loue">S</li><li class=" loue">M</li><li class=" loue">T</li><li class=" loue">W</li><li class=" loue">T</li><li class=" loue">F</li><li class="samedi loue2">S</li><li class=" loue2">S</li><li class=" loue2">M</li><li class=" loue2">T</li><li class=" loue2">W</li><li class=" loue2">T</li><li class=" loue2">F</li><li class="samedi">S</li></ol>
+          <p class="f6-legende"><span><i style="background:#ead9c0"></i>Week 1</span><span><i style="background:#e7c9cd"></i>Week 2</span><span><i style="background:var(--bordeaux)"></i>Saturday: check-out and check-in</span></p>
+        </div></article>
+    </div>
+  </div>
+</section>
+<section class="sophy-bloc" id="sophy">
+  <div class="conteneur sophy-grille">
+    <figure class="media sophy-portrait" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/sophy-800.webp" srcset="/assets/images/sophy-480.webp 480w, /assets/images/sophy-640.webp 640w, /assets/images/sophy-800.webp 800w" sizes="(max-width: 760px) 70vw, 30vw" alt="Portrait of Sophy Pomeranc" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="sophy-texte">
+      <p class="surtitre" data-anime>Who is Sophy</p>
+      <h2 data-anime="lignes">Her family’s houses first, then other people’s</h2>
+      <p data-anime>Sophy Pomeranc started by letting her family’s properties. Friends and relatives then entrusted her with their second homes. From Geneva, she now works with owners across Europe, and sometimes beyond.</p>
+      <blockquote class="sophy-citation" data-anime="mots"><p>My service is a guarantee of quality, security, peace of mind and trust.</p></blockquote>
+      <p data-anime><a href="/en/sophy" class="lien-fleche" data-libelle="Sophy">Meet Sophy</a></p>
+    </div>
+    <figure class="sophy-carte" aria-label="From Geneva">
+      <p class="sophy-chiffre"><b>Over 30 years</b><span>as a Val d’Isère specialist</span></p>
+      <svg viewBox="0 0 400 400" data-visuel data-fx="trace" data-effet="fils-de-geneve" aria-hidden="true">
+        <g class="fils" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path data-fx-trait d="M269 62 Q 290 70 285 88"/>
+          <path data-fx-trait d="M269 62 Q 240 120 245 152"/>
+          <path data-fx-trait d="M269 62 Q 340 140 335 205"/>
+          <path data-fx-trait d="M269 62 Q 150 80 88 148"/>
+          <path data-fx-trait d="M269 62 Q 120 200 55 338"/>
+        </g>
+        <g class="points">
+          <circle cx="269" cy="62" r="7" class="point-geneve"/>
+          <circle cx="285" cy="88" r="5"/><circle cx="245" cy="152" r="5"/><circle cx="335" cy="205" r="5"/><circle cx="88" cy="148" r="5"/><circle cx="55" cy="338" r="5"/>
+        </g>
+      </svg>
+      <ul class="sophy-lieux">
+        <li style="--x:67%;--y:13%" class="geneve">Geneva</li>
+        <li style="--x:73%;--y:25%">Val d’Isère</li>
+        <li style="--x:61%;--y:41%" class="dessous">Provence and the Riviera</li>
+        <li style="--x:84%;--y:54%">Corsica</li>
+        <li style="--x:22%;--y:40%">Basque Country</li>
+        <li style="--x:14%;--y:87%">Marrakech</li>
+      </ul>
+    </figure>
+  </div>
+</section>
+<section class="arrivee fond-ivoire" id="arrivee">
+  <div class="conteneur arrivee-grille">
+    <div class="arrivee-tete">
+      <h2 data-anime="lignes">What awaits you when you arrive</h2>
+      <p data-anime>Conditions vary a little from one house to the next. What doesn’t change: the house is ready when you arrive.</p>
+      <figure class="horloge" aria-label="Arrival between 4 pm and 8 pm" data-effet="horloge-arrivee">
+        <svg viewBox="0 0 200 200" aria-hidden="true" data-visuel>
+          <circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="2"/>
+          <line x1="100" y1="22" x2="100" y2="12" stroke="currentColor" stroke-width="2"/><line x1="139" y1="32.450018504813784" x2="144" y2="23.789764466969388" stroke="currentColor" stroke-width="2"/><line x1="167.54998149518622" y1="60.99999999999999" x2="176.21023553303058" y2="55.99999999999999" stroke="currentColor" stroke-width="2"/><line x1="178" y1="100" x2="188" y2="100" stroke="currentColor" stroke-width="2"/><line x1="167.54998149518622" y1="139" x2="176.2102355330306" y2="143.99999999999997" stroke="currentColor" stroke-width="2"/><line x1="139" y1="167.54998149518622" x2="144" y2="176.2102355330306" stroke="currentColor" stroke-width="2"/><line x1="100.00000000000001" y1="178" x2="100.00000000000001" y2="188" stroke="currentColor" stroke-width="2"/><line x1="60.99999999999999" y1="167.54998149518622" x2="55.99999999999999" y2="176.21023553303058" stroke="currentColor" stroke-width="2"/><line x1="32.4500185048138" y1="139.00000000000003" x2="23.789764466969416" y2="144.00000000000006" stroke="currentColor" stroke-width="2"/><line x1="22" y1="100.00000000000001" x2="12" y2="100.00000000000001" stroke="currentColor" stroke-width="2"/><line x1="32.450018504813784" y1="60.99999999999999" x2="23.7897644669694" y2="55.99999999999999" stroke="currentColor" stroke-width="2"/><line x1="60.999999999999964" y1="32.45001850481381" x2="55.99999999999996" y2="23.789764466969416" stroke="currentColor" stroke-width="2"/>
+          <path class="horloge-arc" pathLength="1" d="M 100 12 A 88 88 0 0 1 176.2 144" fill="none" stroke-width="10" stroke-linecap="round"/>
+          <line class="horloge-aiguille" x1="100" y1="100" x2="100" y2="40" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="100" cy="100" r="6" fill="currentColor"/>
+        </svg>
+        <figcaption><b>16 h</b> <span>→</span> <b>20 h</b></figcaption>
+      </figure>
+    </div>
+    <ul class="arrivee-liste" data-anime="cascade">
+      <li><b>The beds are made</b><span>in every house, on your arrival</span></li><li><b>Arrival 4 pm to 8 pm</b><span>departure at 10 am, depending on the house</span></li><li><b>Sheets and linen</b><span>in the departure package, €90 to €440 depending on the house</span></li><li><b>On request</b><span>firewood, groceries, cleaning, depending on the house</span></li>
+    </ul>
+    <figure class="media arrivee-media" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/linge-plie-800.webp" srcset="/assets/images/grok/linge-plie-480.webp 480w, /assets/images/grok/linge-plie-640.webp 640w, /assets/images/grok/linge-plie-800.webp 800w" sizes="(max-width: 760px) 100vw, 30vw" alt="A stack of folded white sheets and towels tied with a linen ribbon" width="800" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Generated illustration</figcaption>
+</figure>
+  </div>
+</section>
+<section class="temoins" id="temoignages">
+  <div class="conteneur">
+    <h2 data-anime="lignes">They trust Les Maisons de Sophy</h2>
+    <p class="temoins-note" data-anime>In a few words, the testimonials published on the current website.</p>
+    <ul class="temoins-liste" data-anime="cascade" data-effet="traits-temoins">
+      <li class="temoin"><p>Sophy has managed the rental of his chalet for more than three years: marketing, logistics, organisation, and advice to show it at its best. He is at ease all year round.</p><p class="temoin-qui">Michel, chalet owner</p></li><li class="temoin"><p>Sophy has managed the rental of her chalet in Val d’Isère for over two years. She trusts her completely, for her seriousness and professionalism.</p><p class="temoin-qui">Catherine, owner in Val d’Isère</p></li><li class="temoin"><p>For the rental of her seaside property, Sophy took care of communication, scheduling, guest follow-up and paperwork.</p><p class="temoin-qui">Laura, owner</p></li><li class="temoin"><p>A holiday booked at Villa Cliffbird in Marseille: a lovely discovery, an efficient and professional stay. They recommend it without hesitation.</p><p class="temoin-qui">Damien and Adeline, guests</p></li><li class="temoin"><p>Three or four years of working together, a success every year thanks to her professionalism and responsiveness. He recommends her.</p><p class="temoin-qui">Hugo, owner</p></li><li class="temoin"><p>Sophy guided them from start to finish in letting their villa as its renovation ended, down to harmonious furnishings. They highly recommend her services.</p><p class="temoin-qui">Florence and Pierre-Olivier, owners</p></li><li class="temoin"><p>A wonderful holiday by the sea, thanks to the selection of Sophy’s houses.</p><p class="temoin-qui">Alexandra, guest</p></li>
+    </ul>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <div class="appel-porte" data-effet="porte-entrouverte">
+    <figure class="media appel-media" style="--cadrage:60% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/appel-feu-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/appel-feu-1280.webp" srcset="/assets/images/appel-feu-640.webp 640w, /assets/images/appel-feu-1280.webp 1280w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <div class="conteneur appel-texte">
+    <h2 data-anime="lignes">A house to rent, or yours to entrust?</h2>
+    <p data-anime>A question, some dates, a house to entrust: write to Sophy.</p>
+    <p class="appel-actions" data-anime><a href="/en/maisons" class="bouton" data-libelle="The houses">Find my house</a><a href="/en/contact?sujet=proprietaire" class="bouton bouton--contour" data-libelle="Contact">Entrust my house</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70">
+      <p class="pied-nom">Les Maisons de Sophy</p>
+      <p>Holiday rentals and second-home concierge services, by the sea, in the mountains and elsewhere.</p>
+    </div>
+    <div>
+      <p><strong>Write to Sophy</strong></p>
+      <p><a href="mailto:sophy@lesmaisonsdesophy.com">sophy@lesmaisonsdesophy.com</a><br>From Geneva, across Europe</p>
+      <ul class="pied-reseaux"><li><a href="https://www.instagram.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Facebook</a></li></ul>
+    </div>
+    <nav aria-label="Contents">
+      <p><strong>Contents</strong></p>
+      <ul><li><a href="/en" data-libelle="Home" aria-current="page">Home</a></li><li><a href="/en/maisons" data-libelle="The houses">The houses</a></li><li><a href="/en/conciergerie" data-libelle="Concierge">Concierge</a></li><li><a href="/en/sophy" data-libelle="Sophy">Sophy</a></li><li><a href="/en/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Back to top</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Legal notice · Privacy policy: to be completed</p><p>Mock-up: forms and requests are simulated, nothing is sent.</p><p>© Les Maisons de Sophy</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:sophy@lesmaisonsdesophy.com">Write</a>
+  <a class="bouton" href="/en/maisons" data-libelle="The houses">Find my house</a>
+</div>
+</body>
+</html>

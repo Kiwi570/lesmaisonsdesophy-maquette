@@ -1,0 +1,297 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.k-ouv-grille > div.k-photo:nth-of-type(2) > span.k-cachet.pose > span:nth-of-type(1) « LES MAISONS »",
+      "lieux": [
+        "1366×768 normal",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "11.5 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.k-ouv-grille > div.k-photo:nth-of-type(2) > span.k-cachet.pose > span:nth-of-type(2) « DE SOPHY »",
+      "lieux": [
+        "1366×768 normal",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "265 × 22 px",
+      "etape": "mesures",
+      "page": "/sophy",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#ecrire > div.conteneur.s-fin-bande > p:nth-of-type(2) > a.s-fin-mail « sophy@lesmaisonsdesophy.com »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.s-val-grille > div > p.s-trente:nth-of-type(1) > span « ANS ET PLUS À VAL D’ISÈRE »",
+      "etape": "mesures",
+      "page": "/sophy",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.s-val-grille > div > p.s-trente:nth-of-type(1) > b « 30 »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/sophy",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#ecrire.s-fin",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "en/contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "visuel provisoire encore en place",
+      "detail": "4 image(s) : grok/cles-laiton, grok/linge-plie, grok/carnet-plan, grok/cle-seule (poser les vraies images puis relancer produire.mjs)",
+      "etape": "fichiers",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "beauté des images",
+      "detail": "4 image(s) sans note de beauté dans plan-images.json (« beaute » de 1 à 5, puis produire.mjs) : grok/cles-laiton, grok/linge-plie, grok/carnet-plan, grok/cle-seule",
+      "etape": "fichiers",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#formulaire « VOTRE MESSAGE Choisissez votre demande : les champ »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#reseaux « LES MAISONS DE SOPHY SONT AUSSI SUR INSTAGRAM ET F »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut « CONTACT ÉCRIVEZ À SOPHY sophy@lesmaisonsdesophy.co »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/sophy",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#parcours « TROIS TEMPS 1 LES MAISONS DE SA FAMILLE Sophy comm »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/sophy",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#phrase « MON SERVICE EST UN GAGE DE QUALITÉ, DE SÉCURITÉ, D »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/sophy",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#ecrire « UNE MAISON À LOUER, OU LA VÔTRE À CONFIER ? sophy@ »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/sophy",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.s-ouv-grille > div.s-ouv-texte > p.s-ouv-info:nth-of-type(4) « DEPUIS GENÈVE · SPÉCIALISTE DE VAL D’ISÈRE DEPUIS  »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 10,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
+    "mesures": 12,
+    "films d’ouverture": 4,
+    "films de transition": 4,
+    "bords de l’écran": 2,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 2,
+    "liens et boutons": 2,
+    "liens vers la page en cours": 2,
+    "changements de hauteur": 1,
+    "parcours du projet": 1,
+    "fluidité": 4,
+    "défilement selon l’appareil": 5,
+    "mouvement": 4,
+    "effets du plan": 16,
+    "souris immobile": 1,
+    "vitesse": 2,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 8 étape(s) notée(s), 41 min de travail pour 80 min de budget, 10 min d’attente de l’utilisateur.",
+    "Journal : « aperçu de l'accueil en films (attente de la réponse notée à part) » 9 min pour 5 prévues.",
+    "Audit rapide : étapes lourdes sur /contact, /sophy.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture /contact (1366×768) : 2533 ms depuis le premier octet",
+    "Ouverture /sophy (1366×768) : 2467 ms depuis le premier octet",
+    "Ouverture /contact (390×844) : 2495 ms depuis le premier octet",
+    "film de l'ouverture /contact 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /sophy (390×844) : 2486 ms depuis le premier octet",
+    "film de l'ouverture /sophy 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 161 images d’intro, 7 de voile et 47 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun lien profond vers une section d’une autre page.",
+    "Changements de hauteur /contact : aucun effet ScrollTrigger, rien à recalculer.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /sophy : aucune section épinglée ou plein écran.",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 173, tâche la plus longue 0 ms",
+    "Fluidité /sophy 1366×768 (molette) : 0 % d'images lentes sur 234, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1346, tâche la plus longue 0 ms",
+    "Fluidité /sophy 390×844 (doigt) : 0 % d'images lentes sur 1348, tâche la plus longue 0 ms",
+    "mouvement /contact 1366×768 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /sophy 1366×768 : 5 section(s) sur 6 bougent au défilement",
+    "mouvement /contact 390×844 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /sophy 390×844 : 5 section(s) sur 6 bougent au défilement",
+    "Vitesse /contact : 0.37 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /sophy : 0.35 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": []
+}

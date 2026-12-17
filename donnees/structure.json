@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Les Maisons de Sophy",
+  "url": "https://lesmaisonsdesophy-maquette.vercel.app/",
+  "email": "sophy@lesmaisonsdesophy.com",
+  "founder": { "@type": "Person", "name": "Sophy Pomeranc" },
+  "sameAs": ["https://www.facebook.com/lesmaisonsdesophy/", "https://www.instagram.com/lesmaisonsdesophy/"],
+  "description": { "fr": "Location saisonnière d’appartements, chalets et villas à la mer, à la montagne et ailleurs, et conciergerie pour les propriétaires de résidences secondaires.", "en": "Holiday rentals of apartments, chalets and villas by the sea, in the mountains and elsewhere, and concierge services for second-home owners." }
+}

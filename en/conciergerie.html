@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Concierge: entrust your second home to Sophy</title>
+<meta name="description" content="Visit, description and photos, inventory, guest welcome, listings, contracts and schedule: what Sophy does to let your house.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lesmaisonsdesophy-maquette.vercel.app/en/conciergerie">
+<link rel="alternate" hreflang="fr" href="https://lesmaisonsdesophy-maquette.vercel.app/conciergerie">
+<link rel="alternate" hreflang="en" href="https://lesmaisonsdesophy-maquette.vercel.app/en/conciergerie">
+<link rel="alternate" hreflang="x-default" href="https://lesmaisonsdesophy-maquette.vercel.app/conciergerie">
+<style>:root{--fond:#4A0F1A;--texte:#F3ECE2;--voile-fond:#3B0B15;--ouverture-fond:#3B0B15;--menu-fond:#3B0B15}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#4A0F1A">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Les Maisons de Sophy">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Concierge: entrust your second home to Sophy">
+<meta property="og:description" content="Visit, description and photos, inventory, guest welcome, listings, contracts and schedule: what Sophy does to let your house.">
+<meta property="og:url" content="https://lesmaisonsdesophy-maquette.vercel.app/en/conciergerie">
+<meta property="og:image" content="https://lesmaisonsdesophy-maquette.vercel.app/assets/partage/conciergerie-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The concierge service of Les Maisons de Sophy">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Les Maisons de Sophy","url":"https://lesmaisonsdesophy-maquette.vercel.app/","email":"sophy@lesmaisonsdesophy.com","founder":{"@type":"Person","name":"Sophy Pomeranc"},"sameAs":["https://www.facebook.com/lesmaisonsdesophy/","https://www.instagram.com/lesmaisonsdesophy/"],"description":"Holiday rentals of apartments, chalets and villas by the sea, in the mountains and elsewhere, and concierge services for second-home owners."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70"><span data-voile-libelle>Concierge</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="34" height="120" data-ouverture-objet>
+  <p class="ouverture-nom">Les Maisons de Sophy</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Beautiful, rare, exclusive</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/en" aria-label="Les Maisons de Sophy" data-libelle="Home">
+      <img src="/assets/images/logo-clair.svg" alt="" width="13" height="44"><span>Les Maisons de Sophy</span>
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul><li><a href="/en/maisons" data-libelle="The houses">The houses</a></li><li><a href="/en/conciergerie" data-libelle="Concierge" aria-current="page">Concierge</a></li><li><a href="/en/sophy" data-libelle="Sophy">Sophy</a></li><li><a href="/en/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/conciergerie" hreflang="fr" lang="fr" data-langue="fr" aria-label="Version française">fr</a>
+      <a class="bouton" href="/en/maisons" data-libelle="The houses">Find my house</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home">Home</a></li><li style="--i:1"><a href="/en/maisons" class="menu-lien" data-libelle="The houses">The houses</a></li><li style="--i:2"><a href="/en/conciergerie" class="menu-lien" data-libelle="Concierge" aria-current="page">Concierge</a></li><li style="--i:3"><a href="/en/sophy" class="menu-lien" data-libelle="Sophy">Sophy</a></li><li style="--i:4"><a href="/en/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Write to Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <p><a class="entete-langue" href="/conciergerie" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="c-ouv" id="debut">
+  <div class="conteneur c-ouv-grille">
+    <div>
+      <p class="surtitre" data-anime>For owners</p>
+      <h1 class="c-ouv-titre" data-anime="lignes">Leave me your keys</h1>
+      <p data-anime class="masque-ecran-bas">You have a second home and want to let it without spending your weekends on it? Sophy prepares the house, puts it online, organises the welcome and keeps the schedule.</p>
+      <p data-anime><a href="/en/contact?sujet=proprietaire" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Talk about my house</a></p>
+      <p class="c-ouv-info" data-info-cle data-anime>Across Europe, and sometimes beyond</p>
+    </div>
+    <div class="c-trousseau" data-iris-centre>
+      <div class="c-crochet" aria-hidden="true"></div>
+      <figure class="media c-cles" data-grok data-prioritaire data-effet="trousseau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/cles-laiton-800.webp" srcset="/assets/images/grok/cles-laiton-480.webp 480w, /assets/images/grok/cles-laiton-640.webp 640w, /assets/images/grok/cles-laiton-800.webp 800w" sizes="(max-width: 760px) 90vw, 45vw" alt="Brass keys resting on folded white linen" width="800" height="1000" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Generated illustration</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="c-etapes fond-ivoire" id="etapes">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Six steps, before the first rental</h2>
+    <p class="c-etapes-intro" data-anime>Sophy’s assistance, a guarantee of quality, peace of mind and trust.</p>
+    <ol class="c-fil">
+      <li class="c-fil-trait" aria-hidden="true" data-effet="fil-des-etapes"><span></span></li>
+      <li class="c-etape" id="etape-1">
+        <span class="c-etape-num" aria-hidden="true">1</span>
+        <div class="c-etape-texte">
+          <h3 data-anime="lignes">The visit</h3>
+          <p data-anime>Sophy visits your home to gather everything needed for a complete file.</p>
+        </div>
+        <figure class="media c-etape-media" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/carnet-plan-1280.webp" srcset="/assets/images/grok/carnet-plan-480.webp 480w, /assets/images/grok/carnet-plan-640.webp 640w, /assets/images/grok/carnet-plan-960.webp 960w, /assets/images/grok/carnet-plan-1280.webp 1280w" sizes="(max-width: 760px) 90vw, 30vw" alt="Open notebook with a pencil floor sketch and a tape measure" width="1280" height="853" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Generated illustration</figcaption>
+</figure>
+      </li><li class="c-etape" id="etape-2">
+        <span class="c-etape-num" aria-hidden="true">2</span>
+        <div class="c-etape-texte">
+          <h3 data-anime="lignes">Description and photos</h3>
+          <p data-anime>A tailored description with photos, the inventory, and a standard check-in report.</p>
+        </div>
+        <figure class="media c-etape-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/conciergerie-chambre-960.webp" srcset="/assets/images/conciergerie-chambre-480.webp 480w, /assets/images/conciergerie-chambre-640.webp 640w, /assets/images/conciergerie-chambre-960.webp 960w" sizes="(max-width: 760px) 90vw, 30vw" alt="Light bedroom with a throw on the bed, La Garonne" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </li><li class="c-etape" id="etape-3">
+        <span class="c-etape-num" aria-hidden="true">3</span>
+        <div class="c-etape-texte">
+          <h3 data-anime="lignes">The person who welcomes</h3>
+          <p data-anime>An on-site meeting with the person who welcomes guests, to train them in the procedure, cleaning and follow-up.</p>
+        </div>
+        <figure class="media c-etape-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lits-faits-640.webp" srcset="/assets/images/lits-faits-480.webp 480w, /assets/images/lits-faits-640.webp 640w" sizes="(max-width: 760px) 90vw, 30vw" alt="Made bed, folded towels on the red bedspread" width="640" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </li><li class="c-etape" id="etape-4">
+        <span class="c-etape-num" aria-hidden="true">4</span>
+        <div class="c-etape-texte">
+          <h3 data-anime="lignes">Visibility</h3>
+          <p data-anime>Your house on lesmaisonsdesophy.com and on several holiday-rental websites, with a detailed listing.</p>
+        </div>
+        <figure class="media c-etape-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-u-dolce-2-960.webp" srcset="/assets/images/maisons/villa-u-dolce-2-480.webp 480w, /assets/images/maisons/villa-u-dolce-2-640.webp 640w, /assets/images/maisons/villa-u-dolce-2-960.webp 960w" sizes="(max-width: 760px) 90vw, 30vw" alt="Pool and teak terrace at Villa U Dolce" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </li><li class="c-etape" id="etape-5">
+        <span class="c-etape-num" aria-hidden="true">5</span>
+        <div class="c-etape-texte">
+          <h3 data-anime="lignes">The documents</h3>
+          <p data-anime>Sophy handles the documents exchanged with guests: draft contract, check-in report, reply templates.</p>
+        </div>
+        <div class="c-docs" data-anime="cascade"><div class="f5-doc"><b>Draft contract</b><span></span><span></span><span class="court"></span></div><div class="f5-doc"><b>Check-in report</b><span></span><span></span><span class="court"></span></div><div class="f5-doc"><b>Reply templates</b><span></span><span></span><span class="court"></span></div></div>
+      </li><li class="c-etape" id="etape-6">
+        <span class="c-etape-num" aria-hidden="true">6</span>
+        <div class="c-etape-texte">
+          <h3 data-anime="lignes">The schedule</h3>
+          <p data-anime>A rental schedule for the period you choose, as you wish.</p>
+        </div>
+        <div class="c-planning" data-effet="semaines"><p class="f6-exemple">Sample schedule</p><ol class="c-jours"><li class="samedi" style="--i:0">S</li><li class="" style="--i:1">S</li><li class="" style="--i:2">M</li><li class="" style="--i:3">T</li><li class="" style="--i:4">W</li><li class="" style="--i:5">T</li><li class="" style="--i:6">F</li><li class="samedi" style="--i:7">S</li><li class="" style="--i:8">S</li><li class="" style="--i:9">M</li><li class="" style="--i:10">T</li><li class="" style="--i:11">W</li><li class="" style="--i:12">T</li><li class="" style="--i:13">F</li><li class="samedi" style="--i:14">S</li><li class="" style="--i:15">S</li><li class="" style="--i:16">M</li><li class="" style="--i:17">T</li><li class="" style="--i:18">W</li><li class="" style="--i:19">T</li><li class="" style="--i:20">F</li><li class="samedi" style="--i:21">S</li></ol><p class="f6-legende"><span><i style="background:var(--bordeaux)"></i>Saturday: check-out and check-in</span></p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="c-europe" id="europe">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Across Europe, and sometimes beyond</h2>
+    <p data-anime>Sophy now manages houses by the sea, in the mountains and elsewhere, from Geneva.</p>
+    <ul class="c-lieux" data-anime="cascade"><li>Val d’Isère</li><li>Marseille</li><li>Six-Fours-les-Plages</li><li>Saint-Tropez</li><li>Porto-Vecchio</li><li>Anglet</li><li>Saint-Rémy-de-Provence</li><li>Marrakech</li><li class="c-lieux-plus">and your house?</li></ul>
+  </div>
+</section>
+<section class="c-proprios" id="temoignages">
+  <div class="conteneur">
+    <h2 data-anime="lignes">What owners say</h2>
+    <p class="temoins-note" data-anime>In a few words, the testimonials published on the current website.</p>
+    <ul class="temoins-liste c-proprios-liste" data-anime="cascade">
+      <li class="temoin"><p>Sophy has managed the rental of his chalet for more than three years: marketing, logistics, organisation, and advice to show it at its best. He is at ease all year round.</p><p class="temoin-qui">Michel, chalet owner</p></li><li class="temoin"><p>Sophy has managed the rental of her chalet in Val d’Isère for over two years. She trusts her completely, for her seriousness and professionalism.</p><p class="temoin-qui">Catherine, owner in Val d’Isère</p></li><li class="temoin"><p>For the rental of her seaside property, Sophy took care of communication, scheduling, guest follow-up and paperwork.</p><p class="temoin-qui">Laura, owner</p></li><li class="temoin"><p>Three or four years of working together, a success every year thanks to her professionalism and responsiveness. He recommends her.</p><p class="temoin-qui">Hugo, owner</p></li><li class="temoin"><p>Sophy guided them from start to finish in letting their villa as its renovation ended, down to harmonious furnishings. They highly recommend her services.</p><p class="temoin-qui">Florence and Pierre-Olivier, owners</p></li>
+    </ul>
+  </div>
+</section>
+<section class="c-fin fond-ivoire" id="contact">
+  <div class="conteneur c-fin-carte">
+    <h2 data-anime="lignes">Tell me about your house</h2>
+    <p data-anime>Where it is, what it is like, when you would like to let it: a few lines are enough to start.</p>
+    <p class="c-fin-actions" data-anime><a href="/en/contact?sujet=proprietaire" class="bouton" data-libelle="Contact">Write to Sophy</a><a class="lien-fleche" href="mailto:sophy@lesmaisonsdesophy.com">sophy@lesmaisonsdesophy.com</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70">
+      <p class="pied-nom">Les Maisons de Sophy</p>
+      <p>Holiday rentals and second-home concierge services, by the sea, in the mountains and elsewhere.</p>
+    </div>
+    <div>
+      <p><strong>Write to Sophy</strong></p>
+      <p><a href="mailto:sophy@lesmaisonsdesophy.com">sophy@lesmaisonsdesophy.com</a><br>From Geneva, across Europe</p>
+      <ul class="pied-reseaux"><li><a href="https://www.instagram.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Facebook</a></li></ul>
+    </div>
+    <nav aria-label="Contents">
+      <p><strong>Contents</strong></p>
+      <ul><li><a href="/en" data-libelle="Home">Home</a></li><li><a href="/en/maisons" data-libelle="The houses">The houses</a></li><li><a href="/en/conciergerie" data-libelle="Concierge" aria-current="page">Concierge</a></li><li><a href="/en/sophy" data-libelle="Sophy">Sophy</a></li><li><a href="/en/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Back to top</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Legal notice · Privacy policy: to be completed</p><p>Mock-up: forms and requests are simulated, nothing is sent.</p><p>© Les Maisons de Sophy</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:sophy@lesmaisonsdesophy.com">Write</a>
+  <a class="bouton" href="/en/maisons" data-libelle="The houses">Find my house</a>
+</div>
+</body>
+</html>

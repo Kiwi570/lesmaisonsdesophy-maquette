@@ -1,0 +1,408 @@
+[
+  {
+    "id": "villa-cliffbird", "nom": "Villa Cliffbird", "destination": "mer",
+    "lieu": { "fr": "Marseille, au-dessus du Vallon des Auffes", "en": "Marseille, above the Vallon des Auffes" },
+    "ville": "Marseille",
+    "type": { "fr": "Villa contemporaine rénovée par l’architecte Rudy Ricciotti", "en": "Contemporary villa renovated by architect Rudy Ricciotti" },
+    "surface": { "fr": "Propriété de 1 000 m²", "en": "1,000 m² property" },
+    "personnes": 16, "personnesTexte": { "fr": "Jusqu’à 16 personnes", "en": "Up to 16 guests" },
+    "chambres": 8, "chambresTexte": { "fr": "8 chambres doubles", "en": "8 double bedrooms" },
+    "piscine": true, "cheminee": true,
+    "prix": { "dès": true, "montant": 700, "unite": "nuit" },
+    "accroche": { "fr": "Au-dessus du petit port du Vallon des Auffes, à dix minutes du centre, entre la mer et la ville.", "en": "Above the little port of the Vallon des Auffes, ten minutes from the centre, between the sea and the city." },
+    "points": [
+      { "fr": "Piscine de 25 mètres et jardin privé", "en": "25-metre pool and private garden" },
+      { "fr": "Terrasse plein sud sur la baie, terrasse face à Notre-Dame de la Garde, toit-terrasse", "en": "South terrace over the bay, terrace facing Notre-Dame de la Garde, rooftop terrace" },
+      { "fr": "Salon avec cheminée, grande cuisine ouverte équipée", "en": "Living room with fireplace, large open equipped kitchen" },
+      { "fr": "Chambres climatisées, wifi, enceinte Bluetooth", "en": "Air-conditioned bedrooms, wifi, Bluetooth speaker" },
+      { "fr": "Deux portails, fermés jour et nuit", "en": "Two gates, locked day and night" }
+    ],
+    "conditions": [
+      { "fr": "Vacances scolaires : du samedi au samedi", "en": "School holidays: Saturday to Saturday" },
+      { "fr": "Hors vacances : 2 nuits minimum le week-end, 3 ou 4 les week-ends fériés", "en": "Outside holidays: 2 nights minimum at weekends, 3 or 4 on bank-holiday weekends" },
+      { "fr": "Arrivée de 16 h à 20 h, départ à 10 h (18 h le dimanche)", "en": "Arrival 4 pm to 8 pm, departure 10 am (6 pm on Sundays)" },
+      { "fr": "Forfait ménage, draps et linge selon le nombre de chambres occupées", "en": "Cleaning, sheets and linen package based on the number of bedrooms used" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "villa-malmousque", "nom": "Villa Malmousque", "destination": "mer",
+    "lieu": { "fr": "Marseille, Malmousque", "en": "Marseille, Malmousque" },
+    "ville": "Marseille",
+    "type": { "fr": "Villa contemporaine", "en": "Contemporary villa" },
+    "surface": { "fr": "180 m²", "en": "180 m²" },
+    "personnes": null, "personnesTexte": { "fr": "Capacité précisée sur demande", "en": "Capacity on request" },
+    "chambres": 3, "chambresTexte": { "fr": "3 chambres doubles, dont 2 avec terrasse sur la mer", "en": "3 double bedrooms, 2 with a sea-view terrace" },
+    "piscine": true, "cheminee": false,
+    "prix": { "dès": true, "montant": 350, "unite": "nuit" },
+    "accroche": { "fr": "À dix minutes du Vieux-Port, au bord des criques et des petites calanques.", "en": "Ten minutes from the Old Port, close to coves and little calanques." },
+    "points": [
+      { "fr": "Piscine et terrasse", "en": "Pool and terrace" },
+      { "fr": "Deux chambres avec terrasse vue mer", "en": "Two bedrooms with a sea-view terrace" },
+      { "fr": "Grand salon avec coin télévision, cuisine américaine équipée", "en": "Large living room with TV corner, equipped open kitchen" },
+      { "fr": "2 salles de douche, wifi, enceinte Bluetooth", "en": "2 shower rooms, wifi, Bluetooth speaker" }
+    ],
+    "conditions": [
+      { "fr": "Vacances scolaires : du samedi au samedi", "en": "School holidays: Saturday to Saturday" },
+      { "fr": "Hors vacances : 2 nuits minimum le week-end, 3 ou 4 les week-ends fériés", "en": "Outside holidays: 2 nights minimum at weekends, 3 or 4 on bank-holiday weekends" },
+      { "fr": "Arrivée de 16 h à 20 h, départ à 10 h (18 h le dimanche)", "en": "Arrival 4 pm to 8 pm, departure 10 am (6 pm on Sundays)" },
+      { "fr": "Forfait ménage de départ, draps et linge : 150 €", "en": "Departure cleaning, sheets and linen package: €150" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "villa-le-mazet", "nom": "Villa Le Mazet", "destination": "mer",
+    "lieu": { "fr": "Six-Fours-les-Plages, Var", "en": "Six-Fours-les-Plages, Var" },
+    "ville": "Six-Fours-les-Plages",
+    "type": { "fr": "Villa familiale entièrement rénovée", "en": "Fully renovated family villa" },
+    "surface": { "fr": "300 m², jardin paysager de 1 500 m²", "en": "300 m², 1,500 m² landscaped garden" },
+    "personnes": 14, "personnesTexte": { "fr": "8 adultes et 6 enfants, ou 10 adultes", "en": "8 adults and 6 children, or 10 adults" },
+    "chambres": 6, "chambresTexte": { "fr": "6 chambres, dont un dortoir d’enfants", "en": "6 bedrooms, including a children’s dorm" },
+    "piscine": true, "cheminee": true,
+    "prix": { "dès": true, "montant": 400, "unite": "nuit", "note": { "fr": "600 € en juillet et août", "en": "€600 in July and August" } },
+    "accroche": { "fr": "Dans un quartier calme, à cinq minutes du centre et de la mer : la maison de deux familles réunies.", "en": "In a quiet area, five minutes from the town centre and the sea: a house for two families together." },
+    "points": [
+      { "fr": "Piscine fermée par une barrière haute", "en": "Pool behind a high locked barrier" },
+      { "fr": "Salon avec cheminée, terrasse plein sud sous patio", "en": "Living room with fireplace, south-facing terrace under a patio" },
+      { "fr": "Ping-pong, baby-foot, salons de jardin", "en": "Table tennis, table football, garden seating" },
+      { "fr": "4 salles de bains, parking pour 5 voitures, portail électrique", "en": "4 bathrooms, parking for 5 cars, electric gate" }
+    ],
+    "conditions": [
+      { "fr": "2 nuits minimum, 3 les week-ends fériés, 7 en juillet et août", "en": "2 nights minimum, 3 on bank-holiday weekends, 7 in July and August" },
+      { "fr": "Arrivée à partir de 16 h, départ à 10 h", "en": "Arrival from 4 pm, departure 10 am" },
+      { "fr": "Forfait ménage de départ et linge : 400 € ; ménage en semaine : 20 € l’heure", "en": "Departure cleaning and linen: €400; weekday cleaning: €20 an hour" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "villa-bakea", "nom": "Villa Bakea", "destination": "mer",
+    "lieu": { "fr": "Anglet, à dix minutes de Biarritz", "en": "Anglet, ten minutes from Biarritz" },
+    "ville": "Biarritz",
+    "type": { "fr": "Villa", "en": "Villa" },
+    "surface": { "fr": "400 m², jardin de 500 m²", "en": "400 m², 500 m² garden" },
+    "personnes": 12, "personnesTexte": { "fr": "12 personnes", "en": "12 guests" },
+    "chambres": 6, "chambresTexte": { "fr": "6 chambres, dont une suite parentale de 70 m²", "en": "6 bedrooms, including a 70 m² master suite" },
+    "piscine": false, "cheminee": true,
+    "prix": { "dès": true, "montant": 450, "unite": "nuit" },
+    "accroche": { "fr": "À cinq minutes de la plage de la Madrague, une grande maison pour douze.", "en": "Five minutes from la Madrague beach, a big house for twelve." },
+    "points": [
+      { "fr": "Suite parentale de 70 m² avec salle de bains et salon", "en": "70 m² master suite with bathroom and lounge" },
+      { "fr": "Grand salon avec cheminée, salle à manger sous véranda", "en": "Large living room with fireplace, dining room in a veranda" },
+      { "fr": "Ping-pong, panier de basket, barbecue", "en": "Table tennis, basketball hoop, barbecue" },
+      { "fr": "1 salle de bains, 4 salles d’eau, wifi", "en": "1 bathroom, 4 shower rooms, wifi" }
+    ],
+    "conditions": [
+      { "fr": "Vacances scolaires : du samedi au samedi", "en": "School holidays: Saturday to Saturday" },
+      { "fr": "Hors vacances : 2 nuits minimum le week-end, 3 ou 4 les week-ends fériés", "en": "Outside holidays: 2 nights minimum at weekends, 3 or 4 on bank-holiday weekends" },
+      { "fr": "Arrivée de 16 h à 20 h, départ à 10 h (18 h le dimanche en week-end)", "en": "Arrival 4 pm to 8 pm, departure 10 am (6 pm on Sunday for weekends)" },
+      { "fr": "Forfait ménage de départ et linge : 150 €", "en": "Departure cleaning and linen: €150" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "la-garonne", "nom": "La Garonne", "destination": "mer",
+    "lieu": { "fr": "Saint-Tropez, place de la Garonne", "en": "Saint-Tropez, place de la Garonne" },
+    "ville": "Saint-Tropez",
+    "type": { "fr": "Appartement contemporain dans un immeuble de prestige, au cœur du village", "en": "Contemporary apartment in a prestige building, in the heart of the village" },
+    "surface": { "fr": "79 m²", "en": "79 m²" },
+    "personnes": 6, "personnesTexte": { "fr": "4 adultes et 2 enfants", "en": "4 adults and 2 children" },
+    "chambres": 2, "chambresTexte": { "fr": "2 chambres", "en": "2 bedrooms" },
+    "piscine": false, "cheminee": false,
+    "prix": { "dès": true, "montant": 390, "unite": "nuit" },
+    "accroche": { "fr": "Au cœur du village, tout à pied : la Saint-Tropez des ruelles, sans la voiture.", "en": "In the heart of the village, everything on foot: the Saint-Tropez of little streets, without the car." },
+    "points": [
+      { "fr": "Climatisation partout", "en": "Air conditioning throughout" },
+      { "fr": "Sonos, Apple TV, iPad, imprimante, abonnement presse", "en": "Sonos, Apple TV, iPad, printer, press subscription" },
+      { "fr": "Literie haut de gamme, 2 salles de bains", "en": "Premium bedding, 2 bathrooms" },
+      { "fr": "Arrivée autonome possible", "en": "Self check-in possible" }
+    ],
+    "conditions": [
+      { "fr": "7 nuits minimum en juillet et août, 3 nuits hors vacances scolaires", "en": "7 nights minimum in July and August, 3 nights outside school holidays" },
+      { "fr": "Location au mois possible l’hiver, avec remise (3 mois au plus)", "en": "Monthly rental possible in winter, with a discount (3 months at most)" },
+      { "fr": "Arrivée à partir de 15 h, départ à 11 h", "en": "Arrival from 3 pm, departure 11 am" },
+      { "fr": "Forfait ménage, linge et serviettes de plage : 200 € ; parking fermé : 280 € la semaine sur demande", "en": "Cleaning, linen and beach towels: €200; closed parking: €280 a week on request" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "villa-u-dolce", "nom": "Villa U Dolce", "destination": "mer",
+    "lieu": { "fr": "Porto-Vecchio, Corse-du-Sud", "en": "Porto-Vecchio, South Corsica" },
+    "ville": "Porto-Vecchio",
+    "type": { "fr": "Villa d’architecte", "en": "Architect-designed villa" },
+    "surface": { "fr": "200 m², terrain clos de 2 500 m²", "en": "200 m², 2,500 m² enclosed grounds" },
+    "personnes": 8, "personnesTexte": { "fr": "8 personnes", "en": "8 guests" },
+    "chambres": 4, "chambresTexte": { "fr": "4 chambres doubles et 2 lits superposés", "en": "4 double bedrooms and 2 bunk beds" },
+    "piscine": true, "cheminee": true,
+    "prix": { "dès": true, "montant": 3300, "unite": "semaine", "note": { "fr": "hors saison", "en": "off-season" } },
+    "accroche": { "fr": "Sans vis-à-vis, plein sud, à dix minutes des plages de Cala Rossa et de Saint-Cyprien.", "en": "Not overlooked, south-facing, ten minutes from the beaches of Cala Rossa and Saint-Cyprien." },
+    "points": [
+      { "fr": "Piscine chauffée de 12 × 4 m, sans vis-à-vis", "en": "Heated 12 × 4 m pool, not overlooked" },
+      { "fr": "Terrasse en teck de 200 m² avec plancha", "en": "200 m² teak terrace with plancha" },
+      { "fr": "Climatisation, salon avec cheminée, fibre, Sonos", "en": "Air conditioning, living room with fireplace, fibre, Sonos" },
+      { "fr": "Lit bébé, chaise haute, jouets ; 3 salles de bains", "en": "Cot, high chair, toys; 3 bathrooms" },
+      { "fr": "Palombaggia et Santa-Giulia à 20 min, aéroport de Figari à 30 min", "en": "Palombaggia and Santa-Giulia 20 min away, Figari airport 30 min" }
+    ],
+    "conditions": [
+      { "fr": "Arrivée à partir de 16 h, départ à 10 h", "en": "Arrival from 4 pm, departure 10 am" },
+      { "fr": "Forfait ménage de départ, draps et linge : 440 €", "en": "Departure cleaning, sheets and linen: €440" },
+      { "fr": "Animaux non admis", "en": "No pets" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "la-grange-du-genepy", "nom": "La Grange du Génépy", "destination": "montagne",
+    "lieu": { "fr": "Val d’Isère, au cœur du village", "en": "Val d’Isère, in the heart of the village" },
+    "ville": "Val d’Isère",
+    "type": { "fr": "Duplex dans un chalet privé", "en": "Duplex in a private chalet" },
+    "surface": { "fr": "80 m²", "en": "80 m²" },
+    "personnes": null, "personnesTexte": { "fr": "Capacité précisée sur demande", "en": "Capacity on request" },
+    "chambres": 3, "chambresTexte": { "fr": "3 chambres avec vue, 3 salles de bains", "en": "3 bedrooms with a view, 3 bathrooms" },
+    "piscine": false, "cheminee": true,
+    "prix": { "dès": true, "montant": 600, "unite": "nuit", "note": { "fr": "parking compris", "en": "parking included" } },
+    "accroche": { "fr": "À 150 mètres du départ des remontées et de l’école de ski, à deux pas de l’église.", "en": "150 metres from the lifts and the ski school, a stone’s throw from the church." },
+    "points": [
+      { "fr": "Grand salon avec cheminée et balcon sur la montagne", "en": "Large living room with fireplace and mountain-view balcony" },
+      { "fr": "Sèche-chaussures, casiers à skis dans le sas d’entrée", "en": "Boot dryer, ski lockers in the entrance" },
+      { "fr": "Place de parking extérieure privée, wifi", "en": "Private outdoor parking space, wifi" },
+      { "fr": "Sur demande : bois, courses, ménage, tarifs chez un loueur de skis", "en": "On request: firewood, groceries, housekeeping, rates at a ski rental shop" }
+    ],
+    "conditions": [
+      { "fr": "Du dimanche au dimanche", "en": "Sunday to Sunday" },
+      { "fr": "Arrivée de 16 h à 20 h, départ avant 10 h", "en": "Arrival 4 pm to 8 pm, departure before 10 am" },
+      { "fr": "Ménage de fin de séjour et linge selon le nombre de personnes", "en": "End-of-stay cleaning and linen based on the number of guests" },
+      { "fr": "Animaux non admis", "en": "No pets" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "la-residence-de-l-isere", "nom": "La Résidence de l’Isère", "destination": "montagne",
+    "lieu": { "fr": "Val d’Isère, au cœur du village", "en": "Val d’Isère, in the heart of the village" },
+    "ville": "Val d’Isère",
+    "type": { "fr": "Duplex rénové en 2024", "en": "Duplex renovated in 2024" },
+    "surface": { "fr": "80 m²", "en": "80 m²" },
+    "personnes": null, "personnesTexte": { "fr": "Capacité précisée sur demande", "en": "Capacity on request" },
+    "chambres": 3, "chambresTexte": { "fr": "3 chambres sur deux étages", "en": "3 bedrooms over two floors" },
+    "piscine": false, "cheminee": true,
+    "prix": { "dès": true, "montant": 600, "unite": "nuit", "note": { "fr": "parking compris", "en": "parking included" } },
+    "accroche": { "fr": "Juste derrière l’office de tourisme, la vue grande ouverte sur Solaise et Bellevarde.", "en": "Just behind the tourist office, with a wide-open view of Solaise and Bellevarde." },
+    "points": [
+      { "fr": "Vue panoramique sur Solaise et Bellevarde", "en": "Panoramic view of Solaise and Bellevarde" },
+      { "fr": "Cheminée, balcon, coin bureau, télévision connectée", "en": "Fireplace, balcony, desk corner, smart TV" },
+      { "fr": "Local à skis, place de parking couverte comprise", "en": "Ski room, covered parking space included" }
+    ],
+    "conditions": [
+      { "fr": "Du samedi au samedi", "en": "Saturday to Saturday" },
+      { "fr": "Arrivée de 16 h à 20 h, départ avant 10 h", "en": "Arrival 4 pm to 8 pm, departure before 10 am" },
+      { "fr": "Ménage de fin de séjour et linge selon le nombre de personnes", "en": "End-of-stay cleaning and linen based on the number of guests" },
+      { "fr": "Animaux non admis", "en": "No pets" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "le-centre-du-village", "nom": "Le Centre du Village", "destination": "montagne",
+    "lieu": { "fr": "Val d’Isère, près de l’église", "en": "Val d’Isère, near the church" },
+    "ville": "Val d’Isère",
+    "type": { "fr": "Duplex au 2e étage d’un chalet privé", "en": "Duplex on the 2nd floor of a private chalet" },
+    "surface": null,
+    "personnes": 6, "personnesTexte": { "fr": "6 personnes", "en": "6 guests" },
+    "chambres": 3, "chambresTexte": { "fr": "3 chambres doubles avec vue", "en": "3 double bedrooms with a view" },
+    "piscine": false, "cheminee": true,
+    "prix": { "dès": true, "montant": 350, "unite": "nuit" },
+    "accroche": { "fr": "Les remontées et l’école de ski à 200 mètres, les commerces à 100 mètres.", "en": "Lifts and ski school 200 metres away, shops 100 metres away." },
+    "points": [
+      { "fr": "Salon avec cheminée", "en": "Living room with fireplace" },
+      { "fr": "1 salle de bains, 1 salle de douche, 2 WC", "en": "1 bathroom, 1 shower room, 2 WCs" },
+      { "fr": "Casier à skis à l’entrée, wifi, chaîne Bluetooth", "en": "Ski locker at the entrance, wifi, Bluetooth hi-fi" }
+    ],
+    "conditions": [
+      { "fr": "Du samedi au samedi", "en": "Saturday to Saturday" },
+      { "fr": "Arrivée de 16 h à 20 h, départ à 10 h", "en": "Arrival 4 pm to 8 pm, departure 10 am" },
+      { "fr": "Forfait ménage de fin de séjour, linge et serviettes : 130 €", "en": "End-of-stay cleaning, linen and towels: €130" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "le-vallon-de-la-face", "nom": "Le Vallon de la Face", "destination": "montagne",
+    "lieu": { "fr": "Val d’Isère, route de la Balme", "en": "Val d’Isère, route de la Balme" },
+    "ville": "Val d’Isère",
+    "type": { "fr": "Appartement familial", "en": "Family apartment" },
+    "surface": { "fr": "75 m²", "en": "75 m²" },
+    "personnes": 6, "personnesTexte": { "fr": "6 personnes", "en": "6 guests" },
+    "chambres": null, "chambresTexte": { "fr": "Chambre parentale avec dressing et salle de bains", "en": "Master bedroom with dressing room and bathroom" },
+    "piscine": false, "cheminee": true,
+    "prix": { "dès": true, "montant": 2400, "unite": "semaine", "note": { "fr": "selon la période", "en": "depending on the period" } },
+    "accroche": { "fr": "Plein sud, à cinq minutes à pied du départ des pistes et du centre du village.", "en": "South-facing, a five-minute walk from the slopes and the village centre." },
+    "points": [
+      { "fr": "Salon avec cheminée, exposition plein sud", "en": "Living room with fireplace, south-facing" },
+      { "fr": "Cuisine équipée, plaque à induction, Nespresso", "en": "Equipped kitchen, induction hob, Nespresso" },
+      { "fr": "Casier à skis à l’entrée de la résidence, wifi", "en": "Ski locker at the residence entrance, wifi" }
+    ],
+    "conditions": [
+      { "fr": "Vacances scolaires : 7 nuits, du samedi au samedi", "en": "School holidays: 7 nights, Saturday to Saturday" },
+      { "fr": "Arrivée de 16 h à 20 h, départ à 10 h", "en": "Arrival 4 pm to 8 pm, departure 10 am" },
+      { "fr": "Forfait ménage, draps et linge : 120 €", "en": "Cleaning, sheets and linen: €120" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "les-hameaux-de-val", "nom": "Les Hameaux de Val", "destination": "montagne",
+    "lieu": { "fr": "Val d’Isère, à 400 m du centre", "en": "Val d’Isère, 400 m from the centre" },
+    "ville": "Val d’Isère",
+    "type": { "fr": "Appartement au 2e étage, plein sud", "en": "2nd-floor apartment, south-facing" },
+    "surface": { "fr": "36 m²", "en": "36 m²" },
+    "personnes": 4, "personnesTexte": { "fr": "4 personnes", "en": "4 guests" },
+    "chambres": 2, "chambresTexte": { "fr": "1 chambre et 1 cabine à lits superposés", "en": "1 bedroom and 1 bunk-bed cabin" },
+    "piscine": false, "cheminee": false,
+    "prix": { "dès": true, "montant": 290, "unite": "nuit", "note": { "fr": "selon la période", "en": "depending on the period" } },
+    "accroche": { "fr": "Un petit nid plein sud, à quatre cents mètres à pied du centre du village.", "en": "A small south-facing nest, a 400-metre walk from the village centre." },
+    "points": [
+      { "fr": "Balcon plein sud", "en": "South-facing balcony" },
+      { "fr": "Place de parking en sous-sol, casier à skis", "en": "Underground parking space, ski locker" },
+      { "fr": "Lave-linge et sèche-linge, wifi compris", "en": "Washer-dryer, wifi included" }
+    ],
+    "conditions": [
+      { "fr": "Arrivée de 16 h à 20 h, départ à 10 h", "en": "Arrival 4 pm to 8 pm, departure 10 am" },
+      { "fr": "Forfait ménage de départ, draps et linge : 90 €", "en": "Departure cleaning, sheets and linen: €90" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "vue-panoramique", "nom": "Vue Panoramique", "destination": "montagne",
+    "lieu": { "fr": "Val d’Isère, au cœur du village", "en": "Val d’Isère, in the heart of the village" },
+    "ville": "Val d’Isère",
+    "type": { "fr": "Appartement entièrement rénové, plein sud", "en": "Fully renovated apartment, south-facing" },
+    "surface": { "fr": "37 m²", "en": "37 m²" },
+    "personnes": 5, "personnesTexte": { "fr": "Jusqu’à 5 personnes", "en": "Up to 5 guests" },
+    "chambres": 2, "chambresTexte": { "fr": "1 cabine parentale et 1 chambre à 3 lits superposés", "en": "1 master cabin and 1 room with 3 bunk beds" },
+    "piscine": false, "cheminee": false,
+    "prix": { "dès": true, "montant": 300, "unite": "nuit", "note": { "fr": "selon la période", "en": "depending on the period" } },
+    "accroche": { "fr": "À cinq minutes à pied de l’école de ski, un balcon pour quatre face à la montagne.", "en": "A five-minute walk from the ski school, a balcony for four facing the mountain." },
+    "points": [
+      { "fr": "Balcon avec table et quatre chaises", "en": "Balcony with table and four chairs" },
+      { "fr": "Lave-linge et sèche-linge, wifi compris", "en": "Washer-dryer, wifi included" },
+      { "fr": "Casier à skis à l’entrée de la résidence", "en": "Ski locker at the residence entrance" }
+    ],
+    "conditions": [
+      { "fr": "Séjours courts ou longs", "en": "Short or long stays" },
+      { "fr": "Arrivée de 16 h à 20 h, départ à 10 h", "en": "Arrival 4 pm to 8 pm, departure 10 am" },
+      { "fr": "Forfait ménage de départ, draps et linge : 150 €", "en": "Departure cleaning, sheets and linen: €150" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "les-hauts-de-val", "nom": "Les Hauts de Val", "destination": "montagne",
+    "lieu": { "fr": "Val d’Isère, au cœur du village", "en": "Val d’Isère, in the heart of the village" },
+    "ville": "Val d’Isère",
+    "type": { "fr": "Appartement au 3e étage, plein sud", "en": "3rd-floor apartment, south-facing" },
+    "surface": { "fr": "55 m²", "en": "55 m²" },
+    "personnes": 6, "personnesTexte": { "fr": "6 personnes", "en": "6 guests" },
+    "chambres": 2, "chambresTexte": { "fr": "2 chambres, vue montagne", "en": "2 bedrooms, mountain view" },
+    "piscine": false, "cheminee": false,
+    "prix": { "dès": true, "montant": 300, "unite": "nuit", "note": { "fr": "selon la période", "en": "depending on the period" } },
+    "accroche": { "fr": "Une vue imprenable depuis le centre du village, l’école de ski à cinq minutes à pied.", "en": "A breathtaking view from the village centre, the ski school a five-minute walk away." },
+    "points": [
+      { "fr": "Balcon plein sud", "en": "South-facing balcony" },
+      { "fr": "Cuisine équipée, plaque 4 feux, Nespresso", "en": "Equipped kitchen, 4-ring hob, Nespresso" },
+      { "fr": "Casier à skis, wifi compris", "en": "Ski locker, wifi included" }
+    ],
+    "conditions": [
+      { "fr": "Arrivée à partir de 16 h 30, départ à 10 h", "en": "Arrival from 4.30 pm, departure 10 am" },
+      { "fr": "Ménage de fin de séjour et linge selon le nombre de personnes", "en": "End-of-stay cleaning and linen based on the number of guests" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "les-jardins-de-val", "nom": "Les Jardins de Val", "destination": "montagne",
+    "lieu": { "fr": "Val d’Isère, à 400 m des pistes", "en": "Val d’Isère, 400 m from the slopes" },
+    "ville": "Val d’Isère",
+    "type": { "fr": "Studio au 1er étage", "en": "1st-floor studio" },
+    "surface": { "fr": "26 m²", "en": "26 m²" },
+    "personnes": 3, "personnesTexte": { "fr": "2 personnes, ou 3 avec un enfant", "en": "2 guests, or 3 with a child" },
+    "chambres": 1, "chambresTexte": { "fr": "1 chambre", "en": "1 bedroom" },
+    "piscine": false, "cheminee": false,
+    "prix": { "dès": true, "montant": 100, "unite": "nuit", "note": { "fr": "selon la période", "en": "depending on the period" } },
+    "accroche": { "fr": "Le plus petit de la collection, tourné vers la montagne de Solaise.", "en": "The smallest in the collection, facing the Solaise mountain." },
+    "points": [
+      { "fr": "Exposition sud-ouest, vue sur Solaise", "en": "South-west facing, view of Solaise" },
+      { "fr": "Balcon, coin salon et bar", "en": "Balcony, lounge corner and bar" },
+      { "fr": "Place de parking extérieure, casier à skis en sous-sol", "en": "Outdoor parking space, basement ski locker" }
+    ],
+    "conditions": [
+      { "fr": "Arrivée de 16 h à 20 h, départ à 10 h", "en": "Arrival 4 pm to 8 pm, departure 10 am" },
+      { "fr": "Forfait ménage de départ, draps et linge : 90 € pour 2, 110 € pour 3", "en": "Departure cleaning, sheets and linen: €90 for 2, €110 for 3" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "les-glaciers", "nom": "Les Glaciers", "destination": "montagne",
+    "lieu": { "fr": "Val d’Isère, au cœur du village", "en": "Val d’Isère, in the heart of the village" },
+    "ville": "Val d’Isère",
+    "type": { "fr": "Appartement dans une résidence de standing", "en": "Apartment in an upmarket residence" },
+    "surface": { "fr": "110 m²", "en": "110 m²" },
+    "personnes": 6, "personnesTexte": { "fr": "6 personnes", "en": "6 guests" },
+    "chambres": 3, "chambresTexte": { "fr": "3 chambres, dont une suite parentale", "en": "3 bedrooms, including a master suite" },
+    "piscine": false, "cheminee": true,
+    "prix": { "dès": true, "montant": 800, "unite": "nuit" },
+    "accroche": { "fr": "Commerces, restaurants, front de neige et écoles de ski à quelques minutes à pied.", "en": "Shops, restaurants, the snow front and ski schools a few minutes’ walk away." },
+    "points": [
+      { "fr": "Grand salon avec cheminée et balcon", "en": "Large living room with fireplace and balcony" },
+      { "fr": "Suite parentale avec balcon et salle de bains privée", "en": "Master suite with balcony and private bathroom" },
+      { "fr": "Casier à skis avec chauffe-chaussures électrique", "en": "Ski locker with electric boot warmer" },
+      { "fr": "Bois de cheminée livré sur demande", "en": "Firewood delivered on request" }
+    ],
+    "conditions": [
+      { "fr": "À la semaine, du samedi au samedi ; week-ends possibles, 3 nuits minimum", "en": "By the week, Saturday to Saturday; weekends possible, 3 nights minimum" },
+      { "fr": "Arrivée de 17 h à 20 h ; le dimanche des week-ends, départ jusqu’à 17 h", "en": "Arrival 5 pm to 8 pm; on weekend Sundays, departure until 5 pm" },
+      { "fr": "Linge fourni ; ménage de fin de séjour selon le nombre de personnes", "en": "Linen provided; end-of-stay cleaning based on the number of guests" },
+      { "fr": "Animaux non admis", "en": "No pets" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "villa-dar-saada", "nom": "Villa Dar Saada", "destination": "ailleurs",
+    "lieu": { "fr": "Marrakech, resort d’Al Maaden", "en": "Marrakech, Al Maaden resort" },
+    "ville": "Marrakech",
+    "type": { "fr": "Villa dans un resort avec spa et golf", "en": "Villa in a resort with spa and golf" },
+    "surface": { "fr": "300 m²", "en": "300 m²" },
+    "personnes": 8, "personnesTexte": { "fr": "8 personnes", "en": "8 guests" },
+    "chambres": 4, "chambresTexte": { "fr": "4 chambres, 4 salles de bains", "en": "4 bedrooms, 4 bathrooms" },
+    "piscine": true, "cheminee": false,
+    "prix": { "dès": false, "montant": 460, "unite": "nuit" },
+    "accroche": { "fr": "Face au golf de dix-huit trous, à quinze minutes du centre de Marrakech.", "en": "Facing the 18-hole golf course, fifteen minutes from the centre of Marrakech." },
+    "points": [
+      { "fr": "Piscine de 35 m², quatre terrasses, jardin", "en": "35 m² pool, four terraces, garden" },
+      { "fr": "Personnel de maison à temps plein, gardiennage jour et nuit", "en": "Full-time house staff, security day and night" },
+      { "fr": "Petits-déjeuners traditionnels et ménage chaque jour", "en": "Traditional breakfasts and cleaning every day" },
+      { "fr": "Dans le resort : fitness, spa, hammam, deux restaurants", "en": "In the resort: gym, spa, hammam, two restaurants" }
+    ],
+    "conditions": [
+      { "fr": "Arrivée à partir de 16 h, départ à 11 h", "en": "Arrival from 4 pm, departure 11 am" },
+      { "fr": "Compris : un transfert aéroport aller et retour, ménage, linge", "en": "Included: one airport transfer each way, cleaning, linen" },
+      { "fr": "Non compris : repas préparés à la demande, nourriture et boissons", "en": "Not included: meals cooked on request, food and drinks" }
+    ],
+    "photos": []
+  },
+  {
+    "id": "le-mas-de-la-fontaine", "nom": "Le Mas de la Fontaine", "destination": "ailleurs",
+    "lieu": { "fr": "Saint-Rémy-de-Provence", "en": "Saint-Rémy-de-Provence" },
+    "ville": "Saint-Rémy-de-Provence",
+    "type": { "fr": "Mas du XVIIIe siècle", "en": "18th-century mas" },
+    "surface": { "fr": "620 m², parc arboré de 6 500 m²", "en": "620 m², 6,500 m² wooded grounds" },
+    "personnes": 14, "personnesTexte": { "fr": "12 à 14 personnes", "en": "12 to 14 guests" },
+    "chambres": 6, "chambresTexte": { "fr": "6 chambres, chacune avec sa salle de bains", "en": "6 bedrooms, each with its own bathroom" },
+    "piscine": true, "cheminee": true,
+    "prix": { "dès": true, "montant": 1100, "unite": "nuit", "note": { "fr": "selon la saison", "en": "depending on the season" } },
+    "accroche": { "fr": "Une grande maison provençale sous les arbres, près du centre de Saint-Rémy.", "en": "A large Provençal house under the trees, close to the centre of Saint-Rémy." },
+    "points": [
+      { "fr": "Piscine de 35 m² chauffée toute l’année, sauna", "en": "35 m² pool heated all year, sauna" },
+      { "fr": "Cuisine avec grande cheminée, espace de gymnastique", "en": "Kitchen with large fireplace, gym area" },
+      { "fr": "Vélos, terrain de pétanque, climatisation, fibre", "en": "Bikes, pétanque court, air conditioning, fibre" }
+    ],
+    "conditions": [
+      { "fr": "Arrivée à partir de 16 h, départ avant 12 h", "en": "Arrival from 4 pm, departure before noon" },
+      { "fr": "Compris : un transfert aéroport aller et retour, ménage de 3 h chaque jour, ménage de départ, linge", "en": "Included: one airport transfer each way, 3 hours of cleaning a day, departure cleaning, linen" },
+      { "fr": "Piscine et jardin entretenus une fois par semaine", "en": "Pool and garden looked after once a week" }
+    ],
+    "photos": []
+  }
+]

@@ -1,0 +1,375 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "English version",
+  "actionEntete": "Trouver ma maison",
+  "ecrire": "Écrire à Sophy",
+  "ecrireCourt": "Écrire",
+  "sommaire": "Sommaire",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette : formulaires et demandes simulés, rien n’est envoyé.",
+  "mentions": "Mentions légales · Politique de confidentialité : à compléter",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "Belles, rares, exclusives",
+  "piedAccroche": "Location saisonnière et conciergerie de résidences secondaires, à la mer, à la montagne et ailleurs.",
+  "depuisGeneve": "Depuis Genève, dans toute l’Europe",
+  "nuit": "la nuit",
+  "semaine": "la semaine",
+  "des": "dès"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Les Maisons de Sophy : location saisonnière et conciergerie",
+   "description": "Dix-sept appartements, chalets et villas choisis par Sophy, de Val d’Isère à Porto-Vecchio, et une conciergerie pour les propriétaires de résidences secondaires.",
+   "nav": "Accueil",
+   "partageAlt": "Les Maisons de Sophy, piscine de la Villa Le Mazet",
+   "accroche": "Belles, rares, exclusives"
+  },
+  "maisons": {
+   "titre": "Les maisons : 17 locations à la mer, à la montagne et ailleurs",
+   "description": "Les dix-sept maisons des Maisons de Sophy : capacité, chambres, équipements, conditions et prix, à la mer, à Val d’Isère, à Marrakech et en Provence.",
+   "nav": "Les maisons",
+   "partageAlt": "Les dix-sept maisons de Sophy",
+   "accroche": "17 maisons"
+  },
+  "conciergerie": {
+   "titre": "La conciergerie : confiez votre résidence secondaire à Sophy",
+   "description": "Visite, descriptif et photos, inventaire, accueil des locataires, annonces, contrats et planning : ce que Sophy fait pour louer votre maison.",
+   "nav": "La conciergerie",
+   "partageAlt": "La conciergerie des Maisons de Sophy",
+   "accroche": "Confiez-moi vos clés"
+  },
+  "sophy": {
+   "titre": "Sophy Pomeranc : la personne derrière les maisons",
+   "description": "De la location des maisons de sa famille à une conciergerie dans toute l’Europe : le parcours de Sophy Pomeranc, spécialiste de Val d’Isère depuis plus de 30 ans.",
+   "nav": "Sophy",
+   "partageAlt": "Portrait de Sophy Pomeranc",
+   "accroche": "Sophy Pomeranc"
+  },
+  "contact": {
+   "titre": "Contact : écrire à Sophy",
+   "description": "Une maison à louer, ou la vôtre à confier : écrivez à Sophy.",
+   "nav": "Contact",
+   "partageAlt": "Écrire à Sophy",
+   "accroche": "Écrivez à Sophy"
+  },
+  "404": {
+   "titre": "Page introuvable : Les Maisons de Sophy",
+   "description": "Cette page n’existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Page introuvable"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "surtitre": "Location saisonnière et conciergerie",
+   "titre": "Belles, rares, exclusives",
+   "texte": "Dix-sept maisons choisies par Sophy, de Val d’Isère à Porto-Vecchio. Et pour les propriétaires, une conciergerie qui s’occupe de tout.",
+   "action": "Trouver ma maison",
+   "action2": "Confier la mienne",
+   "info": "17 maisons, à la mer, à la montagne, ailleurs",
+   "legende": "Villa Le Mazet, Six-Fours-les-Plages"
+  },
+  "maisons": {
+   "titre": "Mer, montagne, ailleurs",
+   "texte": "Des appartements, des chalets et des villas choisis pour leur cachet, leur confort et leur emplacement : au pied des pistes, en pleine nature, au cœur d’un village.",
+   "lien": "Voir les 17 maisons",
+   "mer": "À la mer",
+   "merDetail": "6 maisons, de Biarritz à Porto-Vecchio",
+   "merPrix": "dès 350 € la nuit",
+   "montagne": "À la montagne",
+   "montagneDetail": "9 adresses à Val d’Isère",
+   "montagnePrix": "dès 100 € la nuit",
+   "ailleurs": "Ailleurs",
+   "ailleursDetail": "Marrakech et Saint-Rémy-de-Provence",
+   "ailleursPrix": "dès 460 € la nuit"
+  },
+  "moment": {
+   "titre": "Derrière l’annonce",
+   "intro": "Une annonce, c’est une photo et un prix. Faites défiler : voici tout ce que Sophy fait avant la première location.",
+   "etape": "étape",
+   "sur": "sur",
+   "annonceNom": "Villa U Dolce",
+   "annonceLieu": "Porto-Vecchio, Corse-du-Sud",
+   "annonceChiffres": "200 m² · 8 personnes · 4 chambres · piscine chauffée",
+   "annoncePrix": "dès 3 300 € la semaine",
+   "annonceSite": "lesmaisonsdesophy.com",
+   "f1Titre": "La visite",
+   "f1Texte": "Sophy visite la maison et note tout ce qu’il faut pour un dossier complet.",
+   "f2Titre": "Le descriptif et les photos",
+   "f2Texte": "Un descriptif écrit pour la maison, ses photos, son inventaire et un état des lieux type.",
+   "f3Titre": "La personne qui accueille",
+   "f3Texte": "Sophy rencontre sur place la personne chargée de l’accueil et la forme : procédure, ménage, suivi des locataires.",
+   "f3a": "Arrivée à partir de 16 h",
+   "f3b": "Lits faits à l’arrivée",
+   "f3c": "Départ à 10 h",
+   "f3d": "Ménage, draps et linge : 440 €",
+   "f4Titre": "L’annonce",
+   "f4Texte": "Une annonce détaillée sur lesmaisonsdesophy.com et sur plusieurs sites de location entre particuliers.",
+   "f5Titre": "Les documents",
+   "f5Texte": "Tout ce qui s’échange avec les locataires est prêt.",
+   "f5a": "Projet de contrat",
+   "f5b": "État des lieux",
+   "f5c": "Modèles de réponses",
+   "f6Titre": "Le planning",
+   "f6Texte": "Un planning de location pour la période que le propriétaire choisit, selon ses demandes.",
+   "f6Exemple": "Exemple de planning",
+   "inv1": "Salon avec cheminée",
+   "inv2": "4 chambres doubles",
+   "inv3": "2 lits superposés",
+   "inv4": "3 salles de bains",
+   "inv5": "Piscine chauffée 12 × 4 m",
+   "inv6": "Lit bébé, chaise haute",
+   "fin": "Six étapes, et la maison est prête à recevoir.",
+   "finAction": "Confier ma maison à Sophy",
+   "finLien": "Voir la conciergerie",
+   "annonceAlt": "Terrasse en teck et piscine de la Villa U Dolce",
+   "f6Semaine1": "1re semaine",
+   "f6Semaine2": "2e semaine",
+   "f6Samedi": "Samedi : départ et arrivée"
+  },
+  "sophy": {
+   "surtitre": "Qui est Sophy",
+   "titre": "Les maisons de sa famille, puis celles des autres",
+   "texte": "Sophy Pomeranc a commencé par louer les propriétés de sa famille. Des amis et des proches lui ont ensuite confié leurs résidences secondaires. Depuis Genève, elle accompagne aujourd’hui des propriétaires dans toute l’Europe, et parfois au-delà.",
+   "chiffre": "Plus de 30 ans",
+   "chiffreDetail": "spécialiste de Val d’Isère",
+   "citation": "Mon service est un gage de qualité, de sécurité, de tranquillité et de confiance.",
+   "lien": "Rencontrer Sophy",
+   "carteTitre": "Depuis Genève",
+   "geneve": "Genève",
+   "valdisere": "Val d’Isère",
+   "provence": "Provence et Côte d’Azur",
+   "corse": "Corse",
+   "basque": "Pays basque",
+   "maroc": "Marrakech"
+  },
+  "arrivee": {
+   "titre": "Ce qui vous attend en arrivant",
+   "texte": "D’une maison à l’autre, les conditions changent un peu. Ce qui ne change pas : la maison est prête quand vous arrivez.",
+   "a1": "Les lits sont faits",
+   "a1d": "dans toutes les maisons, à votre arrivée",
+   "a2": "Arrivée de 16 h à 20 h",
+   "a2d": "départ à 10 h, selon les maisons",
+   "a3": "Draps et linge",
+   "a3d": "dans le forfait de départ, de 90 € à 440 € selon la maison",
+   "a4": "Sur demande",
+   "a4d": "bois, courses, ménage, selon la maison",
+   "horloge": "Arrivée entre 16 h et 20 h",
+   "lingeAlt": "Pile de draps et de serviettes blancs pliés, nouée d’un ruban de lin"
+  },
+  "temoins": {
+   "titre": "Ils font confiance aux Maisons de Sophy",
+   "note": "En quelques mots, les témoignages publiés sur le site actuel."
+  },
+  "appel": {
+   "titre": "Une maison à louer, ou la vôtre à confier ?",
+   "texte": "Une question, des dates, une maison à confier : écrivez à Sophy.",
+   "action": "Trouver ma maison",
+   "action2": "Confier ma maison"
+  }
+ },
+ "temoignages": {
+  "michel": "Sophy gère la location de son chalet depuis plus de trois ans : la commercialisation, la logistique, l’organisation, et des conseils pour le mettre en valeur. Il est serein toute l’année.",
+  "michelQui": "Michel, propriétaire d’un chalet",
+  "damien": "Des vacances réservées pour la Villa Cliffbird à Marseille : une belle découverte, un séjour efficace et professionnel. Ils la recommandent sans hésiter.",
+  "damienQui": "Damien et Adeline, locataires",
+  "alexandra": "De merveilleuses vacances au bord de la mer, grâce à la sélection des maisons de Sophy.",
+  "alexandraQui": "Alexandra, locataire",
+  "laura": "Pour la location de sa propriété au bord de la mer, Sophy s’est occupée de la communication, du planning, du suivi des locataires et des démarches.",
+  "lauraQui": "Laura, propriétaire",
+  "catherine": "Sophy gère depuis plus de deux ans la location de son chalet à Val d’Isère. Elle lui fait entièrement confiance, pour son sérieux et son professionnalisme.",
+  "catherineQui": "Catherine, propriétaire à Val d’Isère",
+  "hugo": "Trois ou quatre ans de collaboration, réussie chaque année grâce à son professionnalisme et à sa réactivité. Il la recommande.",
+  "hugoQui": "Hugo, propriétaire",
+  "florence": "Sophy les a accompagnés du début à la fin pour louer leur villa au sortir de sa rénovation, jusqu’à un équipement harmonieux. Ils recommandent vivement ses services.",
+  "florenceQui": "Florence et Pierre-Olivier, propriétaires"
+ },
+ "introuvable": {
+  "titre": "Cette porte ne mène nulle part",
+  "texte": "La page que vous cherchez n’existe pas ou plus. Les maisons, elles, sont toujours là.",
+  "retour": "Voir les maisons",
+  "accueil": "Revenir à l’accueil",
+  "alt": "Une clé en laiton seule sur un velours bordeaux"
+ },
+ "maisons": {
+  "ouv": {
+   "surtitre": "Mer, montagne, ailleurs",
+   "titre": "maisons",
+   "texte": "Des appartements, des chalets et des villas, du studio de 26 m² au mas de 620 m². Chaque fiche dit tout : la capacité, les équipements, les conditions et le prix.",
+   "action": "Voir les maisons",
+   "info": "À la nuit ou à la semaine, selon la maison"
+  },
+  "dest": {
+   "mer": "À la mer",
+   "montagne": "À la montagne",
+   "ailleurs": "Ailleurs"
+  },
+  "filtres": {
+   "titre": "Filtrer les maisons",
+   "destination": "Destination",
+   "toutes": "Toutes",
+   "personnes": "Personnes",
+   "tous": "Toutes",
+   "piscine": "Piscine",
+   "cheminee": "Cheminée",
+   "maisons": "maisons",
+   "maison": "maison",
+   "vide": "Aucune maison ne correspond à tous ces critères.",
+   "effacer": "Tout effacer"
+  },
+  "fiches": "Les fiches des maisons",
+  "precedente": "Maison précédente",
+  "suivante": "Maison suivante",
+  "photoDe": "{nom}, photo {n}",
+  "onyTrouve": "Ce qu’on y trouve",
+  "conditions": "Conditions",
+  "demander": "Demander mes dates",
+  "question": {
+   "titre": "Une question sur une maison ?",
+   "texte": "Les disponibilités, un séjour plus court, une maison pour un groupe : écrivez à Sophy.",
+   "action": "Écrire à Sophy"
+  },
+  "court": {
+   "mer": "Mer",
+   "montagne": "Montagne",
+   "ailleurs": "Ailleurs"
+  }
+ },
+ "conciergerie": {
+  "ouv": {
+   "surtitre": "Pour les propriétaires",
+   "titre": "Confiez-moi vos clés",
+   "texte": "Vous avez une résidence secondaire et vous voulez la louer sans y passer vos week-ends ? Sophy prépare la maison, la met en ligne, organise l’accueil et tient le planning.",
+   "action": "Parler de ma maison",
+   "info": "Dans toute l’Europe, et parfois au-delà",
+   "alt": "Trousseau de clés en laiton posé sur du linge blanc plié"
+  },
+  "etapes": {
+   "titre": "Six étapes, avant la première location",
+   "texte": "L’assistance de Sophy, un gage de qualité, de sérénité et de confiance."
+  },
+  "e1Titre": "La visite",
+  "e1Texte": "Sophy visite votre résidence pour recueillir tout ce qu’il faut à un dossier complet.",
+  "e1Alt": "Carnet ouvert avec un croquis de plan au crayon et un mètre ruban",
+  "e2Titre": "Le descriptif et les photos",
+  "e2Texte": "Un descriptif personnalisé avec photos, l’inventaire, et la préparation d’un état des lieux type.",
+  "e2Alt": "Chambre claire, plaid sur le lit, La Garonne",
+  "e3Titre": "La personne qui accueille",
+  "e3Texte": "Un entretien sur place avec la personne chargée d’accueillir les locataires, pour la former à la procédure, au ménage et au suivi.",
+  "e3Alt": "Lit fait, serviettes pliées sur le couvre-lit rouge",
+  "e4Titre": "La visibilité",
+  "e4Texte": "Votre maison sur lesmaisonsdesophy.com et sur plusieurs sites de location entre particuliers, avec une annonce détaillée.",
+  "e4Alt": "Piscine et terrasse en teck de la Villa U Dolce",
+  "e5Titre": "Les documents",
+  "e5Texte": "Sophy gère les documents échangés avec les locataires : projet de contrat, état des lieux, modèles de réponses aux demandes.",
+  "e6Titre": "Le planning",
+  "e6Texte": "Un planning de location pour la période que vous choisissez, selon vos demandes.",
+  "europe": {
+   "titre": "Dans toute l’Europe, et parfois au-delà",
+   "texte": "Sophy gère aujourd’hui des maisons à la mer, à la montagne et ailleurs, depuis Genève.",
+   "plus": "et votre maison ?"
+  },
+  "proprios": {
+   "titre": "Ce qu’en disent les propriétaires"
+  },
+  "fin": {
+   "titre": "Parlez-moi de votre maison",
+   "texte": "Où elle est, comment elle est, quand vous aimeriez la louer : quelques lignes suffisent pour commencer.",
+   "action": "Écrire à Sophy"
+  }
+ },
+ "sophy": {
+  "ouv": {
+   "surtitre": "La personne derrière les maisons",
+   "titre": "Sophy Pomeranc",
+   "texte": "Elle a commencé par louer les maisons de sa famille. Aujourd’hui, des propriétaires de toute l’Europe lui confient les leurs.",
+   "info": "Depuis Genève · spécialiste de Val d’Isère depuis plus de 30 ans"
+  },
+  "temps": {
+   "titre": "Trois temps",
+   "t1": "Les maisons de sa famille",
+   "t1Texte": "Sophy commence par la location saisonnière des propriétés privées de sa famille.",
+   "t2": "Celles de ses proches",
+   "t2Texte": "Des amis et des proches lui demandent ensuite de les aider à gérer leurs résidences secondaires.",
+   "t3": "Dans toute l’Europe",
+   "t3Texte": "Elle accompagne aujourd’hui des propriétaires dans toute l’Europe pour la mise en location de leurs biens."
+  },
+  "val": {
+   "ans": "ans et plus à Val d’Isère",
+   "titre": "Val d’Isère, d’abord",
+   "texte": "Neuf adresses au cœur du village ou à quelques minutes des pistes, du studio de 26 m² aux 110 m² des Glaciers. Sophy connaît chacune de ces maisons, et la station autour.",
+   "lien": "Voir les maisons de Val d’Isère",
+   "alt": "Le village de Val d’Isère en été, vu des Hauts de Val"
+  },
+  "cherche": {
+   "titre": "Ce qu’elle cherche dans une maison",
+   "texte": "Les maisons de Sophy sont choisies pour trois choses, souvent avec une vue sur la montagne ou sur la mer.",
+   "cachet": "Le cachet",
+   "cachetTexte": "Du bois, de la pierre, une cheminée, une maison qui a une histoire.",
+   "cachetAlt": "Salon avec cheminée et fauteuils rouges, Le Centre du Village",
+   "confort": "Le confort",
+   "confortTexte": "Des maisons bien équipées, et les lits faits à l’arrivée.",
+   "confortAlt": "Salon et cheminée de la Villa U Dolce",
+   "emplacement": "L’emplacement",
+   "emplacementTexte": "Au pied des pistes, en pleine nature, au cœur d’un village.",
+   "emplacementAlt": "Val d’Isère sous la neige depuis le balcon de La Résidence de l’Isère"
+  },
+  "fin": {
+   "titre": "Une maison à louer, ou la vôtre à confier ?",
+   "action": "Lui écrire"
+  }
+ },
+ "contact": {
+  "ouv": {
+   "surtitre": "Contact",
+   "titre": "Écrivez à Sophy",
+   "texte": "Une maison à louer, des dates à demander, ou votre résidence à confier : une adresse, et c’est Sophy qui lit.",
+   "action": "Remplir le formulaire",
+   "alt": "Terrasse sous la treille, Villa Le Mazet"
+  },
+  "cachet": {
+   "haut": "Les Maisons",
+   "ville": "Genève",
+   "bas": "de Sophy"
+  },
+  "form": {
+   "titre": "Votre message",
+   "texte": "Choisissez votre demande : les champs s’adaptent.",
+   "r1": "Pour louer",
+   "r1d": "la maison, vos dates et le nombre de personnes",
+   "r2": "Pour confier votre maison",
+   "r2d": "où elle est, son type, et ce que vous souhaitez",
+   "voie": "Votre demande",
+   "location": "Je cherche une maison",
+   "proprietaire": "Je confie ma maison",
+   "prenom": "Prénom",
+   "nom": "Nom",
+   "email": "E-mail",
+   "tel": "Téléphone (facultatif)",
+   "maison": "La maison",
+   "maisonAucune": "Je ne sais pas encore",
+   "arrivee": "Arrivée",
+   "depart": "Départ",
+   "personnes": "Personnes",
+   "lieu": "Où est votre maison ?",
+   "type": "Type de bien",
+   "appartement": "Appartement",
+   "chalet": "Chalet",
+   "villa": "Villa",
+   "message": "Message",
+   "lettre": "Je m’abonne à la lettre d’information",
+   "donnees": "Vos données servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.",
+   "envoyer": "Envoyer"
+  },
+  "reseaux": {
+   "titre": "Les maisons de Sophy sont aussi sur Instagram et Facebook."
+  }
+ }
+}

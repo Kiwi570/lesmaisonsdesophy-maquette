@@ -1,0 +1,375 @@
+{
+ "commun": {
+  "navigation": "Main navigation",
+  "menu": "Menu",
+  "fermer": "Close",
+  "langueAutre": "Version française",
+  "actionEntete": "Find my house",
+  "ecrire": "Write to Sophy",
+  "ecrireCourt": "Write",
+  "sommaire": "Contents",
+  "retourHaut": "Back to top",
+  "maquette": "Mock-up: forms and requests are simulated, nothing is sent.",
+  "mentions": "Legal notice · Privacy policy: to be completed",
+  "evitement": "Skip to content",
+  "mentionIa": "Generated illustration",
+  "pause": "Pause",
+  "lecture": "Play",
+  "introLigne": "Beautiful, rare, exclusive",
+  "piedAccroche": "Holiday rentals and second-home concierge services, by the sea, in the mountains and elsewhere.",
+  "depuisGeneve": "From Geneva, across Europe",
+  "nuit": "a night",
+  "semaine": "a week",
+  "des": "from"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Les Maisons de Sophy: holiday rentals and concierge",
+   "description": "Seventeen apartments, chalets and villas chosen by Sophy, from Val d’Isère to Porto-Vecchio, and a concierge service for second-home owners.",
+   "nav": "Home",
+   "partageAlt": "Les Maisons de Sophy, the pool of Villa Le Mazet",
+   "accroche": "Beautiful, rare, exclusive"
+  },
+  "maisons": {
+   "titre": "The houses: 17 rentals by the sea, in the mountains and elsewhere",
+   "description": "The seventeen houses of Les Maisons de Sophy: capacity, bedrooms, amenities, conditions and prices, by the sea, in Val d’Isère, in Marrakech and in Provence.",
+   "nav": "The houses",
+   "partageAlt": "Sophy’s seventeen houses",
+   "accroche": "17 houses"
+  },
+  "conciergerie": {
+   "titre": "Concierge: entrust your second home to Sophy",
+   "description": "Visit, description and photos, inventory, guest welcome, listings, contracts and schedule: what Sophy does to let your house.",
+   "nav": "Concierge",
+   "partageAlt": "The concierge service of Les Maisons de Sophy",
+   "accroche": "Leave me your keys"
+  },
+  "sophy": {
+   "titre": "Sophy Pomeranc: the person behind the houses",
+   "description": "From letting her family’s houses to a concierge service across Europe: the story of Sophy Pomeranc, a Val d’Isère specialist for more than 30 years.",
+   "nav": "Sophy",
+   "partageAlt": "Portrait of Sophy Pomeranc",
+   "accroche": "Sophy Pomeranc"
+  },
+  "contact": {
+   "titre": "Contact: write to Sophy",
+   "description": "A house to rent, or yours to entrust: write to Sophy.",
+   "nav": "Contact",
+   "partageAlt": "Write to Sophy",
+   "accroche": "Write to Sophy"
+  },
+  "404": {
+   "titre": "Page not found: Les Maisons de Sophy",
+   "description": "This page does not exist any more.",
+   "nav": "Page not found",
+   "partageAlt": "Page not found",
+   "accroche": "Page not found"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "surtitre": "Holiday rentals and concierge",
+   "titre": "Beautiful, rare, exclusive",
+   "texte": "Seventeen houses chosen by Sophy, from Val d’Isère to Porto-Vecchio. And for owners, a concierge service that takes care of everything.",
+   "action": "Find my house",
+   "action2": "Entrust mine",
+   "info": "17 houses, by the sea, in the mountains, elsewhere",
+   "legende": "Villa Le Mazet, Six-Fours-les-Plages"
+  },
+  "maisons": {
+   "titre": "Sea, mountain, elsewhere",
+   "texte": "Apartments, chalets and villas chosen for their character, comfort and location: at the foot of the slopes, in the middle of nature, in the heart of a village.",
+   "lien": "See the 17 houses",
+   "mer": "By the sea",
+   "merDetail": "6 houses, from Biarritz to Porto-Vecchio",
+   "merPrix": "from €350 a night",
+   "montagne": "In the mountains",
+   "montagneDetail": "9 addresses in Val d’Isère",
+   "montagnePrix": "from €100 a night",
+   "ailleurs": "Elsewhere",
+   "ailleursDetail": "Marrakech and Saint-Rémy-de-Provence",
+   "ailleursPrix": "from €460 a night"
+  },
+  "moment": {
+   "titre": "Behind the listing",
+   "intro": "A listing is a photo and a price. Scroll down: here is everything Sophy does before the first rental.",
+   "etape": "step",
+   "sur": "of",
+   "annonceNom": "Villa U Dolce",
+   "annonceLieu": "Porto-Vecchio, South Corsica",
+   "annonceChiffres": "200 m² · 8 guests · 4 bedrooms · heated pool",
+   "annoncePrix": "from €3,300 a week",
+   "annonceSite": "lesmaisonsdesophy.com",
+   "f1Titre": "The visit",
+   "f1Texte": "Sophy visits the house and notes everything needed for a complete file.",
+   "f2Titre": "Description and photos",
+   "f2Texte": "A description written for the house, its photos, its inventory and a standard check-in report.",
+   "f3Titre": "The person who welcomes",
+   "f3Texte": "Sophy meets the person in charge of welcoming guests on site and trains them: procedure, cleaning, guest follow-up.",
+   "f3a": "Arrival from 4 pm",
+   "f3b": "Beds made on arrival",
+   "f3c": "Departure at 10 am",
+   "f3d": "Cleaning, sheets and linen: €440",
+   "f4Titre": "The listing",
+   "f4Texte": "A detailed listing on lesmaisonsdesophy.com and on several holiday-rental websites.",
+   "f5Titre": "The documents",
+   "f5Texte": "Everything exchanged with guests is ready.",
+   "f5a": "Draft contract",
+   "f5b": "Check-in report",
+   "f5c": "Reply templates",
+   "f6Titre": "The schedule",
+   "f6Texte": "A rental schedule for the period the owner chooses, as they wish.",
+   "f6Exemple": "Sample schedule",
+   "inv1": "Living room with fireplace",
+   "inv2": "4 double bedrooms",
+   "inv3": "2 bunk beds",
+   "inv4": "3 bathrooms",
+   "inv5": "Heated pool 12 × 4 m",
+   "inv6": "Cot, high chair",
+   "fin": "Six steps, and the house is ready to welcome guests.",
+   "finAction": "Entrust my house to Sophy",
+   "finLien": "See the concierge service",
+   "annonceAlt": "Teak terrace and pool at Villa U Dolce",
+   "f6Semaine1": "Week 1",
+   "f6Semaine2": "Week 2",
+   "f6Samedi": "Saturday: check-out and check-in"
+  },
+  "sophy": {
+   "surtitre": "Who is Sophy",
+   "titre": "Her family’s houses first, then other people’s",
+   "texte": "Sophy Pomeranc started by letting her family’s properties. Friends and relatives then entrusted her with their second homes. From Geneva, she now works with owners across Europe, and sometimes beyond.",
+   "chiffre": "Over 30 years",
+   "chiffreDetail": "as a Val d’Isère specialist",
+   "citation": "My service is a guarantee of quality, security, peace of mind and trust.",
+   "lien": "Meet Sophy",
+   "carteTitre": "From Geneva",
+   "geneve": "Geneva",
+   "valdisere": "Val d’Isère",
+   "provence": "Provence and the Riviera",
+   "corse": "Corsica",
+   "basque": "Basque Country",
+   "maroc": "Marrakech"
+  },
+  "arrivee": {
+   "titre": "What awaits you when you arrive",
+   "texte": "Conditions vary a little from one house to the next. What doesn’t change: the house is ready when you arrive.",
+   "a1": "The beds are made",
+   "a1d": "in every house, on your arrival",
+   "a2": "Arrival 4 pm to 8 pm",
+   "a2d": "departure at 10 am, depending on the house",
+   "a3": "Sheets and linen",
+   "a3d": "in the departure package, €90 to €440 depending on the house",
+   "a4": "On request",
+   "a4d": "firewood, groceries, cleaning, depending on the house",
+   "horloge": "Arrival between 4 pm and 8 pm",
+   "lingeAlt": "A stack of folded white sheets and towels tied with a linen ribbon"
+  },
+  "temoins": {
+   "titre": "They trust Les Maisons de Sophy",
+   "note": "In a few words, the testimonials published on the current website."
+  },
+  "appel": {
+   "titre": "A house to rent, or yours to entrust?",
+   "texte": "A question, some dates, a house to entrust: write to Sophy.",
+   "action": "Find my house",
+   "action2": "Entrust my house"
+  }
+ },
+ "temoignages": {
+  "michel": "Sophy has managed the rental of his chalet for more than three years: marketing, logistics, organisation, and advice to show it at its best. He is at ease all year round.",
+  "michelQui": "Michel, chalet owner",
+  "damien": "A holiday booked at Villa Cliffbird in Marseille: a lovely discovery, an efficient and professional stay. They recommend it without hesitation.",
+  "damienQui": "Damien and Adeline, guests",
+  "alexandra": "A wonderful holiday by the sea, thanks to the selection of Sophy’s houses.",
+  "alexandraQui": "Alexandra, guest",
+  "laura": "For the rental of her seaside property, Sophy took care of communication, scheduling, guest follow-up and paperwork.",
+  "lauraQui": "Laura, owner",
+  "catherine": "Sophy has managed the rental of her chalet in Val d’Isère for over two years. She trusts her completely, for her seriousness and professionalism.",
+  "catherineQui": "Catherine, owner in Val d’Isère",
+  "hugo": "Three or four years of working together, a success every year thanks to her professionalism and responsiveness. He recommends her.",
+  "hugoQui": "Hugo, owner",
+  "florence": "Sophy guided them from start to finish in letting their villa as its renovation ended, down to harmonious furnishings. They highly recommend her services.",
+  "florenceQui": "Florence and Pierre-Olivier, owners"
+ },
+ "introuvable": {
+  "titre": "This door leads nowhere",
+  "texte": "The page you are looking for does not exist any more. The houses are still here.",
+  "retour": "See the houses",
+  "accueil": "Back to home",
+  "alt": "A single brass key on burgundy velvet"
+ },
+ "maisons": {
+  "ouv": {
+   "surtitre": "Sea, mountain, elsewhere",
+   "titre": "houses",
+   "texte": "Apartments, chalets and villas, from a 26 m² studio to a 620 m² mas. Each page says it all: capacity, amenities, conditions and price.",
+   "action": "See the houses",
+   "info": "By the night or by the week, depending on the house"
+  },
+  "dest": {
+   "mer": "By the sea",
+   "montagne": "In the mountains",
+   "ailleurs": "Elsewhere"
+  },
+  "filtres": {
+   "titre": "Filter the houses",
+   "destination": "Destination",
+   "toutes": "All",
+   "personnes": "Guests",
+   "tous": "Any",
+   "piscine": "Pool",
+   "cheminee": "Fireplace",
+   "maisons": "houses",
+   "maison": "house",
+   "vide": "No house matches all these criteria.",
+   "effacer": "Clear all"
+  },
+  "fiches": "House details",
+  "precedente": "Previous house",
+  "suivante": "Next house",
+  "photoDe": "{nom}, photo {n}",
+  "onyTrouve": "What you’ll find",
+  "conditions": "Conditions",
+  "demander": "Ask for my dates",
+  "question": {
+   "titre": "A question about a house?",
+   "texte": "Availability, a shorter stay, a house for a group: write to Sophy.",
+   "action": "Write to Sophy"
+  },
+  "court": {
+   "mer": "Sea",
+   "montagne": "Mountains",
+   "ailleurs": "Elsewhere"
+  }
+ },
+ "conciergerie": {
+  "ouv": {
+   "surtitre": "For owners",
+   "titre": "Leave me your keys",
+   "texte": "You have a second home and want to let it without spending your weekends on it? Sophy prepares the house, puts it online, organises the welcome and keeps the schedule.",
+   "action": "Talk about my house",
+   "info": "Across Europe, and sometimes beyond",
+   "alt": "Brass keys resting on folded white linen"
+  },
+  "etapes": {
+   "titre": "Six steps, before the first rental",
+   "texte": "Sophy’s assistance, a guarantee of quality, peace of mind and trust."
+  },
+  "e1Titre": "The visit",
+  "e1Texte": "Sophy visits your home to gather everything needed for a complete file.",
+  "e1Alt": "Open notebook with a pencil floor sketch and a tape measure",
+  "e2Titre": "Description and photos",
+  "e2Texte": "A tailored description with photos, the inventory, and a standard check-in report.",
+  "e2Alt": "Light bedroom with a throw on the bed, La Garonne",
+  "e3Titre": "The person who welcomes",
+  "e3Texte": "An on-site meeting with the person who welcomes guests, to train them in the procedure, cleaning and follow-up.",
+  "e3Alt": "Made bed, folded towels on the red bedspread",
+  "e4Titre": "Visibility",
+  "e4Texte": "Your house on lesmaisonsdesophy.com and on several holiday-rental websites, with a detailed listing.",
+  "e4Alt": "Pool and teak terrace at Villa U Dolce",
+  "e5Titre": "The documents",
+  "e5Texte": "Sophy handles the documents exchanged with guests: draft contract, check-in report, reply templates.",
+  "e6Titre": "The schedule",
+  "e6Texte": "A rental schedule for the period you choose, as you wish.",
+  "europe": {
+   "titre": "Across Europe, and sometimes beyond",
+   "texte": "Sophy now manages houses by the sea, in the mountains and elsewhere, from Geneva.",
+   "plus": "and your house?"
+  },
+  "proprios": {
+   "titre": "What owners say"
+  },
+  "fin": {
+   "titre": "Tell me about your house",
+   "texte": "Where it is, what it is like, when you would like to let it: a few lines are enough to start.",
+   "action": "Write to Sophy"
+  }
+ },
+ "sophy": {
+  "ouv": {
+   "surtitre": "The person behind the houses",
+   "titre": "Sophy Pomeranc",
+   "texte": "She started by letting her family’s houses. Today, owners from across Europe entrust her with theirs.",
+   "info": "From Geneva · a Val d’Isère specialist for over 30 years"
+  },
+  "temps": {
+   "titre": "Three chapters",
+   "t1": "Her family’s houses",
+   "t1Texte": "Sophy starts with holiday rentals of her family’s private properties.",
+   "t2": "Her friends’ houses",
+   "t2Texte": "Friends and relatives then ask her to help manage their second homes.",
+   "t3": "Across Europe",
+   "t3Texte": "She now works with owners across Europe to let their properties."
+  },
+  "val": {
+   "ans": "years and more in Val d’Isère",
+   "titre": "Val d’Isère first",
+   "texte": "Nine addresses in the heart of the village or a few minutes from the slopes, from a 26 m² studio to the 110 m² of Les Glaciers. Sophy knows each of these houses, and the resort around them.",
+   "lien": "See the Val d’Isère houses",
+   "alt": "The village of Val d’Isère in summer, seen from Les Hauts de Val"
+  },
+  "cherche": {
+   "titre": "What she looks for in a house",
+   "texte": "Sophy’s houses are chosen for three things, often with a view of the mountains or the sea.",
+   "cachet": "Character",
+   "cachetTexte": "Wood, stone, a fireplace, a house with a story.",
+   "cachetAlt": "Living room with fireplace and red armchairs, Le Centre du Village",
+   "confort": "Comfort",
+   "confortTexte": "Well-equipped houses, and beds made on arrival.",
+   "confortAlt": "Living room and fireplace at Villa U Dolce",
+   "emplacement": "Location",
+   "emplacementTexte": "At the foot of the slopes, in the middle of nature, in the heart of a village.",
+   "emplacementAlt": "Val d’Isère under snow from the balcony of La Résidence de l’Isère"
+  },
+  "fin": {
+   "titre": "A house to rent, or yours to entrust?",
+   "action": "Write to her"
+  }
+ },
+ "contact": {
+  "ouv": {
+   "surtitre": "Contact",
+   "titre": "Write to Sophy",
+   "texte": "A house to rent, dates to ask for, or your home to entrust: one address, and Sophy reads it.",
+   "action": "Fill in the form",
+   "alt": "Terrace under the vine, Villa Le Mazet"
+  },
+  "cachet": {
+   "haut": "Les Maisons",
+   "ville": "Geneva",
+   "bas": "de Sophy"
+  },
+  "form": {
+   "titre": "Your message",
+   "texte": "Choose your request: the fields adapt.",
+   "r1": "To rent",
+   "r1d": "the house, your dates and the number of guests",
+   "r2": "To entrust your house",
+   "r2d": "where it is, its type, and what you would like",
+   "voie": "Your request",
+   "location": "I’m looking for a house",
+   "proprietaire": "I’d like to entrust my house",
+   "prenom": "First name",
+   "nom": "Last name",
+   "email": "Email",
+   "tel": "Phone (optional)",
+   "maison": "The house",
+   "maisonAucune": "I don’t know yet",
+   "arrivee": "Arrival",
+   "depart": "Departure",
+   "personnes": "Guests",
+   "lieu": "Where is your house?",
+   "type": "Type of property",
+   "appartement": "Apartment",
+   "chalet": "Chalet",
+   "villa": "Villa",
+   "message": "Message",
+   "lettre": "Subscribe to the newsletter",
+   "donnees": "Your data is only used to answer your request. Privacy policy: to be completed.",
+   "envoyer": "Send"
+  },
+  "reseaux": {
+   "titre": "Les Maisons de Sophy are also on Instagram and Facebook."
+  }
+ }
+}

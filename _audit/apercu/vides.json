@@ -1,0 +1,19 @@
+[
+ {
+  "nom": "ordinateur",
+  "ecrans": 11.5,
+  "echantillons": 21,
+  "vides": []
+ },
+ {
+  "nom": "telephone",
+  "ecrans": 15,
+  "echantillons": 27,
+  "vides": [
+   {
+    "position": 50,
+    "part": 72
+   }
+  ]
+ }
+]

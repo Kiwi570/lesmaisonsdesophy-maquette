@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="fr" data-v="1" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les maisons : 17 locations à la mer, à la montagne et ailleurs</title>
+<meta name="description" content="Les dix-sept maisons des Maisons de Sophy : capacité, chambres, équipements, conditions et prix, à la mer, à Val d’Isère, à Marrakech et en Provence.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://lesmaisonsdesophy-maquette.vercel.app/maisons">
+<link rel="alternate" hreflang="fr" href="https://lesmaisonsdesophy-maquette.vercel.app/maisons">
+<link rel="alternate" hreflang="en" href="https://lesmaisonsdesophy-maquette.vercel.app/en/maisons">
+<link rel="alternate" hreflang="x-default" href="https://lesmaisonsdesophy-maquette.vercel.app/maisons">
+<style>:root{--fond:#4A0F1A;--texte:#F3ECE2;--voile-fond:#3B0B15;--ouverture-fond:#3B0B15;--menu-fond:#3B0B15}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/mulish-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Marcellus';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Marcellus repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Mulish repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#4A0F1A">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Les Maisons de Sophy">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Les maisons : 17 locations à la mer, à la montagne et ailleurs">
+<meta property="og:description" content="Les dix-sept maisons des Maisons de Sophy : capacité, chambres, équipements, conditions et prix, à la mer, à Val d’Isère, à Marrakech et en Provence.">
+<meta property="og:url" content="https://lesmaisonsdesophy-maquette.vercel.app/maisons">
+<meta property="og:image" content="https://lesmaisonsdesophy-maquette.vercel.app/assets/partage/maisons-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les dix-sept maisons de Sophy">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Les Maisons de Sophy","url":"https://lesmaisonsdesophy-maquette.vercel.app/","email":"sophy@lesmaisonsdesophy.com","founder":{"@type":"Person","name":"Sophy Pomeranc"},"sameAs":["https://www.facebook.com/lesmaisonsdesophy/","https://www.instagram.com/lesmaisonsdesophy/"],"description":"Location saisonnière d’appartements, chalets et villas à la mer, à la montagne et ailleurs, et conciergerie pour les propriétaires de résidences secondaires."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70"><span data-voile-libelle>Les maisons</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="34" height="120" data-ouverture-objet>
+  <p class="ouverture-nom">Les Maisons de Sophy</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Belles, rares, exclusives</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Les Maisons de Sophy" data-libelle="Accueil">
+      <img src="/assets/images/logo-clair.svg" alt="" width="13" height="44"><span>Les Maisons de Sophy</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/maisons" data-libelle="Les maisons" aria-current="page">Les maisons</a></li><li><a href="/conciergerie" data-libelle="La conciergerie">La conciergerie</a></li><li><a href="/sophy" data-libelle="Sophy">Sophy</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en/maisons" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/maisons" data-libelle="Les maisons" aria-current="page">Trouver ma maison</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/maisons" class="menu-lien" data-libelle="Les maisons" aria-current="page">Les maisons</a></li><li style="--i:2"><a href="/conciergerie" class="menu-lien" data-libelle="La conciergerie">La conciergerie</a></li><li style="--i:3"><a href="/sophy" class="menu-lien" data-libelle="Sophy">Sophy</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-email"><a class="bouton" href="mailto:sophy@lesmaisonsdesophy.com">Écrire à Sophy</a><span>sophy@lesmaisonsdesophy.com</span></p>
+  <p><a class="entete-langue" href="/en/maisons" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="m-ouv" id="debut">
+  <div class="conteneur m-ouv-grille">
+    <div class="m-ouv-texte">
+      <p class="surtitre" data-anime>Mer, montagne, ailleurs</p>
+      <h1 class="m-ouv-titre" data-anime="lignes"><span>17</span> maisons</h1>
+      <p data-anime class="masque-ecran-bas">Des appartements, des chalets et des villas, du studio de 26 m² au mas de 620 m². Chaque fiche dit tout : la capacité, les équipements, les conditions et le prix.</p>
+      <p class="m-ouv-actions" data-anime><a class="bouton" href="#liste" data-action-principale data-sans-transition>Voir les maisons</a></p>
+      <p class="m-ouv-info" data-info-cle data-anime>À la nuit ou à la semaine, selon la maison</p>
+    </div>
+    <div class="m-eventail" data-iris-centre data-effet="cartes-distribuees" aria-hidden="true">
+      <div class="m-carte" style="--i:0"><figure class="media m-carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cat-mer-800.webp" srcset="/assets/images/cat-mer-480.webp 480w, /assets/images/cat-mer-640.webp 640w, /assets/images/cat-mer-800.webp 800w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="800" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure><span>Mer</span></div><div class="m-carte" style="--i:1"><figure class="media m-carte-media" data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cat-montagne-640.webp" srcset="/assets/images/cat-montagne-480.webp 480w, /assets/images/cat-montagne-640.webp 640w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="640" height="800" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure><span>Montagne</span></div><div class="m-carte" style="--i:2"><figure class="media m-carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-dar-saada-1-960.webp" srcset="/assets/images/maisons/villa-dar-saada-1-480.webp 480w, /assets/images/maisons/villa-dar-saada-1-640.webp 640w, /assets/images/maisons/villa-dar-saada-1-960.webp 960w" sizes="(max-width: 760px) 40vw, 18vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><span>Ailleurs</span></div>
+    </div>
+  </div>
+</section>
+<section class="m-liste fond-ivoire" id="liste">
+  <form class="filtres conteneur" data-filtres aria-label="Filtrer les maisons" action="#liste">
+    <div class="filtres-groupe" role="group" aria-label="Destination">
+      <button type="button" class="filtre" data-destination="tout" aria-pressed="true">Toutes</button><button type="button" class="filtre" data-destination="mer" aria-pressed="false">À la mer</button><button type="button" class="filtre" data-destination="montagne" aria-pressed="false">À la montagne</button><button type="button" class="filtre" data-destination="ailleurs" aria-pressed="false">Ailleurs</button>
+    </div>
+    <div class="filtres-groupe">
+      <label class="filtre-select"><span>Personnes</span>
+        <select name="personnes" data-personnes>
+          <option value="0">Toutes</option>
+          <option value="2">2+</option><option value="4">4+</option><option value="6">6+</option><option value="8">8+</option><option value="12">12+</option>
+        </select></label>
+      <button type="button" class="filtre" data-option="piscine" aria-pressed="false">Piscine</button>
+      <button type="button" class="filtre" data-option="cheminee" aria-pressed="false">Cheminée</button>
+    </div>
+    <p class="filtres-compte" aria-live="polite" data-effet="compteur-maisons"><b data-compte>17</b> <span data-compte-mot>maisons</span></p>
+  </form>
+  <p class="conteneur filtres-vide" data-vide hidden>Aucune maison ne correspond à tous ces critères. <button type="button" class="lien-fleche" data-effacer>Tout effacer</button></p>
+  <ul class="conteneur cartes" data-cartes>
+    <li class="carte-maison" data-dest="mer" data-personnes="16" data-piscine="1" data-cheminee="1">
+      <a href="#villa-cliffbird" class="carte-lien" data-ouvre-fiche="villa-cliffbird" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-cliffbird-1-960.webp" srcset="/assets/images/maisons/villa-cliffbird-1-480.webp 480w, /assets/images/maisons/villa-cliffbird-1-640.webp 640w, /assets/images/maisons/villa-cliffbird-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la mer · Marseille</span>
+        <span class="carte-nom">Villa Cliffbird</span>
+        <span class="carte-chiffres">Jusqu’à 16 personnes · 8 chambres doubles</span>
+        <span class="carte-prix" data-prix>dès 700 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="mer" data-personnes="" data-piscine="1" data-cheminee="0">
+      <a href="#villa-malmousque" class="carte-lien" data-ouvre-fiche="villa-malmousque" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-malmousque-1-960.webp" srcset="/assets/images/maisons/villa-malmousque-1-480.webp 480w, /assets/images/maisons/villa-malmousque-1-640.webp 640w, /assets/images/maisons/villa-malmousque-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la mer · Marseille</span>
+        <span class="carte-nom">Villa Malmousque</span>
+        <span class="carte-chiffres">Capacité précisée sur demande · 3 chambres doubles, dont 2 avec terrasse sur la mer</span>
+        <span class="carte-prix" data-prix>dès 350 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="mer" data-personnes="14" data-piscine="1" data-cheminee="1">
+      <a href="#villa-le-mazet" class="carte-lien" data-ouvre-fiche="villa-le-mazet" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-le-mazet-1-960.webp" srcset="/assets/images/maisons/villa-le-mazet-1-480.webp 480w, /assets/images/maisons/villa-le-mazet-1-640.webp 640w, /assets/images/maisons/villa-le-mazet-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la mer · Six-Fours-les-Plages</span>
+        <span class="carte-nom">Villa Le Mazet</span>
+        <span class="carte-chiffres">8 adultes et 6 enfants, ou 10 adultes · 6 chambres, dont un dortoir d’enfants</span>
+        <span class="carte-prix" data-prix>dès 400 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="mer" data-personnes="12" data-piscine="0" data-cheminee="1">
+      <a href="#villa-bakea" class="carte-lien" data-ouvre-fiche="villa-bakea" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-bakea-1-960.webp" srcset="/assets/images/maisons/villa-bakea-1-480.webp 480w, /assets/images/maisons/villa-bakea-1-640.webp 640w, /assets/images/maisons/villa-bakea-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la mer · Biarritz</span>
+        <span class="carte-nom">Villa Bakea</span>
+        <span class="carte-chiffres">12 personnes · 6 chambres, dont une suite parentale de 70 m²</span>
+        <span class="carte-prix" data-prix>dès 450 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="mer" data-personnes="6" data-piscine="0" data-cheminee="0">
+      <a href="#la-garonne" class="carte-lien" data-ouvre-fiche="la-garonne" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-garonne-1-960.webp" srcset="/assets/images/maisons/la-garonne-1-480.webp 480w, /assets/images/maisons/la-garonne-1-640.webp 640w, /assets/images/maisons/la-garonne-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la mer · Saint-Tropez</span>
+        <span class="carte-nom">La Garonne</span>
+        <span class="carte-chiffres">4 adultes et 2 enfants · 2 chambres</span>
+        <span class="carte-prix" data-prix>dès 390 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="mer" data-personnes="8" data-piscine="1" data-cheminee="1">
+      <a href="#villa-u-dolce" class="carte-lien" data-ouvre-fiche="villa-u-dolce" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-u-dolce-1-960.webp" srcset="/assets/images/maisons/villa-u-dolce-1-480.webp 480w, /assets/images/maisons/villa-u-dolce-1-640.webp 640w, /assets/images/maisons/villa-u-dolce-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la mer · Porto-Vecchio</span>
+        <span class="carte-nom">Villa U Dolce</span>
+        <span class="carte-chiffres">8 personnes · 4 chambres doubles et 2 lits superposés</span>
+        <span class="carte-prix" data-prix>dès 3 300 € la semaine</span>
+      </a>
+    </li><li class="carte-maison" data-dest="montagne" data-personnes="" data-piscine="0" data-cheminee="1">
+      <a href="#la-grange-du-genepy" class="carte-lien" data-ouvre-fiche="la-grange-du-genepy" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-grange-du-genepy-1-960.webp" srcset="/assets/images/maisons/la-grange-du-genepy-1-480.webp 480w, /assets/images/maisons/la-grange-du-genepy-1-640.webp 640w, /assets/images/maisons/la-grange-du-genepy-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la montagne · Val d’Isère</span>
+        <span class="carte-nom">La Grange du Génépy</span>
+        <span class="carte-chiffres">Capacité précisée sur demande · 3 chambres avec vue, 3 salles de bains</span>
+        <span class="carte-prix" data-prix>dès 600 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="montagne" data-personnes="" data-piscine="0" data-cheminee="1">
+      <a href="#la-residence-de-l-isere" class="carte-lien" data-ouvre-fiche="la-residence-de-l-isere" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-residence-de-l-isere-1-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-1-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-1-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la montagne · Val d’Isère</span>
+        <span class="carte-nom">La Résidence de l’Isère</span>
+        <span class="carte-chiffres">Capacité précisée sur demande · 3 chambres sur deux étages</span>
+        <span class="carte-prix" data-prix>dès 600 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="1">
+      <a href="#le-centre-du-village" class="carte-lien" data-ouvre-fiche="le-centre-du-village" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-centre-du-village-1-960.webp" srcset="/assets/images/maisons/le-centre-du-village-1-480.webp 480w, /assets/images/maisons/le-centre-du-village-1-640.webp 640w, /assets/images/maisons/le-centre-du-village-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la montagne · Val d’Isère</span>
+        <span class="carte-nom">Le Centre du Village</span>
+        <span class="carte-chiffres">6 personnes · 3 chambres doubles avec vue</span>
+        <span class="carte-prix" data-prix>dès 350 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="1">
+      <a href="#le-vallon-de-la-face" class="carte-lien" data-ouvre-fiche="le-vallon-de-la-face" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-vallon-de-la-face-1-960.webp" srcset="/assets/images/maisons/le-vallon-de-la-face-1-480.webp 480w, /assets/images/maisons/le-vallon-de-la-face-1-640.webp 640w, /assets/images/maisons/le-vallon-de-la-face-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="641" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la montagne · Val d’Isère</span>
+        <span class="carte-nom">Le Vallon de la Face</span>
+        <span class="carte-chiffres">6 personnes · Chambre parentale avec dressing et salle de bains</span>
+        <span class="carte-prix" data-prix>dès 2 400 € la semaine</span>
+      </a>
+    </li><li class="carte-maison" data-dest="montagne" data-personnes="4" data-piscine="0" data-cheminee="0">
+      <a href="#les-hameaux-de-val" class="carte-lien" data-ouvre-fiche="les-hameaux-de-val" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hameaux-de-val-1-960.webp" srcset="/assets/images/maisons/les-hameaux-de-val-1-480.webp 480w, /assets/images/maisons/les-hameaux-de-val-1-640.webp 640w, /assets/images/maisons/les-hameaux-de-val-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la montagne · Val d’Isère</span>
+        <span class="carte-nom">Les Hameaux de Val</span>
+        <span class="carte-chiffres">4 personnes · 1 chambre et 1 cabine à lits superposés</span>
+        <span class="carte-prix" data-prix>dès 290 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="montagne" data-personnes="5" data-piscine="0" data-cheminee="0">
+      <a href="#vue-panoramique" class="carte-lien" data-ouvre-fiche="vue-panoramique" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/vue-panoramique-1-960.webp" srcset="/assets/images/maisons/vue-panoramique-1-480.webp 480w, /assets/images/maisons/vue-panoramique-1-640.webp 640w, /assets/images/maisons/vue-panoramique-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la montagne · Val d’Isère</span>
+        <span class="carte-nom">Vue Panoramique</span>
+        <span class="carte-chiffres">Jusqu’à 5 personnes · 1 cabine parentale et 1 chambre à 3 lits superposés</span>
+        <span class="carte-prix" data-prix>dès 300 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="0">
+      <a href="#les-hauts-de-val" class="carte-lien" data-ouvre-fiche="les-hauts-de-val" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hauts-de-val-1-960.webp" srcset="/assets/images/maisons/les-hauts-de-val-1-480.webp 480w, /assets/images/maisons/les-hauts-de-val-1-640.webp 640w, /assets/images/maisons/les-hauts-de-val-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la montagne · Val d’Isère</span>
+        <span class="carte-nom">Les Hauts de Val</span>
+        <span class="carte-chiffres">6 personnes · 2 chambres, vue montagne</span>
+        <span class="carte-prix" data-prix>dès 300 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="montagne" data-personnes="3" data-piscine="0" data-cheminee="0">
+      <a href="#les-jardins-de-val" class="carte-lien" data-ouvre-fiche="les-jardins-de-val" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-jardins-de-val-1-960.webp" srcset="/assets/images/maisons/les-jardins-de-val-1-480.webp 480w, /assets/images/maisons/les-jardins-de-val-1-640.webp 640w, /assets/images/maisons/les-jardins-de-val-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la montagne · Val d’Isère</span>
+        <span class="carte-nom">Les Jardins de Val</span>
+        <span class="carte-chiffres">2 personnes, ou 3 avec un enfant · 1 chambre</span>
+        <span class="carte-prix" data-prix>dès 100 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="montagne" data-personnes="6" data-piscine="0" data-cheminee="1">
+      <a href="#les-glaciers" class="carte-lien" data-ouvre-fiche="les-glaciers" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-glaciers-1-960.webp" srcset="/assets/images/maisons/les-glaciers-1-480.webp 480w, /assets/images/maisons/les-glaciers-1-640.webp 640w, /assets/images/maisons/les-glaciers-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">À la montagne · Val d’Isère</span>
+        <span class="carte-nom">Les Glaciers</span>
+        <span class="carte-chiffres">6 personnes · 3 chambres, dont une suite parentale</span>
+        <span class="carte-prix" data-prix>dès 800 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="ailleurs" data-personnes="8" data-piscine="1" data-cheminee="0">
+      <a href="#villa-dar-saada" class="carte-lien" data-ouvre-fiche="villa-dar-saada" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-dar-saada-1-960.webp" srcset="/assets/images/maisons/villa-dar-saada-1-480.webp 480w, /assets/images/maisons/villa-dar-saada-1-640.webp 640w, /assets/images/maisons/villa-dar-saada-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">Ailleurs · Marrakech</span>
+        <span class="carte-nom">Villa Dar Saada</span>
+        <span class="carte-chiffres">8 personnes · 4 chambres, 4 salles de bains</span>
+        <span class="carte-prix" data-prix>460 € la nuit</span>
+      </a>
+    </li><li class="carte-maison" data-dest="ailleurs" data-personnes="14" data-piscine="1" data-cheminee="1">
+      <a href="#le-mas-de-la-fontaine" class="carte-lien" data-ouvre-fiche="le-mas-de-la-fontaine" data-sans-transition>
+        <figure class="media carte-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-mas-de-la-fontaine-1-960.webp" srcset="/assets/images/maisons/le-mas-de-la-fontaine-1-480.webp 480w, /assets/images/maisons/le-mas-de-la-fontaine-1-640.webp 640w, /assets/images/maisons/le-mas-de-la-fontaine-1-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw" alt="" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="carte-dest">Ailleurs · Saint-Rémy-de-Provence</span>
+        <span class="carte-nom">Le Mas de la Fontaine</span>
+        <span class="carte-chiffres">12 à 14 personnes · 6 chambres, chacune avec sa salle de bains</span>
+        <span class="carte-prix" data-prix>dès 1 100 € la nuit</span>
+      </a>
+    </li>
+  </ul>
+</section>
+<section class="fiches fond-ivoire" id="fiches" aria-label="Les fiches des maisons" data-recouvrement data-sans-effet>
+  <div class="fiches-barre">
+    <button type="button" class="fiches-nav" data-fiche-prec aria-label="Maison précédente">←</button>
+    <button type="button" class="fiches-nav" data-fiche-suiv aria-label="Maison suivante">→</button>
+    <button type="button" class="fiches-fermer" data-fiche-fermer>Fermer</button>
+  </div>
+  <article class="fiche" id="villa-cliffbird" aria-labelledby="t-villa-cliffbird">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-cliffbird-1-960.webp" srcset="/assets/images/maisons/villa-cliffbird-1-480.webp 480w, /assets/images/maisons/villa-cliffbird-1-640.webp 640w, /assets/images/maisons/villa-cliffbird-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Villa Cliffbird, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-cliffbird-2-960.webp" srcset="/assets/images/maisons/villa-cliffbird-2-480.webp 480w, /assets/images/maisons/villa-cliffbird-2-640.webp 640w, /assets/images/maisons/villa-cliffbird-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Cliffbird, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-cliffbird-3-960.webp" srcset="/assets/images/maisons/villa-cliffbird-3-480.webp 480w, /assets/images/maisons/villa-cliffbird-3-640.webp 640w, /assets/images/maisons/villa-cliffbird-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Cliffbird, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-cliffbird-4-960.webp" srcset="/assets/images/maisons/villa-cliffbird-4-480.webp 480w, /assets/images/maisons/villa-cliffbird-4-640.webp 640w, /assets/images/maisons/villa-cliffbird-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Cliffbird, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la mer · Marseille, au-dessus du Vallon des Auffes</p>
+      <h2 id="t-villa-cliffbird">Villa Cliffbird</h2>
+      <p class="fiche-type">Villa contemporaine rénovée par l’architecte Rudy Ricciotti</p>
+      <ul class="fiche-chiffres"><li>Jusqu’à 16 personnes</li><li>8 chambres doubles</li><li>Propriété de 1 000 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 700 € la nuit</p>
+      <p class="fiche-accroche">Au-dessus du petit port du Vallon des Auffes, à dix minutes du centre, entre la mer et la ville.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Piscine de 25 mètres et jardin privé</li><li>Terrasse plein sud sur la baie, terrasse face à Notre-Dame de la Garde, toit-terrasse</li><li>Salon avec cheminée, grande cuisine ouverte équipée</li><li>Chambres climatisées, wifi, enceinte Bluetooth</li><li>Deux portails, fermés jour et nuit</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Vacances scolaires : du samedi au samedi</li><li>Hors vacances : 2 nuits minimum le week-end, 3 ou 4 les week-ends fériés</li><li>Arrivée de 16 h à 20 h, départ à 10 h (18 h le dimanche)</li><li>Forfait ménage, draps et linge selon le nombre de chambres occupées</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=villa-cliffbird" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="villa-malmousque" aria-labelledby="t-villa-malmousque">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-malmousque-1-960.webp" srcset="/assets/images/maisons/villa-malmousque-1-480.webp 480w, /assets/images/maisons/villa-malmousque-1-640.webp 640w, /assets/images/maisons/villa-malmousque-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Villa Malmousque, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-malmousque-2-960.webp" srcset="/assets/images/maisons/villa-malmousque-2-480.webp 480w, /assets/images/maisons/villa-malmousque-2-640.webp 640w, /assets/images/maisons/villa-malmousque-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Malmousque, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-malmousque-3-960.webp" srcset="/assets/images/maisons/villa-malmousque-3-480.webp 480w, /assets/images/maisons/villa-malmousque-3-640.webp 640w, /assets/images/maisons/villa-malmousque-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Malmousque, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-malmousque-4-960.webp" srcset="/assets/images/maisons/villa-malmousque-4-480.webp 480w, /assets/images/maisons/villa-malmousque-4-640.webp 640w, /assets/images/maisons/villa-malmousque-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Malmousque, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la mer · Marseille, Malmousque</p>
+      <h2 id="t-villa-malmousque">Villa Malmousque</h2>
+      <p class="fiche-type">Villa contemporaine</p>
+      <ul class="fiche-chiffres"><li>Capacité précisée sur demande</li><li>3 chambres doubles, dont 2 avec terrasse sur la mer</li><li>180 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 350 € la nuit</p>
+      <p class="fiche-accroche">À dix minutes du Vieux-Port, au bord des criques et des petites calanques.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Piscine et terrasse</li><li>Deux chambres avec terrasse vue mer</li><li>Grand salon avec coin télévision, cuisine américaine équipée</li><li>2 salles de douche, wifi, enceinte Bluetooth</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Vacances scolaires : du samedi au samedi</li><li>Hors vacances : 2 nuits minimum le week-end, 3 ou 4 les week-ends fériés</li><li>Arrivée de 16 h à 20 h, départ à 10 h (18 h le dimanche)</li><li>Forfait ménage de départ, draps et linge : 150 €</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=villa-malmousque" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="villa-le-mazet" aria-labelledby="t-villa-le-mazet">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-le-mazet-1-960.webp" srcset="/assets/images/maisons/villa-le-mazet-1-480.webp 480w, /assets/images/maisons/villa-le-mazet-1-640.webp 640w, /assets/images/maisons/villa-le-mazet-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Villa Le Mazet, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-le-mazet-2-960.webp" srcset="/assets/images/maisons/villa-le-mazet-2-480.webp 480w, /assets/images/maisons/villa-le-mazet-2-640.webp 640w, /assets/images/maisons/villa-le-mazet-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Le Mazet, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-le-mazet-3-960.webp" srcset="/assets/images/maisons/villa-le-mazet-3-480.webp 480w, /assets/images/maisons/villa-le-mazet-3-640.webp 640w, /assets/images/maisons/villa-le-mazet-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Le Mazet, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-le-mazet-4-960.webp" srcset="/assets/images/maisons/villa-le-mazet-4-480.webp 480w, /assets/images/maisons/villa-le-mazet-4-640.webp 640w, /assets/images/maisons/villa-le-mazet-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Le Mazet, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la mer · Six-Fours-les-Plages, Var</p>
+      <h2 id="t-villa-le-mazet">Villa Le Mazet</h2>
+      <p class="fiche-type">Villa familiale entièrement rénovée</p>
+      <ul class="fiche-chiffres"><li>8 adultes et 6 enfants, ou 10 adultes</li><li>6 chambres, dont un dortoir d’enfants</li><li>300 m², jardin paysager de 1 500 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 400 € la nuit <span>(600 € en juillet et août)</span></p>
+      <p class="fiche-accroche">Dans un quartier calme, à cinq minutes du centre et de la mer : la maison de deux familles réunies.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Piscine fermée par une barrière haute</li><li>Salon avec cheminée, terrasse plein sud sous patio</li><li>Ping-pong, baby-foot, salons de jardin</li><li>4 salles de bains, parking pour 5 voitures, portail électrique</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>2 nuits minimum, 3 les week-ends fériés, 7 en juillet et août</li><li>Arrivée à partir de 16 h, départ à 10 h</li><li>Forfait ménage de départ et linge : 400 € ; ménage en semaine : 20 € l’heure</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=villa-le-mazet" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="villa-bakea" aria-labelledby="t-villa-bakea">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-bakea-1-960.webp" srcset="/assets/images/maisons/villa-bakea-1-480.webp 480w, /assets/images/maisons/villa-bakea-1-640.webp 640w, /assets/images/maisons/villa-bakea-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Villa Bakea, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-bakea-2-960.webp" srcset="/assets/images/maisons/villa-bakea-2-480.webp 480w, /assets/images/maisons/villa-bakea-2-640.webp 640w, /assets/images/maisons/villa-bakea-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Bakea, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-bakea-3-960.webp" srcset="/assets/images/maisons/villa-bakea-3-480.webp 480w, /assets/images/maisons/villa-bakea-3-640.webp 640w, /assets/images/maisons/villa-bakea-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Bakea, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-bakea-4-960.webp" srcset="/assets/images/maisons/villa-bakea-4-480.webp 480w, /assets/images/maisons/villa-bakea-4-640.webp 640w, /assets/images/maisons/villa-bakea-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Bakea, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la mer · Anglet, à dix minutes de Biarritz</p>
+      <h2 id="t-villa-bakea">Villa Bakea</h2>
+      <p class="fiche-type">Villa</p>
+      <ul class="fiche-chiffres"><li>12 personnes</li><li>6 chambres, dont une suite parentale de 70 m²</li><li>400 m², jardin de 500 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 450 € la nuit</p>
+      <p class="fiche-accroche">À cinq minutes de la plage de la Madrague, une grande maison pour douze.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Suite parentale de 70 m² avec salle de bains et salon</li><li>Grand salon avec cheminée, salle à manger sous véranda</li><li>Ping-pong, panier de basket, barbecue</li><li>1 salle de bains, 4 salles d’eau, wifi</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Vacances scolaires : du samedi au samedi</li><li>Hors vacances : 2 nuits minimum le week-end, 3 ou 4 les week-ends fériés</li><li>Arrivée de 16 h à 20 h, départ à 10 h (18 h le dimanche en week-end)</li><li>Forfait ménage de départ et linge : 150 €</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=villa-bakea" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="la-garonne" aria-labelledby="t-la-garonne">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-garonne-1-960.webp" srcset="/assets/images/maisons/la-garonne-1-480.webp 480w, /assets/images/maisons/la-garonne-1-640.webp 640w, /assets/images/maisons/la-garonne-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="La Garonne, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-garonne-2-960.webp" srcset="/assets/images/maisons/la-garonne-2-480.webp 480w, /assets/images/maisons/la-garonne-2-640.webp 640w, /assets/images/maisons/la-garonne-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="La Garonne, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-garonne-3-960.webp" srcset="/assets/images/maisons/la-garonne-3-480.webp 480w, /assets/images/maisons/la-garonne-3-640.webp 640w, /assets/images/maisons/la-garonne-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="La Garonne, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-garonne-4-960.webp" srcset="/assets/images/maisons/la-garonne-4-480.webp 480w, /assets/images/maisons/la-garonne-4-640.webp 640w, /assets/images/maisons/la-garonne-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="La Garonne, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la mer · Saint-Tropez, place de la Garonne</p>
+      <h2 id="t-la-garonne">La Garonne</h2>
+      <p class="fiche-type">Appartement contemporain dans un immeuble de prestige, au cœur du village</p>
+      <ul class="fiche-chiffres"><li>4 adultes et 2 enfants</li><li>2 chambres</li><li>79 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 390 € la nuit</p>
+      <p class="fiche-accroche">Au cœur du village, tout à pied : la Saint-Tropez des ruelles, sans la voiture.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Climatisation partout</li><li>Sonos, Apple TV, iPad, imprimante, abonnement presse</li><li>Literie haut de gamme, 2 salles de bains</li><li>Arrivée autonome possible</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>7 nuits minimum en juillet et août, 3 nuits hors vacances scolaires</li><li>Location au mois possible l’hiver, avec remise (3 mois au plus)</li><li>Arrivée à partir de 15 h, départ à 11 h</li><li>Forfait ménage, linge et serviettes de plage : 200 € ; parking fermé : 280 € la semaine sur demande</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=la-garonne" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="villa-u-dolce" aria-labelledby="t-villa-u-dolce">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-u-dolce-1-960.webp" srcset="/assets/images/maisons/villa-u-dolce-1-480.webp 480w, /assets/images/maisons/villa-u-dolce-1-640.webp 640w, /assets/images/maisons/villa-u-dolce-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Villa U Dolce, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-u-dolce-2-960.webp" srcset="/assets/images/maisons/villa-u-dolce-2-480.webp 480w, /assets/images/maisons/villa-u-dolce-2-640.webp 640w, /assets/images/maisons/villa-u-dolce-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa U Dolce, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-u-dolce-3-960.webp" srcset="/assets/images/maisons/villa-u-dolce-3-480.webp 480w, /assets/images/maisons/villa-u-dolce-3-640.webp 640w, /assets/images/maisons/villa-u-dolce-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa U Dolce, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-u-dolce-4-960.webp" srcset="/assets/images/maisons/villa-u-dolce-4-480.webp 480w, /assets/images/maisons/villa-u-dolce-4-640.webp 640w, /assets/images/maisons/villa-u-dolce-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa U Dolce, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la mer · Porto-Vecchio, Corse-du-Sud</p>
+      <h2 id="t-villa-u-dolce">Villa U Dolce</h2>
+      <p class="fiche-type">Villa d’architecte</p>
+      <ul class="fiche-chiffres"><li>8 personnes</li><li>4 chambres doubles et 2 lits superposés</li><li>200 m², terrain clos de 2 500 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 3 300 € la semaine <span>(hors saison)</span></p>
+      <p class="fiche-accroche">Sans vis-à-vis, plein sud, à dix minutes des plages de Cala Rossa et de Saint-Cyprien.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Piscine chauffée de 12 × 4 m, sans vis-à-vis</li><li>Terrasse en teck de 200 m² avec plancha</li><li>Climatisation, salon avec cheminée, fibre, Sonos</li><li>Lit bébé, chaise haute, jouets ; 3 salles de bains</li><li>Palombaggia et Santa-Giulia à 20 min, aéroport de Figari à 30 min</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Arrivée à partir de 16 h, départ à 10 h</li><li>Forfait ménage de départ, draps et linge : 440 €</li><li>Animaux non admis</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=villa-u-dolce" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="la-grange-du-genepy" aria-labelledby="t-la-grange-du-genepy">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-grange-du-genepy-1-960.webp" srcset="/assets/images/maisons/la-grange-du-genepy-1-480.webp 480w, /assets/images/maisons/la-grange-du-genepy-1-640.webp 640w, /assets/images/maisons/la-grange-du-genepy-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="La Grange du Génépy, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-grange-du-genepy-2-960.webp" srcset="/assets/images/maisons/la-grange-du-genepy-2-480.webp 480w, /assets/images/maisons/la-grange-du-genepy-2-640.webp 640w, /assets/images/maisons/la-grange-du-genepy-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="La Grange du Génépy, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-grange-du-genepy-3-960.webp" srcset="/assets/images/maisons/la-grange-du-genepy-3-480.webp 480w, /assets/images/maisons/la-grange-du-genepy-3-640.webp 640w, /assets/images/maisons/la-grange-du-genepy-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="La Grange du Génépy, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-grange-du-genepy-4-960.webp" srcset="/assets/images/maisons/la-grange-du-genepy-4-480.webp 480w, /assets/images/maisons/la-grange-du-genepy-4-640.webp 640w, /assets/images/maisons/la-grange-du-genepy-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="La Grange du Génépy, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la montagne · Val d’Isère, au cœur du village</p>
+      <h2 id="t-la-grange-du-genepy">La Grange du Génépy</h2>
+      <p class="fiche-type">Duplex dans un chalet privé</p>
+      <ul class="fiche-chiffres"><li>Capacité précisée sur demande</li><li>3 chambres avec vue, 3 salles de bains</li><li>80 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 600 € la nuit <span>(parking compris)</span></p>
+      <p class="fiche-accroche">À 150 mètres du départ des remontées et de l’école de ski, à deux pas de l’église.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Grand salon avec cheminée et balcon sur la montagne</li><li>Sèche-chaussures, casiers à skis dans le sas d’entrée</li><li>Place de parking extérieure privée, wifi</li><li>Sur demande : bois, courses, ménage, tarifs chez un loueur de skis</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Du dimanche au dimanche</li><li>Arrivée de 16 h à 20 h, départ avant 10 h</li><li>Ménage de fin de séjour et linge selon le nombre de personnes</li><li>Animaux non admis</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=la-grange-du-genepy" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="la-residence-de-l-isere" aria-labelledby="t-la-residence-de-l-isere">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-residence-de-l-isere-1-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-1-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-1-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="La Résidence de l’Isère, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-residence-de-l-isere-2-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-2-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-2-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="La Résidence de l’Isère, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-residence-de-l-isere-3-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-3-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-3-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="La Résidence de l’Isère, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/la-residence-de-l-isere-4-960.webp" srcset="/assets/images/maisons/la-residence-de-l-isere-4-480.webp 480w, /assets/images/maisons/la-residence-de-l-isere-4-640.webp 640w, /assets/images/maisons/la-residence-de-l-isere-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="La Résidence de l’Isère, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la montagne · Val d’Isère, au cœur du village</p>
+      <h2 id="t-la-residence-de-l-isere">La Résidence de l’Isère</h2>
+      <p class="fiche-type">Duplex rénové en 2024</p>
+      <ul class="fiche-chiffres"><li>Capacité précisée sur demande</li><li>3 chambres sur deux étages</li><li>80 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 600 € la nuit <span>(parking compris)</span></p>
+      <p class="fiche-accroche">Juste derrière l’office de tourisme, la vue grande ouverte sur Solaise et Bellevarde.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Vue panoramique sur Solaise et Bellevarde</li><li>Cheminée, balcon, coin bureau, télévision connectée</li><li>Local à skis, place de parking couverte comprise</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Du samedi au samedi</li><li>Arrivée de 16 h à 20 h, départ avant 10 h</li><li>Ménage de fin de séjour et linge selon le nombre de personnes</li><li>Animaux non admis</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=la-residence-de-l-isere" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="le-centre-du-village" aria-labelledby="t-le-centre-du-village">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-centre-du-village-1-960.webp" srcset="/assets/images/maisons/le-centre-du-village-1-480.webp 480w, /assets/images/maisons/le-centre-du-village-1-640.webp 640w, /assets/images/maisons/le-centre-du-village-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Le Centre du Village, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-centre-du-village-2-960.webp" srcset="/assets/images/maisons/le-centre-du-village-2-480.webp 480w, /assets/images/maisons/le-centre-du-village-2-640.webp 640w, /assets/images/maisons/le-centre-du-village-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Le Centre du Village, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-centre-du-village-3-960.webp" srcset="/assets/images/maisons/le-centre-du-village-3-480.webp 480w, /assets/images/maisons/le-centre-du-village-3-640.webp 640w, /assets/images/maisons/le-centre-du-village-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Le Centre du Village, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-centre-du-village-4-960.webp" srcset="/assets/images/maisons/le-centre-du-village-4-480.webp 480w, /assets/images/maisons/le-centre-du-village-4-640.webp 640w, /assets/images/maisons/le-centre-du-village-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Le Centre du Village, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la montagne · Val d’Isère, près de l’église</p>
+      <h2 id="t-le-centre-du-village">Le Centre du Village</h2>
+      <p class="fiche-type">Duplex au 2e étage d’un chalet privé</p>
+      <ul class="fiche-chiffres"><li>6 personnes</li><li>3 chambres doubles avec vue</li></ul>
+      <p class="fiche-prix" data-prix>dès 350 € la nuit</p>
+      <p class="fiche-accroche">Les remontées et l’école de ski à 200 mètres, les commerces à 100 mètres.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Salon avec cheminée</li><li>1 salle de bains, 1 salle de douche, 2 WC</li><li>Casier à skis à l’entrée, wifi, chaîne Bluetooth</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Du samedi au samedi</li><li>Arrivée de 16 h à 20 h, départ à 10 h</li><li>Forfait ménage de fin de séjour, linge et serviettes : 130 €</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=le-centre-du-village" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="le-vallon-de-la-face" aria-labelledby="t-le-vallon-de-la-face">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-vallon-de-la-face-1-960.webp" srcset="/assets/images/maisons/le-vallon-de-la-face-1-480.webp 480w, /assets/images/maisons/le-vallon-de-la-face-1-640.webp 640w, /assets/images/maisons/le-vallon-de-la-face-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Le Vallon de la Face, photo 1" width="960" height="641" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-vallon-de-la-face-2-960.webp" srcset="/assets/images/maisons/le-vallon-de-la-face-2-480.webp 480w, /assets/images/maisons/le-vallon-de-la-face-2-640.webp 640w, /assets/images/maisons/le-vallon-de-la-face-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Le Vallon de la Face, photo 2" width="960" height="641" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-vallon-de-la-face-3-960.webp" srcset="/assets/images/maisons/le-vallon-de-la-face-3-480.webp 480w, /assets/images/maisons/le-vallon-de-la-face-3-640.webp 640w, /assets/images/maisons/le-vallon-de-la-face-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Le Vallon de la Face, photo 3" width="960" height="641" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-vallon-de-la-face-4-960.webp" srcset="/assets/images/maisons/le-vallon-de-la-face-4-480.webp 480w, /assets/images/maisons/le-vallon-de-la-face-4-640.webp 640w, /assets/images/maisons/le-vallon-de-la-face-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Le Vallon de la Face, photo 4" width="960" height="641" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la montagne · Val d’Isère, route de la Balme</p>
+      <h2 id="t-le-vallon-de-la-face">Le Vallon de la Face</h2>
+      <p class="fiche-type">Appartement familial</p>
+      <ul class="fiche-chiffres"><li>6 personnes</li><li>Chambre parentale avec dressing et salle de bains</li><li>75 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 2 400 € la semaine <span>(selon la période)</span></p>
+      <p class="fiche-accroche">Plein sud, à cinq minutes à pied du départ des pistes et du centre du village.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Salon avec cheminée, exposition plein sud</li><li>Cuisine équipée, plaque à induction, Nespresso</li><li>Casier à skis à l’entrée de la résidence, wifi</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Vacances scolaires : 7 nuits, du samedi au samedi</li><li>Arrivée de 16 h à 20 h, départ à 10 h</li><li>Forfait ménage, draps et linge : 120 €</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=le-vallon-de-la-face" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="les-hameaux-de-val" aria-labelledby="t-les-hameaux-de-val">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hameaux-de-val-1-960.webp" srcset="/assets/images/maisons/les-hameaux-de-val-1-480.webp 480w, /assets/images/maisons/les-hameaux-de-val-1-640.webp 640w, /assets/images/maisons/les-hameaux-de-val-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Les Hameaux de Val, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hameaux-de-val-2-960.webp" srcset="/assets/images/maisons/les-hameaux-de-val-2-480.webp 480w, /assets/images/maisons/les-hameaux-de-val-2-640.webp 640w, /assets/images/maisons/les-hameaux-de-val-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Hameaux de Val, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hameaux-de-val-3-960.webp" srcset="/assets/images/maisons/les-hameaux-de-val-3-480.webp 480w, /assets/images/maisons/les-hameaux-de-val-3-640.webp 640w, /assets/images/maisons/les-hameaux-de-val-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Hameaux de Val, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hameaux-de-val-4-960.webp" srcset="/assets/images/maisons/les-hameaux-de-val-4-480.webp 480w, /assets/images/maisons/les-hameaux-de-val-4-640.webp 640w, /assets/images/maisons/les-hameaux-de-val-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Hameaux de Val, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la montagne · Val d’Isère, à 400 m du centre</p>
+      <h2 id="t-les-hameaux-de-val">Les Hameaux de Val</h2>
+      <p class="fiche-type">Appartement au 2e étage, plein sud</p>
+      <ul class="fiche-chiffres"><li>4 personnes</li><li>1 chambre et 1 cabine à lits superposés</li><li>36 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 290 € la nuit <span>(selon la période)</span></p>
+      <p class="fiche-accroche">Un petit nid plein sud, à quatre cents mètres à pied du centre du village.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Balcon plein sud</li><li>Place de parking en sous-sol, casier à skis</li><li>Lave-linge et sèche-linge, wifi compris</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Arrivée de 16 h à 20 h, départ à 10 h</li><li>Forfait ménage de départ, draps et linge : 90 €</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=les-hameaux-de-val" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="vue-panoramique" aria-labelledby="t-vue-panoramique">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/vue-panoramique-1-960.webp" srcset="/assets/images/maisons/vue-panoramique-1-480.webp 480w, /assets/images/maisons/vue-panoramique-1-640.webp 640w, /assets/images/maisons/vue-panoramique-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Vue Panoramique, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/vue-panoramique-2-960.webp" srcset="/assets/images/maisons/vue-panoramique-2-480.webp 480w, /assets/images/maisons/vue-panoramique-2-640.webp 640w, /assets/images/maisons/vue-panoramique-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Vue Panoramique, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/vue-panoramique-3-960.webp" srcset="/assets/images/maisons/vue-panoramique-3-480.webp 480w, /assets/images/maisons/vue-panoramique-3-640.webp 640w, /assets/images/maisons/vue-panoramique-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Vue Panoramique, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/vue-panoramique-4-960.webp" srcset="/assets/images/maisons/vue-panoramique-4-480.webp 480w, /assets/images/maisons/vue-panoramique-4-640.webp 640w, /assets/images/maisons/vue-panoramique-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Vue Panoramique, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la montagne · Val d’Isère, au cœur du village</p>
+      <h2 id="t-vue-panoramique">Vue Panoramique</h2>
+      <p class="fiche-type">Appartement entièrement rénové, plein sud</p>
+      <ul class="fiche-chiffres"><li>Jusqu’à 5 personnes</li><li>1 cabine parentale et 1 chambre à 3 lits superposés</li><li>37 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 300 € la nuit <span>(selon la période)</span></p>
+      <p class="fiche-accroche">À cinq minutes à pied de l’école de ski, un balcon pour quatre face à la montagne.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Balcon avec table et quatre chaises</li><li>Lave-linge et sèche-linge, wifi compris</li><li>Casier à skis à l’entrée de la résidence</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Séjours courts ou longs</li><li>Arrivée de 16 h à 20 h, départ à 10 h</li><li>Forfait ménage de départ, draps et linge : 150 €</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=vue-panoramique" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="les-hauts-de-val" aria-labelledby="t-les-hauts-de-val">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hauts-de-val-1-960.webp" srcset="/assets/images/maisons/les-hauts-de-val-1-480.webp 480w, /assets/images/maisons/les-hauts-de-val-1-640.webp 640w, /assets/images/maisons/les-hauts-de-val-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Les Hauts de Val, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hauts-de-val-2-960.webp" srcset="/assets/images/maisons/les-hauts-de-val-2-480.webp 480w, /assets/images/maisons/les-hauts-de-val-2-640.webp 640w, /assets/images/maisons/les-hauts-de-val-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Hauts de Val, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hauts-de-val-3-960.webp" srcset="/assets/images/maisons/les-hauts-de-val-3-480.webp 480w, /assets/images/maisons/les-hauts-de-val-3-640.webp 640w, /assets/images/maisons/les-hauts-de-val-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Hauts de Val, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-hauts-de-val-4-960.webp" srcset="/assets/images/maisons/les-hauts-de-val-4-480.webp 480w, /assets/images/maisons/les-hauts-de-val-4-640.webp 640w, /assets/images/maisons/les-hauts-de-val-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Hauts de Val, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la montagne · Val d’Isère, au cœur du village</p>
+      <h2 id="t-les-hauts-de-val">Les Hauts de Val</h2>
+      <p class="fiche-type">Appartement au 3e étage, plein sud</p>
+      <ul class="fiche-chiffres"><li>6 personnes</li><li>2 chambres, vue montagne</li><li>55 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 300 € la nuit <span>(selon la période)</span></p>
+      <p class="fiche-accroche">Une vue imprenable depuis le centre du village, l’école de ski à cinq minutes à pied.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Balcon plein sud</li><li>Cuisine équipée, plaque 4 feux, Nespresso</li><li>Casier à skis, wifi compris</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Arrivée à partir de 16 h 30, départ à 10 h</li><li>Ménage de fin de séjour et linge selon le nombre de personnes</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=les-hauts-de-val" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="les-jardins-de-val" aria-labelledby="t-les-jardins-de-val">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-jardins-de-val-1-960.webp" srcset="/assets/images/maisons/les-jardins-de-val-1-480.webp 480w, /assets/images/maisons/les-jardins-de-val-1-640.webp 640w, /assets/images/maisons/les-jardins-de-val-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Les Jardins de Val, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-jardins-de-val-2-960.webp" srcset="/assets/images/maisons/les-jardins-de-val-2-480.webp 480w, /assets/images/maisons/les-jardins-de-val-2-640.webp 640w, /assets/images/maisons/les-jardins-de-val-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Jardins de Val, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-jardins-de-val-3-960.webp" srcset="/assets/images/maisons/les-jardins-de-val-3-480.webp 480w, /assets/images/maisons/les-jardins-de-val-3-640.webp 640w, /assets/images/maisons/les-jardins-de-val-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Jardins de Val, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-jardins-de-val-4-960.webp" srcset="/assets/images/maisons/les-jardins-de-val-4-480.webp 480w, /assets/images/maisons/les-jardins-de-val-4-640.webp 640w, /assets/images/maisons/les-jardins-de-val-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Jardins de Val, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la montagne · Val d’Isère, à 400 m des pistes</p>
+      <h2 id="t-les-jardins-de-val">Les Jardins de Val</h2>
+      <p class="fiche-type">Studio au 1er étage</p>
+      <ul class="fiche-chiffres"><li>2 personnes, ou 3 avec un enfant</li><li>1 chambre</li><li>26 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 100 € la nuit <span>(selon la période)</span></p>
+      <p class="fiche-accroche">Le plus petit de la collection, tourné vers la montagne de Solaise.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Exposition sud-ouest, vue sur Solaise</li><li>Balcon, coin salon et bar</li><li>Place de parking extérieure, casier à skis en sous-sol</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Arrivée de 16 h à 20 h, départ à 10 h</li><li>Forfait ménage de départ, draps et linge : 90 € pour 2, 110 € pour 3</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=les-jardins-de-val" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="les-glaciers" aria-labelledby="t-les-glaciers">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-glaciers-1-960.webp" srcset="/assets/images/maisons/les-glaciers-1-480.webp 480w, /assets/images/maisons/les-glaciers-1-640.webp 640w, /assets/images/maisons/les-glaciers-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Les Glaciers, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-glaciers-2-960.webp" srcset="/assets/images/maisons/les-glaciers-2-480.webp 480w, /assets/images/maisons/les-glaciers-2-640.webp 640w, /assets/images/maisons/les-glaciers-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Glaciers, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-glaciers-3-960.webp" srcset="/assets/images/maisons/les-glaciers-3-480.webp 480w, /assets/images/maisons/les-glaciers-3-640.webp 640w, /assets/images/maisons/les-glaciers-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Glaciers, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/les-glaciers-4-960.webp" srcset="/assets/images/maisons/les-glaciers-4-480.webp 480w, /assets/images/maisons/les-glaciers-4-640.webp 640w, /assets/images/maisons/les-glaciers-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Les Glaciers, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">À la montagne · Val d’Isère, au cœur du village</p>
+      <h2 id="t-les-glaciers">Les Glaciers</h2>
+      <p class="fiche-type">Appartement dans une résidence de standing</p>
+      <ul class="fiche-chiffres"><li>6 personnes</li><li>3 chambres, dont une suite parentale</li><li>110 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 800 € la nuit</p>
+      <p class="fiche-accroche">Commerces, restaurants, front de neige et écoles de ski à quelques minutes à pied.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Grand salon avec cheminée et balcon</li><li>Suite parentale avec balcon et salle de bains privée</li><li>Casier à skis avec chauffe-chaussures électrique</li><li>Bois de cheminée livré sur demande</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>À la semaine, du samedi au samedi ; week-ends possibles, 3 nuits minimum</li><li>Arrivée de 17 h à 20 h ; le dimanche des week-ends, départ jusqu’à 17 h</li><li>Linge fourni ; ménage de fin de séjour selon le nombre de personnes</li><li>Animaux non admis</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=les-glaciers" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="villa-dar-saada" aria-labelledby="t-villa-dar-saada">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-dar-saada-1-960.webp" srcset="/assets/images/maisons/villa-dar-saada-1-480.webp 480w, /assets/images/maisons/villa-dar-saada-1-640.webp 640w, /assets/images/maisons/villa-dar-saada-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Villa Dar Saada, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-dar-saada-2-960.webp" srcset="/assets/images/maisons/villa-dar-saada-2-480.webp 480w, /assets/images/maisons/villa-dar-saada-2-640.webp 640w, /assets/images/maisons/villa-dar-saada-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Dar Saada, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-dar-saada-3-960.webp" srcset="/assets/images/maisons/villa-dar-saada-3-480.webp 480w, /assets/images/maisons/villa-dar-saada-3-640.webp 640w, /assets/images/maisons/villa-dar-saada-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Dar Saada, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/villa-dar-saada-4-960.webp" srcset="/assets/images/maisons/villa-dar-saada-4-480.webp 480w, /assets/images/maisons/villa-dar-saada-4-640.webp 640w, /assets/images/maisons/villa-dar-saada-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Villa Dar Saada, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">Ailleurs · Marrakech, resort d’Al Maaden</p>
+      <h2 id="t-villa-dar-saada">Villa Dar Saada</h2>
+      <p class="fiche-type">Villa dans un resort avec spa et golf</p>
+      <ul class="fiche-chiffres"><li>8 personnes</li><li>4 chambres, 4 salles de bains</li><li>300 m²</li></ul>
+      <p class="fiche-prix" data-prix>460 € la nuit</p>
+      <p class="fiche-accroche">Face au golf de dix-huit trous, à quinze minutes du centre de Marrakech.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Piscine de 35 m², quatre terrasses, jardin</li><li>Personnel de maison à temps plein, gardiennage jour et nuit</li><li>Petits-déjeuners traditionnels et ménage chaque jour</li><li>Dans le resort : fitness, spa, hammam, deux restaurants</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Arrivée à partir de 16 h, départ à 11 h</li><li>Compris : un transfert aéroport aller et retour, ménage, linge</li><li>Non compris : repas préparés à la demande, nourriture et boissons</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=villa-dar-saada" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article><article class="fiche" id="le-mas-de-la-fontaine" aria-labelledby="t-le-mas-de-la-fontaine">
+    <div class="fiche-galerie"><figure class="media fiche-photo fiche-photo-1" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-mas-de-la-fontaine-1-960.webp" srcset="/assets/images/maisons/le-mas-de-la-fontaine-1-480.webp 480w, /assets/images/maisons/le-mas-de-la-fontaine-1-640.webp 640w, /assets/images/maisons/le-mas-de-la-fontaine-1-960.webp 960w" sizes="(max-width: 760px) 92vw, 620px" alt="Le Mas de la Fontaine, photo 1" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-mas-de-la-fontaine-2-960.webp" srcset="/assets/images/maisons/le-mas-de-la-fontaine-2-480.webp 480w, /assets/images/maisons/le-mas-de-la-fontaine-2-640.webp 640w, /assets/images/maisons/le-mas-de-la-fontaine-2-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Le Mas de la Fontaine, photo 2" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-3" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-mas-de-la-fontaine-3-960.webp" srcset="/assets/images/maisons/le-mas-de-la-fontaine-3-480.webp 480w, /assets/images/maisons/le-mas-de-la-fontaine-3-640.webp 640w, /assets/images/maisons/le-mas-de-la-fontaine-3-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Le Mas de la Fontaine, photo 3" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media fiche-photo fiche-photo-4" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/maisons/le-mas-de-la-fontaine-4-960.webp" srcset="/assets/images/maisons/le-mas-de-la-fontaine-4-480.webp 480w, /assets/images/maisons/le-mas-de-la-fontaine-4-640.webp 640w, /assets/images/maisons/le-mas-de-la-fontaine-4-960.webp 960w" sizes="(max-width: 760px) 70vw, 200px" alt="Le Mas de la Fontaine, photo 4" width="960" height="640" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="fiche-corps">
+      <p class="carte-dest">Ailleurs · Saint-Rémy-de-Provence</p>
+      <h2 id="t-le-mas-de-la-fontaine">Le Mas de la Fontaine</h2>
+      <p class="fiche-type">Mas du XVIIIe siècle</p>
+      <ul class="fiche-chiffres"><li>12 à 14 personnes</li><li>6 chambres, chacune avec sa salle de bains</li><li>620 m², parc arboré de 6 500 m²</li></ul>
+      <p class="fiche-prix" data-prix>dès 1 100 € la nuit <span>(selon la saison)</span></p>
+      <p class="fiche-accroche">Une grande maison provençale sous les arbres, près du centre de Saint-Rémy.</p>
+      <div class="fiche-colonnes">
+        <div><h3>Ce qu’on y trouve</h3><ul class="fiche-liste"><li>Piscine de 35 m² chauffée toute l’année, sauna</li><li>Cuisine avec grande cheminée, espace de gymnastique</li><li>Vélos, terrain de pétanque, climatisation, fibre</li></ul></div>
+        <div><h3>Conditions</h3><ul class="fiche-liste"><li>Arrivée à partir de 16 h, départ avant 12 h</li><li>Compris : un transfert aéroport aller et retour, ménage de 3 h chaque jour, ménage de départ, linge</li><li>Piscine et jardin entretenus une fois par semaine</li></ul></div>
+      </div>
+      <p class="fiche-actions"><a href="/contact?sujet=location&amp;maison=le-mas-de-la-fontaine" class="bouton" data-libelle="Contact">Demander mes dates</a></p>
+    </div>
+  </article>
+</section>
+<section class="m-question" id="question">
+  <div class="conteneur m-question-grille">
+    <h2 data-anime="lignes">Une question sur une maison ?</h2>
+    <p data-anime>Les disponibilités, un séjour plus court, une maison pour un groupe : écrivez à Sophy.</p>
+    <p data-anime><a href="/contact?sujet=location" class="bouton" data-libelle="Contact">Écrire à Sophy</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-laiton.svg" alt="" width="20" height="70">
+      <p class="pied-nom">Les Maisons de Sophy</p>
+      <p>Location saisonnière et conciergerie de résidences secondaires, à la mer, à la montagne et ailleurs.</p>
+    </div>
+    <div>
+      <p><strong>Écrire à Sophy</strong></p>
+      <p><a href="mailto:sophy@lesmaisonsdesophy.com">sophy@lesmaisonsdesophy.com</a><br>Depuis Genève, dans toute l’Europe</p>
+      <ul class="pied-reseaux"><li><a href="https://www.instagram.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/lesmaisonsdesophy/" target="_blank" rel="noopener">Facebook</a></li></ul>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/maisons" data-libelle="Les maisons" aria-current="page">Les maisons</a></li><li><a href="/conciergerie" data-libelle="La conciergerie">La conciergerie</a></li><li><a href="/sophy" data-libelle="Sophy">Sophy</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette : formulaires et demandes simulés, rien n’est envoyé.</p><p>© Les Maisons de Sophy</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:sophy@lesmaisonsdesophy.com">Écrire</a>
+  <a class="bouton" href="/maisons" data-libelle="Les maisons">Trouver ma maison</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,379 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "plein",
+      "image": "ouverture-1280.webp",
+      "poids": 176184,
+      "sujet": {
+        "x": 247,
+        "y": 143,
+        "l": 458,
+        "h": 159
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 468,
+          "l": 605,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 547,
+          "l": 605,
+          "h": 35
+        },
+        {
+          "x": 1099,
+          "y": 518,
+          "l": 37,
+          "h": 64
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "accueil",
+      "langue": "en",
+      "fichier": "assets/partage/accueil-en.jpg",
+      "gabarit": "plein",
+      "image": "ouverture-1280.webp",
+      "poids": 176861,
+      "sujet": {
+        "x": 247,
+        "y": 143,
+        "l": 458,
+        "h": 159
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 468,
+          "l": 651,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 547,
+          "l": 651,
+          "h": 35
+        },
+        {
+          "x": 1099,
+          "y": 518,
+          "l": 37,
+          "h": 64
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "conciergerie",
+      "langue": "fr",
+      "fichier": "assets/partage/conciergerie-fr.jpg",
+      "gabarit": "droite",
+      "image": "conciergerie-chambre-960.webp",
+      "poids": 47533,
+      "sujet": {
+        "x": 715,
+        "y": 367,
+        "l": 370,
+        "h": 258
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "conciergerie",
+      "langue": "en",
+      "fichier": "assets/partage/conciergerie-en.jpg",
+      "gabarit": "droite",
+      "image": "conciergerie-chambre-960.webp",
+      "poids": 46752,
+      "sujet": {
+        "x": 715,
+        "y": 367,
+        "l": 370,
+        "h": 258
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "contact-terrasse-800.webp",
+      "poids": 126611,
+      "sujet": {
+        "x": 682,
+        "y": 189,
+        "l": 447,
+        "h": 187
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 74,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "en",
+      "fichier": "assets/partage/contact-en.jpg",
+      "gabarit": "droite",
+      "image": "contact-terrasse-800.webp",
+      "poids": 126583,
+      "sujet": {
+        "x": 682,
+        "y": 189,
+        "l": 447,
+        "h": 187
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 74,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "maisons",
+      "langue": "fr",
+      "fichier": "assets/partage/maisons-fr.jpg",
+      "gabarit": "droite",
+      "image": "cat-mer-800.webp",
+      "poids": 110432,
+      "sujet": {
+        "x": 600,
+        "y": 68,
+        "l": 546,
+        "h": 236
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "maisons",
+      "langue": "en",
+      "fichier": "assets/partage/maisons-en.jpg",
+      "gabarit": "droite",
+      "image": "cat-mer-800.webp",
+      "poids": 110114,
+      "sujet": {
+        "x": 600,
+        "y": 68,
+        "l": 546,
+        "h": 236
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "sophy",
+      "langue": "fr",
+      "fichier": "assets/partage/sophy-fr.jpg",
+      "gabarit": "droite",
+      "image": "sophy-800.webp",
+      "poids": 33948,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 500,
+        "h": 492
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "sophy",
+      "langue": "en",
+      "fichier": "assets/partage/sophy-en.jpg",
+      "gabarit": "droite",
+      "image": "sophy-800.webp",
+      "poids": 33948,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 500,
+        "h": 492
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}
